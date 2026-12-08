@@ -9,6 +9,33 @@
 <link rel="stylesheet" href="game.css?v=mayflower-20261119">
 <link rel="stylesheet" href="dashboard.css?v=mayflower-20261119">
   <link rel="stylesheet" href="assets/css/site-navigation.css?v=phase1">
+
+<style id="dragonai7-dashboard-upgrade">
+/* DragonAI7 HTML-first command-deck enhancement — staging only */
+:root{--d7-glow:#68e8f5;--d7-rose:#f7b7d8;--d7-gold:#d8c79a}
+.command-main{padding-bottom:4rem}
+.d7-control-panel{margin:1.25rem 0 2rem;padding:clamp(1rem,3vw,1.5rem);border:1px solid rgba(104,232,245,.3);border-radius:20px;background:linear-gradient(135deg,rgba(10,28,58,.96),rgba(17,31,54,.82));box-shadow:0 18px 55px rgba(0,0,0,.2)}
+.d7-control-head{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:1rem}
+.d7-control-head h2{margin:.15rem 0 .4rem}
+.d7-control-kicker{color:var(--d7-rose);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
+.d7-live-state{display:inline-flex;align-items:center;gap:.5rem;padding:.4rem .75rem;border:1px solid rgba(104,232,245,.25);border-radius:99px;color:#dffcff;font-size:.82rem}
+.d7-live-state:before{content:"";width:8px;height:8px;border-radius:50%;background:#68e8a9;box-shadow:0 0 12px #68e8a9}
+.d7-tools{display:grid;grid-template-columns:1fr;gap:.7rem;margin-top:1rem}
+.d7-search{width:100%;min-height:46px;padding:.75rem 1rem;border:1px solid rgba(143,183,255,.38);border-radius:12px;background:#080e1a;color:#fff;font:inherit}
+.d7-search:focus-visible,.d7-filter:focus-visible{outline:2px solid var(--d7-glow);outline-offset:3px}
+.d7-filter-row{display:flex;flex-wrap:wrap;gap:.5rem}
+.d7-filter{border:1px solid rgba(143,183,255,.35);border-radius:99px;background:rgba(255,255,255,.035);color:#eaf4ff;padding:.45rem .8rem;font:inherit;cursor:pointer}
+.d7-filter[aria-pressed="true"]{background:rgba(104,232,245,.15);border-color:var(--d7-glow);color:#fff}
+.d7-result-count{margin:.25rem 0 0;color:var(--muted);font-size:.88rem}
+.destination-card[hidden]{display:none!important}
+.d7-mini-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem;margin-top:1.1rem}
+.d7-mini-stat{padding:.8rem;border:1px solid rgba(143,183,255,.2);border-radius:12px;background:rgba(255,255,255,.035)}
+.d7-mini-stat strong{display:block;color:#fff;font-size:1.2rem}
+.d7-mini-stat span{color:var(--muted);font-size:.8rem}
+.d7-upgrade-note{margin-top:1rem;padding:.75rem .9rem;border-left:3px solid var(--d7-gold);background:rgba(216,199,154,.07);color:#d8e0f2;font-size:.9rem}
+@media(min-width:700px){.d7-tools{grid-template-columns:minmax(240px,1fr) auto;align-items:center}.d7-mini-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.d7-control-panel *{scroll-behavior:auto!important;transition:none!important}}
+</style>
 </head>
 <body data-phase="night">
 <a class="skip-link" href="#main">Skip to command deck</a>
@@ -32,6 +59,32 @@
 </div>
 </header>
 <main id="main" class="wrap command-main">
+
+<section class="d7-control-panel" aria-labelledby="d7NavigatorTitle">
+  <div class="d7-control-head">
+    <div><p class="d7-control-kicker">DragonAI7 · HTML-first workspace</p><h2 id="d7NavigatorTitle">Development Navigator</h2><p class="muted">Find a game area quickly. This is a staging enhancement; it does not connect to or change game saves.</p></div>
+    <span class="d7-live-state" id="d7PreviewState">Local preview ready</span>
+  </div>
+  <div class="d7-tools">
+    <label class="visually-hidden" for="d7DestinationSearch">Search destinations</label>
+    <input class="d7-search" id="d7DestinationSearch" type="search" placeholder="Search characters, quests, maps, gallery…" autocomplete="off">
+    <div class="d7-filter-row" role="group" aria-label="Filter destination type">
+      <button class="d7-filter" type="button" data-d7-filter="all" aria-pressed="true">All areas</button>
+      <button class="d7-filter" type="button" data-d7-filter="world" aria-pressed="false">World</button>
+      <button class="d7-filter" type="button" data-d7-filter="character" aria-pressed="false">Characters</button>
+      <button class="d7-filter" type="button" data-d7-filter="story" aria-pressed="false">Story &amp; quests</button>
+      <button class="d7-filter" type="button" data-d7-filter="creative" aria-pressed="false">Creative</button>
+    </div>
+  </div>
+  <p class="d7-result-count" id="d7ResultCount" role="status" aria-live="polite">Showing all destinations.</p>
+  <div class="d7-mini-grid" aria-label="Workspace overview">
+    <div class="d7-mini-stat"><strong>HTML first</strong><span>Prototype before native integration</span></div>
+    <div class="d7-mini-stat"><strong>Staging only</strong><span>Live site and saves protected</span></div>
+    <div class="d7-mini-stat"><strong>Local state</strong><span>No account sync or upload</span></div>
+    <div class="d7-mini-stat"><strong>Balanced</strong><span>World, characters and systems</span></div>
+  </div>
+  <p class="d7-upgrade-note"><strong>Safety rule:</strong> prototype UI and navigation here first. Do not alter canonical saves, production assets, the live website, or native Godot systems without a separate approval.</p>
+</section>
 <section class="command-overview" aria-label="Sanctuary overview">
 <div class="overview-card"><span class="overline">Your sanctuary</span><strong>Mayflower</strong><small>World hub</small></div>
 <div class="overview-card"><span class="overline">Featured companion</span><strong>YOUTHSPARK_Muse</strong><small>Muse Harbor · AI Idol</small></div>
@@ -88,4 +141,41 @@
 <footer><div class="wrap"><p>Mayflower Sanctuary · Built as an evolving fantasy game-world prototype.</p><p><a href="index.html">Return to Sanctuary Home</a></p></div></footer>
 <script src="dashboard.js?v=mayflower-20261119" defer></script>
   <script src="assets/js/site-navigation.js?v=phase1" defer></script>
+
+<script id="dragonai7-dashboard-upgrade-js">
+(function(){
+  "use strict";
+  var search=document.getElementById("d7DestinationSearch");
+  var cards=Array.prototype.slice.call(document.querySelectorAll(".destination-card"));
+  var filters=Array.prototype.slice.call(document.querySelectorAll("[data-d7-filter]"));
+  var count=document.getElementById("d7ResultCount");
+  var active="all";
+  if(!search||!count)return;
+  function category(card){
+    var text=(card.className+" "+card.textContent).toLowerCase();
+    if(/destination-roster|character|companion|youthspark|muse-core/.test(text))return "character";
+    if(/destination-map|quest|journal|inventory|discovery/.test(text))return "story";
+    if(/destination-projects|gallery|workshop|world library/.test(text))return "creative";
+    if(/destination-muse|destination-worlds/.test(text))return "world";
+    return "all";
+  }
+  function apply(){
+    var q=search.value.trim().toLowerCase(),shown=0;
+    cards.forEach(function(card){
+      var matchText=!q||card.textContent.toLowerCase().indexOf(q)!==-1;
+      var c=category(card),matchCategory=active==="all"||c===active||(active==="world"&&c==="all");
+      var visible=matchText&&matchCategory;
+      card.hidden=!visible;if(visible)shown++;
+    });
+    count.textContent="Showing "+shown+" of "+cards.length+" destinations.";
+  }
+  search.addEventListener("input",apply);
+  filters.forEach(function(btn){btn.addEventListener("click",function(){
+    active=btn.getAttribute("data-d7-filter")||"all";
+    filters.forEach(function(other){other.setAttribute("aria-pressed",String(other===btn));});
+    apply();
+  });});
+  apply();
+})();
+</script>
 </body></html>
