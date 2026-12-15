@@ -30,7 +30,6 @@
       menu.className = "site-nav-menu";
       const summary = document.createElement("summary");
       summary.textContent = "Explore";
-      summary.setAttribute("aria-label", "Open Mayflower Sanctuary navigation");
       menu.append(summary);
 
       const panel = document.createElement("div");

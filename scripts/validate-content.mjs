@@ -47,6 +47,9 @@ const characters = validateCatalogue("assets/data/characters.json", "characters"
 validateCatalogue("assets/data/games.json", "games", ["id","name","genre"]);
 const locations = validateCatalogue("assets/data/locations.json", "locations", ["id","name","locationType","status","description"]);
 const quests = validateCatalogue("assets/data/quests.json", "quests", ["id","title","category","status"]);
+const regions = validateCatalogue("assets/data/regions.json", "regions", ["id","name","description","history"]);
+const landmarks = validateCatalogue("assets/data/landmarks.json", "landmarks", ["id","name","description","lore"]);
+const travelRoutes = validateCatalogue("assets/data/travel-routes.json", "routes", ["id","name","routeType"]);
 const itemData = readJson("assets/data/items.json");
 if (typeof itemData.schemaVersion !== "string") fail("items.json: missing schemaVersion");
 const items = validateCatalogue("assets/data/items.json", "items", ["id","name","category","rarity","description"]);
@@ -93,7 +96,10 @@ pass("youthspark-ai-runtime.json: disabled-by-default gateway and public-config 
 
 
 const characterIds = new Set(characters.map(x => x.id));
-const locationIds = new Set(locations.map(x => x.id));
+const regionIds = new Set(regions.map(x => x.id));
+const landmarkIds = new Set(landmarks.map(x => x.id));
+const travelRouteIds = new Set(travelRoutes.map(x => x.id));
+const locationIds = new Set([...locations, ...regions, ...landmarks].map(x => x.id));
 const questIds = new Set(quests.map(x => x.id));
 const itemIds = new Set(items.map(x => x.id));
 const currencyIds = new Set(currencies.map(x => x.id));
@@ -122,9 +128,10 @@ for (const character of characters) {
   for (const id of character.locationIds || []) if (!locationIds.has(id)) fail("characters.json: " + character.id + " references unknown location " + id);
   for (const id of character.questIds || []) if (!questIds.has(id)) fail("characters.json: " + character.id + " references unknown quest " + id);
 }
-const questCategories = new Set(["main","side","character","exploration","collection"]);
+const questCategories = new Set(["main","side","character","exploration","collection","hidden"]);
 for (const quest of quests) {
   if (!questCategories.has(quest.category)) fail("quests.json: " + quest.id + " has invalid category " + quest.category);
+  if (quest.regionId && !regionIds.has(quest.regionId)) fail("quests.json: " + quest.id + " references unknown region " + quest.regionId);
   if (!Array.isArray(quest.objectives) || quest.objectives.length < 1) fail("quests.json: " + quest.id + " must define at least one objective");
   const objectiveIds = new Set();
   for (const objective of quest.objectives || []) {
@@ -137,6 +144,22 @@ for (const quest of quests) {
   for (const id of quest.characterIds || []) if (!characterIds.has(id)) fail("quests.json: " + quest.id + " references unknown character " + id);
   for (const id of quest.locationIds || []) if (!locationIds.has(id)) fail("quests.json: " + quest.id + " references unknown location " + id);
   for (const id of quest.rewardItemIds || []) if (typeof id !== "string" || !validId(id)) fail("quests.json: " + quest.id + " has invalid reward item ID " + id);
+}
+for (const region of regions) {
+  for (const id of region.landmarkIds || []) if (!landmarkIds.has(id)) fail("regions.json: " + region.id + " references unknown landmark " + id);
+  for (const id of region.characterIds || []) if (!characterIds.has(id)) fail("regions.json: " + region.id + " references unknown character " + id);
+  for (const id of region.travelConnectionIds || []) if (!travelRouteIds.has(id)) fail("regions.json: " + region.id + " references unknown travel route " + id);
+}
+for (const landmark of landmarks) {
+  if (!regionIds.has(landmark.regionId)) fail("landmarks.json: " + landmark.id + " references unknown region " + landmark.regionId);
+  if (landmark.parentLocationId && !locationIds.has(landmark.parentLocationId)) fail("landmarks.json: " + landmark.id + " has unknown parentLocationId " + landmark.parentLocationId);
+  for (const id of landmark.associatedCharacterIds || []) if (!characterIds.has(id)) fail("landmarks.json: " + landmark.id + " references unknown character " + id);
+  for (const id of landmark.associatedQuestIds || []) if (!questIds.has(id)) fail("landmarks.json: " + landmark.id + " references unknown quest " + id);
+  for (const id of landmark.travelConnectionIds || []) if (!travelRouteIds.has(id)) fail("landmarks.json: " + landmark.id + " references unknown travel route " + id);
+}
+for (const route of travelRoutes) {
+  if (!regionIds.has(route.fromRegionId)) fail("travel-routes.json: " + route.id + " references unknown origin region " + route.fromRegionId);
+  if (!regionIds.has(route.toRegionId)) fail("travel-routes.json: " + route.id + " references unknown destination region " + route.toRegionId);
 }
 for (const item of items) {
   if (!["material","consumable","equipment","collectible","quest","cosmetic","other"].includes(item.category)) fail("items.json: "+item.id+" has invalid category "+item.category);

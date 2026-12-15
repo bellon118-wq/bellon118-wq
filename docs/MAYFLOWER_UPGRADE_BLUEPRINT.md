@@ -10,7 +10,7 @@ Mayflower Sanctuary should feel like a living fantasy RPG universe, not a set of
 The first release remains a static GitHub Pages experience. Backend persistence, live AI, voice and multiplayer are future integrations and must not be represented as active until implemented and verified.
 
 ## Product pillars
-1. **World first:** immersive sanctuary gateway, regions, map and location pages.
+1. **World first:** immersive sanctuary gateway and the Mayflower Sanctuary World Portal for regions, landmarks, routes, and location records.
 2. **Characters matter:** profiles connect to stories, quests, places, art and collections.
 3. **Exploration has purpose:** discovery, codex entries, quests, achievements and collections share IDs.
 4. **YouthSpark is consistent:** canonical identity, movement, expression, voice direction and memory boundaries.
@@ -20,7 +20,7 @@ The first release remains a static GitHub Pages experience. Backend persistence,
 ## Navigation and information architecture
 ### Primary game navigation
 - Sanctuary / Command Deck
-- World Map
+- World Portal
 - Characters
 - Quests
 - Collections
@@ -51,7 +51,7 @@ The first release remains a static GitHub Pages experience. Backend persistence,
 |---|---|---|---|---|---|
 | Sanctuary homepage | Immersive entry, featured story and gateways | Existing rich single-page game layer | Global nav, shared data, assets | Refine hierarchy; prioritize Continue/Explore/Quests; retain summon, controls and existing sections | Smoke all controls; intro skip/replay; keyboard/mobile |
 | Command Deck | Player dashboard and quick travel | New draft page; checklist uses localStorage | Route registry, quest data, shared styles | Convert cards into status-aware links; add player snapshot and real quest links; avoid fake stats | Links, progress state, reset, storage failure |
-| World map | Discover regions and places | Schematic interactive SVG with pan/zoom | Region/location data, characters, quests, art | Create normalized location IDs; detail panel; region/quest/character links; later replace schematic art with approved map artwork | Touch pan/zoom, marker selection, focus, map bounds |
+| World Portal | Discover proposed regions, places, routes, quests, and character links | Populated catalogue-driven schematic with browser-local progress; not geographic or to scale | Region, landmark, route, character, and quest catalogues | Owner approval for proposed content, geography, route metrics, artwork, NPC details, and canon; backend/game state remains future work | Record relationships, linked profiles, local progress, accessibility, mobile and desktop layout |
 | Character encyclopedia | Discover characters/NPCs | Roster + individual profiles + placeholders | Character canon, art, factions, location and quest links | Standard profile schema; status/rarity/tags; related content panels; preserve placeholder states | Search/filter, profile routing, missing art |
 | YouthSpark / Muse-Core | Consistent companion and future persistent AI | Extensive canon and animation guides; browser-local companion prototype; Muse-Core schema proposal | Canon version, memory schema, consent, API, voice adapter | Separate canon from user state; define memory lifecycle, retrieval, relationship state, voice profile and provider adapter; implement backend only after security/privacy design | Canon tests, memory permission/retention, dialogue consistency, voice fallback |
 | Quest/story engine | Structured tasks and narrative progression | Homepage interactions and Command Deck checklist; no shared quest service | Quest definitions, event log, characters, locations | Define quest/step/objective/reward/event IDs; implement deterministic local prototype first; API later | State transitions, prerequisites, persistence boundaries |
@@ -226,3 +226,6 @@ A dedicated Inventory & Collections page, versioned item/currency/collection cat
 
 ## Phase 2.3 implementation update — 2026-11-19
 A Discovery Journal now connects the canonical location catalogue to a guest-local exploration record. Discovery targets use stable location IDs; the Gallery reads the same local record to show exploration progress, while the existing artwork archive remains accessible and is not artificially locked. Collectible discovery definitions remain empty until approved item records exist. Recording a location discovery is a manual prototype action, not automatic game-world sensing, and does not grant an item or reward. See `docs/PHASE_2_3_COLLECTION_DISCOVERY.md`.
+
+## World Portal V3 content update — 2026-12-15
+The official project identity is **Mayflower Sanctuary World Portal**. The populated draft catalogues now contain 10 regions, 50 landmarks, 20 proposed travel routes, and 115 proposed quests (25 main, 50 side, 20 character, 10 exploration, and 10 hidden), linked to 15 character records. One shared profile route renders region and requested character entries. All new worldbuilding and numerical estimates are pending owner approval; artwork is not supplied, and the static site does not simulate weather, NPC/secret/card discovery, or game-world quest state. Discovery and quest progress remain browser-local prototypes. This update supersedes earlier phase notes that described these catalogues as empty.

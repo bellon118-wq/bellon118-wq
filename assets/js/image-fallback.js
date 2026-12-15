@@ -20,7 +20,9 @@
     image.dataset.fallbackApplied = 'true';
     image.alt = image.dataset.fallbackAlt || 'Abstract character artwork placeholder';
     image.classList.add('is-image-fallback');
-    image.src = image.dataset.imageFallback;
+    const fallbackUrl = new URL(image.dataset.imageFallback, document.baseURI);
+    fallbackUrl.searchParams.set('v', 'world-portal-v3-1');
+    image.src = fallbackUrl.href;
   }
 
   document.addEventListener('error', handleImageError, true);

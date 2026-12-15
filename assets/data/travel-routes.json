@@ -1,0 +1,507 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentStatus": "proposed-unapproved",
+  "approvalNotice": "Route geometry, distance, time, danger, access, and requirements are fictional draft estimates pending owner approval.",
+  "routes": [
+    {
+      "id": "route-aurelia-valebloom-road",
+      "name": "Aurelia–Valebloom Pilgrim Road",
+      "fromRegionId": "saint-aurelia",
+      "toRegionId": "valebloom",
+      "routeType": "road",
+      "distanceKm": {
+        "value": 14,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 35,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 1,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "No draft gate; verify the surface and distance."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-valebloom-rosewood-trail",
+      "name": "Valebloom–Rosewood Fern Trail",
+      "fromRegionId": "valebloom",
+      "toRegionId": "rosewood-forest",
+      "routeType": "forest-trail",
+      "distanceKm": {
+        "value": 11,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 45,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 2,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "Stay on the marked trail in the draft route."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-rosewood-silvermere-road",
+      "name": "Rosewood–Silvermere Canopy Road",
+      "fromRegionId": "rosewood-forest",
+      "toRegionId": "silvermere",
+      "routeType": "road",
+      "distanceKm": {
+        "value": 18,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 50,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 2,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "No draft gate; daylight travel proposed."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-silvermere-emerald-waterway",
+      "name": "Silvermere–Emerald Bay Waterway",
+      "fromRegionId": "silvermere",
+      "toRegionId": "emerald-bay",
+      "routeType": "waterway",
+      "distanceKm": {
+        "value": 23,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 70,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 3,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "Boat passage proposed; weather check required."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-emerald-marsh-boardwalk",
+      "name": "Emerald Bay–Whispering Marsh Boardwalk",
+      "fromRegionId": "emerald-bay",
+      "toRegionId": "whispering-marsh",
+      "routeType": "sanctuary-path",
+      "distanceKm": {
+        "value": 16,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 65,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 3,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "Use raised path; high-water closure proposed."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-marsh-bloom-roottrail",
+      "name": "Whispering Marsh–Ancient Bloom Root Trail",
+      "fromRegionId": "whispering-marsh",
+      "toRegionId": "ancient-bloom-basin",
+      "routeType": "forest-trail",
+      "distanceKm": {
+        "value": 12,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 55,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 4,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "Guide recommended in the draft route."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-bloom-moonpetal-pass",
+      "name": "Ancient Bloom–Moonpetal Pass",
+      "fromRegionId": "ancient-bloom-basin",
+      "toRegionId": "moonpetal-highlands",
+      "routeType": "road",
+      "distanceKm": {
+        "value": 21,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 80,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 5,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "Weather window and warm gear proposed."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-moonpetal-starfall-ridge",
+      "name": "Moonpetal–Starfall Ridge Path",
+      "fromRegionId": "moonpetal-highlands",
+      "toRegionId": "starfall-reach",
+      "routeType": "forest-trail",
+      "distanceKm": {
+        "value": 17,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 75,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 5,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "Clear-weather crossing proposed."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-starfall-verdant-way",
+      "name": "Starfall–Verdant Way",
+      "fromRegionId": "starfall-reach",
+      "toRegionId": "verdant-frontier",
+      "routeType": "road",
+      "distanceKm": {
+        "value": 19,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 60,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 3,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "No draft gate; check the beacon notice."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-verdant-aurelia-sanctuary-path",
+      "name": "Verdant–Aurelia Sanctuary Path",
+      "fromRegionId": "verdant-frontier",
+      "toRegionId": "saint-aurelia",
+      "routeType": "sanctuary-path",
+      "distanceKm": {
+        "value": 15,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 45,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 2,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "No draft gate; public footpath proposed."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-aurelia-rosewood-orchard-way",
+      "name": "Aurelia–Rosewood Orchard Way",
+      "fromRegionId": "saint-aurelia",
+      "toRegionId": "rosewood-forest",
+      "routeType": "road",
+      "distanceKm": {
+        "value": 20,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 55,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 2,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "No draft gate; daylight travel proposed."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-valebloom-silvermere-canal",
+      "name": "Valebloom–Silvermere Canal",
+      "fromRegionId": "valebloom",
+      "toRegionId": "silvermere",
+      "routeType": "waterway",
+      "distanceKm": {
+        "value": 25,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 85,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 3,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "Boat and current conditions proposed."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-rosewood-marsh-reedtrail",
+      "name": "Rosewood–Whispering Marsh Reed Trail",
+      "fromRegionId": "rosewood-forest",
+      "toRegionId": "whispering-marsh",
+      "routeType": "forest-trail",
+      "distanceKm": {
+        "value": 13,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 60,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 4,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "Local guide proposed; boardwalk only."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-silvermere-moonpetal-highroad",
+      "name": "Silvermere–Moonpetal High Road",
+      "fromRegionId": "silvermere",
+      "toRegionId": "moonpetal-highlands",
+      "routeType": "road",
+      "distanceKm": {
+        "value": 22,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 90,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 5,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "Weather window and warm gear proposed."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-emerald-verdant-coastroad",
+      "name": "Emerald–Verdant Coast Road",
+      "fromRegionId": "emerald-bay",
+      "toRegionId": "verdant-frontier",
+      "routeType": "road",
+      "distanceKm": {
+        "value": 24,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 75,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 3,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "No draft gate; check tide notices."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-muse-harbor-waterway",
+      "name": "Muse Harbor Canal Passage",
+      "fromRegionId": "valebloom",
+      "toRegionId": "emerald-bay",
+      "routeType": "waterway",
+      "distanceKm": {
+        "value": 9,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 30,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 1,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "Small craft proposed; no equipment canonized."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-rose-sanctuary-cloister-walk",
+      "name": "Rose Sanctuary Cloister Walk",
+      "fromRegionId": "saint-aurelia",
+      "toRegionId": "valebloom",
+      "routeType": "sanctuary-path",
+      "distanceKm": {
+        "value": 3,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 12,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 1,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "known",
+      "requirements": [
+        "Public access status requires confirmation."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-hidden-rootcrown-passage",
+      "name": "Hidden Rootcrown Passage",
+      "fromRegionId": "ancient-bloom-basin",
+      "toRegionId": "verdant-frontier",
+      "routeType": "secret-route",
+      "distanceKm": {
+        "value": 8,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 40,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 5,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "hidden",
+      "requirements": [
+        "Proposed discovery clue; sealed until lore approval."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-hidden-moonwell-cut",
+      "name": "Hidden Moonwell Cut",
+      "fromRegionId": "silvermere",
+      "toRegionId": "starfall-reach",
+      "routeType": "secret-route",
+      "distanceKm": {
+        "value": 7,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 35,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 4,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "hidden",
+      "requirements": [
+        "Proposed discovery clue; route existence is unconfirmed."
+      ],
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "route-whispering-cove-ferry",
+      "name": "Whispering Marsh–Emerald Cove Ferry",
+      "fromRegionId": "whispering-marsh",
+      "toRegionId": "emerald-bay",
+      "routeType": "waterway",
+      "distanceKm": {
+        "value": 10,
+        "status": "proposed-unapproved"
+      },
+      "travelTimeMinutes": {
+        "value": 45,
+        "status": "proposed-unapproved"
+      },
+      "dangerRating": {
+        "value": 4,
+        "scale": "1-5",
+        "status": "proposed-unapproved"
+      },
+      "discoverableStatus": "hidden",
+      "requirements": [
+        "Proposed seasonal boat connection; unlock condition unapproved."
+      ],
+      "contentStatus": "proposed-unapproved"
+    }
+  ]
+}

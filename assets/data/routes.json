@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "siteId": "mayflower-sanctuary",
-  "updatedAt": "2026-11-19",
+  "updatedAt": "2026-12-15",
   "navigation": [
     {
       "id": "sanctuary-home",
@@ -61,11 +61,10 @@
     },
     {
       "id": "world-map",
-      "label": "World Map",
-      "href": "index.html#map",
+      "label": "World Portal",
+      "href": "world-map.html",
       "group": "game",
-      "description": "Explore the current interactive sanctuary map.",
-      "activeHash": "#map"
+      "description": "Explore proposed regions, landmarks, routes, quests, and character connections in the Mayflower Sanctuary World Portal."
     },
     {
       "id": "characters",
@@ -73,6 +72,27 @@
       "href": "characters.html",
       "group": "game",
       "description": "Browse character profiles and roster entries."
+    },
+    {
+      "id": "gameplay",
+      "label": "Gameplay",
+      "href": "gameplay.html",
+      "group": "game",
+      "description": "Review planned gameplay areas and current browser prototypes."
+    },
+    {
+      "id": "cards-arts",
+      "label": "Cards & Arts",
+      "href": "cards-arts.html",
+      "group": "game",
+      "description": "Browse card and ability categories awaiting confirmed art and definitions."
+    },
+    {
+      "id": "development-updates",
+      "label": "Development Updates",
+      "href": "updates.html",
+      "group": "game",
+      "description": "Read the current project snapshot and proposed development roadmap."
     },
     {
       "id": "muse-harbor",
@@ -83,7 +103,7 @@
     },
     {
       "id": "gallery",
-      "label": "Gallery",
+      "label": "Media Gallery",
       "href": "gallery.html",
       "group": "game",
       "description": "Browse the current artwork archive."
@@ -118,7 +138,7 @@
     },
     {
       "id": "connect",
-      "label": "Connect",
+      "label": "Contact",
       "href": "connect.html",
       "group": "community",
       "description": "Find community and contact destinations."
@@ -170,6 +190,30 @@
     {
       "id": "youthspark-dialogue",
       "path": "youthspark-dialogue.html",
+      "kind": "page",
+      "status": "active"
+    },
+    {
+      "id": "world-map",
+      "path": "world-map.html",
+      "kind": "page",
+      "status": "active"
+    },
+    {
+      "id": "gameplay",
+      "path": "gameplay.html",
+      "kind": "page",
+      "status": "active"
+    },
+    {
+      "id": "cards-arts",
+      "path": "cards-arts.html",
+      "kind": "page",
+      "status": "active"
+    },
+    {
+      "id": "development-updates",
+      "path": "updates.html",
       "kind": "page",
       "status": "active"
     },

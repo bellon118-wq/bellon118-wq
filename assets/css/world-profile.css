@@ -1,0 +1,29 @@
+.world-profile-page{--portal-bg:#091812;--portal-panel:#10251e;--portal-line:rgba(188,202,198,.22);--portal-muted:#bdcbc5;--portal-ivory:#f3ebdd;--portal-teal:#2ea991;--portal-gold:#c9a96e;min-height:100vh;background:radial-gradient(ellipse at 70% 8%,rgba(46,169,145,.16),transparent 42rem),var(--portal-bg);color:var(--portal-ivory)}
+.world-profile-shell{width:min(1280px,100%);margin:0 auto;padding:clamp(1rem,3vw,2.4rem)}
+.world-profile-status{min-height:1.2rem;color:var(--portal-muted);font-size:.82rem}
+.world-profile-error{padding:1.2rem;border:1px solid #d995b0;color:var(--portal-ivory)}
+.world-profile-hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:clamp(1.2rem,4vw,3rem);align-items:center;padding:clamp(1.4rem,4vw,3rem) 0;border-bottom:1px solid var(--portal-line)}
+.world-profile-label{margin:0 0 .65rem;color:var(--portal-gold);font-size:.75rem;letter-spacing:.14em;text-transform:uppercase}
+.world-profile-hero h1{max-width:14ch;margin:0;font:400 clamp(2.4rem,6vw,5.2rem)/.98 "Bahnschrift SemiLight","Bahnschrift","Segoe UI",sans-serif;letter-spacing:-.025em}
+.world-profile-lede{max-width:66ch;margin:1rem 0;color:var(--portal-muted);font-size:1rem;line-height:1.7}
+.world-profile-approval{max-width:68ch;padding:.7rem 0;border-top:1px solid var(--portal-line);color:#e7ce99;font-size:.8rem;line-height:1.55}
+.world-profile-actions{display:flex;flex-wrap:wrap;gap:.65rem;margin-top:1.15rem}
+.world-profile-art{display:grid;min-height:250px;place-items:center;padding:1.5rem;border:1px solid var(--portal-line);background:linear-gradient(145deg,rgba(46,169,145,.12),rgba(9,24,18,.3));color:var(--portal-muted);text-align:center;font-size:.84rem;line-height:1.6}
+.world-profile-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:1.2rem 0;border-top:1px solid var(--portal-line);border-bottom:1px solid var(--portal-line)}
+.world-profile-facts div{padding:.8rem 1rem;border-right:1px solid var(--portal-line)}
+.world-profile-facts div:last-child{border:0}
+.world-profile-facts dt{color:var(--portal-muted);font-size:.7rem;text-transform:uppercase;letter-spacing:.09em}
+.world-profile-facts dd{margin:.35rem 0 0;color:var(--portal-ivory);font-size:.88rem;line-height:1.45}
+.world-profile-sections{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(1.5rem,4vw,3rem)}
+.world-profile-section{padding:1.2rem 0;border-bottom:1px solid var(--portal-line)}
+.world-profile-section h2{margin:0 0 .65rem;font:400 1.35rem "Bahnschrift SemiLight","Bahnschrift","Segoe UI",sans-serif}
+.world-profile-section p{color:var(--portal-muted);line-height:1.6}
+.world-profile-list{display:grid;gap:.75rem;margin:0;padding:0;list-style:none}
+.world-profile-list li{padding:.65rem 0;border-top:1px solid rgba(188,202,198,.12)}
+.world-profile-list a{color:#c6e3e5}
+.world-profile-list strong{display:block;color:var(--portal-ivory);font-weight:600}
+.world-profile-list span,.world-profile-list small{display:block;margin-top:.25rem;color:var(--portal-muted);line-height:1.55}
+.world-profile-tag{display:inline-block;margin:.35rem .35rem 0 0;padding:.2rem .4rem;border:1px solid rgba(201,169,110,.45);color:#e7ce99;font-size:.65rem}
+.world-profile-page :focus-visible{outline:2px solid var(--portal-gold);outline-offset:3px}
+@media(max-width:760px){.world-profile-hero{grid-template-columns:1fr}.world-profile-art{min-height:140px}.world-profile-facts{grid-template-columns:repeat(2,minmax(0,1fr))}.world-profile-facts div:nth-child(2){border-right:0}.world-profile-facts div:nth-child(-n+2){border-bottom:1px solid var(--portal-line)}}
+@media(max-width:520px){.world-profile-sections{grid-template-columns:1fr}.world-profile-facts dd{font-size:.8rem}}

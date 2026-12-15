@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<meta name="description" content="Explore the Mayflower Sanctuary World Portal: proposed regions, landmarks, routes, quests, and character connections.">
+<title>World Portal | Mayflower Sanctuary</title>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="game.css">
+<link rel="stylesheet" href="assets/css/showcase.css">
+<link rel="stylesheet" href="assets/css/site-navigation.css">
+<link rel="stylesheet" href="assets/css/world-map.css?v=world-portal-v3-1">
+</head>
+<body class="showcase-page atlas-page">
+<a class="skip-link" href="#main">Skip to World Portal</a>
+<nav aria-label="Site navigation"><div class="nav-inner">
+  <a class="brand" href="index.html">Mayflower <span>Sanctuary</span></a>
+  <a class="navlink" href="world-map.html" aria-current="page">World Portal</a>
+  <a class="navlink" href="characters.html">Characters</a>
+  <a class="navlink" href="gameplay.html">Gameplay</a>
+  <a class="navlink" href="cards-arts.html">Cards &amp; Arts</a>
+  <a class="navlink" href="updates.html">Development Updates</a>
+  <a class="navlink" href="gallery.html">Media Gallery</a>
+  <a class="navlink" href="about.html">About</a>
+  <a class="navlink" href="connect.html">Contact</a>
+</div></nav>
+<main id="main" class="atlas-shell">
+  <header class="atlas-heading">
+    <div>
+      <p class="atlas-eyebrow">Mayflower Sanctuary · World Portal</p>
+      <h1>World Portal</h1>
+      <p class="atlas-lede">Explore a proposed world catalogue of regions, landmarks, travel links, quests, and character connections. This schematic is not to scale.</p>
+    </div>
+    <p class="atlas-source">WORLD DATA<br><strong>Draft catalogue · 115 quest records</strong></p>
+  </header>
+
+  <nav class="atlas-tools" aria-label="World exploration tools">
+    <a class="atlas-tool is-current" href="world-map.html" aria-current="page">World Portal</a>
+    <button class="atlas-tool" type="button" data-filter="region" disabled aria-describedby="region-note">Regions <span data-count="region">0</span></button>
+    <a class="atlas-tool" href="quests.html">Quests <span data-quest-count>0</span></a>
+    <a class="atlas-tool" href="characters.html">Characters</a>
+    <button class="atlas-tool" type="button" data-filter="landmark">Landmarks <span data-count="landmark">0</span></button>
+    <a class="atlas-tool" href="#atlas-index">Codex <span data-location-count>0</span></a>
+    <a class="atlas-tool" href="inventory.html">Collections</a>
+    <details class="atlas-settings">
+      <summary class="atlas-tool">Settings</summary>
+      <div class="atlas-settings-panel">
+        <label><input id="atlas-reduced-motion" type="checkbox"> Reduce interface motion</label>
+        <button id="clear-atlas-progress" class="atlas-text-button" type="button">Clear local visit progress</button>
+        <p>Your visit notes stay in this browser. They are not game saves or synced accounts.</p>
+      </div>
+    </details>
+  </nav>
+
+  <p id="region-note" class="atlas-visually-hidden">Filter the proposed region records in the World Portal.</p>
+  <p class="atlas-approval-notice">Worldbuilding draft · Region histories, populations, routes, landmarks, characters, quests, and rewards are proposals pending owner approval. Artwork, real game-state, and canonical lore have not been supplied.</p>
+  <p id="atlas-status" class="atlas-status" role="status" aria-live="polite">Loading world catalogues…</p>
+
+  <div id="atlas-app" class="atlas-layout" hidden>
+    <aside class="atlas-rail" aria-label="World overview and location filters">
+      <section class="atlas-rail-section atlas-position">
+        <h2>Portal focus</h2>
+        <p class="atlas-dim">Current region</p>
+        <strong id="focus-region">Not recorded</strong>
+        <p class="atlas-dim">Current location</p>
+        <strong id="focus-rail">Mayflower Sanctuary</strong>
+      </section>
+      <section class="atlas-rail-section">
+        <h2>World conditions</h2>
+        <dl class="atlas-facts">
+          <div><dt>Weather</dt><dd>Not supplied</dd></div>
+          <div><dt>Population</dt><dd id="focus-population">Not recorded</dd></div>
+          <div><dt>Active events</dt><dd>Not authored</dd></div>
+          <div><dt>Travel links</dt><dd id="focus-routes">Not recorded</dd></div>
+        </dl>
+      </section>
+      <section class="atlas-rail-section atlas-progress">
+        <div class="atlas-progress-heading"><h2>My exploration</h2><strong id="progress-value">0%</strong></div>
+        <progress id="progress-bar" max="1" value="0" aria-label="Documented locations visited in this browser"></progress>
+        <p id="progress-label" class="atlas-dim">0 records viewed · stored in this browser</p>
+      </section>
+      <section class="atlas-rail-section" id="atlas-index">
+        <h2>Location index</h2>
+        <label class="atlas-search-label" for="location-search">Find a world record</label>
+        <input id="location-search" class="atlas-search" type="search" autocomplete="off" placeholder="Search regions, landmarks, lore">
+        <div class="atlas-filters" role="group" aria-label="Filter locations by recorded type">
+          <button type="button" data-filter="all" aria-pressed="true">All <span data-count="all">0</span></button>
+          <button type="button" data-filter="world">World <span data-count="world">0</span></button>
+          <button type="button" data-filter="region">Regions <span data-count="region">0</span></button>
+          <button type="button" data-filter="district">Districts <span data-count="district">0</span></button>
+          <button type="button" data-filter="landmark">Landmarks <span data-count="landmark">0</span></button>
+        </div>
+        <ol id="location-list" class="atlas-location-list" aria-label="Documented location records"></ol>
+        <p id="location-empty" class="atlas-empty" hidden>No location records match this filter.</p>
+      </section>
+    </aside>
+
+    <section class="atlas-map-panel" aria-labelledby="map-panel-title">
+      <div class="atlas-map-heading">
+        <div>        <h2 id="map-panel-title">World relationships</h2><p>Catalogue structure and proposed travel routes · schematic, not to scale</p></div>
+        <div class="atlas-zoom" role="group" aria-label="Diagram zoom controls">
+          <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+          <output id="zoom-level" aria-live="polite">100%</output>
+          <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" id="zoom-reset">Reset</button>
+        </div>
+      </div>
+      <div class="atlas-map-frame">
+        <div class="atlas-map-art" aria-hidden="true"></div>
+        <div class="atlas-map-caption">Schematic relationships · no geographic coordinates</div>
+        <div class="atlas-map-scroll" tabindex="0" aria-label="Scrollable World Portal relationship and route diagram">
+          <svg id="location-map" class="atlas-map-svg" viewBox="0 0 1000 570" role="group" aria-label="Schematic region, landmark, and route relationships. Select a record to inspect details."></svg>
+        </div>
+        <p class="atlas-diagram-note">Node placement is diagrammatic. Route arcs are proposed connections; not geography or directions.</p>
+      </div>
+      <div class="atlas-map-legend"><span><i class="legend-world"></i>World</span><span><i class="legend-region"></i>Region</span><span><i class="legend-landmark"></i>Landmark</span><span><i class="legend-route"></i>Proposed route</span><span><i class="legend-visited"></i>Viewed here</span></div>
+      <div class="atlas-bottom-hud" aria-label="Atlas readout">
+        <div><span>Coordinates</span><strong>Not charted</strong></div>
+        <div><span>Travel routes</span><strong id="hud-travel">Select a place</strong></div>
+        <div><span>Selected place</span><strong id="hud-location">Mayflower Sanctuary</strong></div>
+        <div><span>Next step</span><strong id="next-step">Select a documented location</strong></div>
+      </div>
+    </section>
+
+    <aside id="location-detail" class="atlas-detail" aria-labelledby="detail-title">
+      <p class="atlas-detail-overline">LOCATION RECORD</p>
+      <h2 id="detail-title" aria-live="polite">Mayflower Sanctuary</h2>
+      <p id="detail-type" class="atlas-detail-type"></p>
+      <p id="detail-discovery" class="atlas-discovery"></p>
+      <p id="detail-description" class="atlas-description"></p>
+      <dl id="detail-facts" class="atlas-detail-facts"></dl>
+      <a id="open-profile" class="atlas-open-link" href="characters.html" hidden>Open full record ↗</a>
+      <section class="atlas-detail-section">
+        <h3>Linked characters</h3>
+        <ul id="detail-characters"></ul>
+      </section>
+      <section class="atlas-detail-section">
+        <h3>Quest links</h3>
+        <p id="detail-quests"></p>
+      </section>
+      <section class="atlas-detail-section">
+        <h3>Story &amp; events</h3>
+        <p id="detail-history"></p>
+      </section>
+      <p class="atlas-next-hint" id="detail-next"></p>
+      <a id="open-location" class="atlas-open-link" href="world-map.html">View catalogue entry ↗</a>
+    </aside>
+  </div>
+  <noscript><p class="atlas-noscript">Enable JavaScript to load the World Portal catalogues and use the local exploration controls. Draft records live in <code>assets/data/regions.json</code>, <code>assets/data/landmarks.json</code>, <code>assets/data/travel-routes.json</code>, and <code>assets/data/quests.json</code>.</p></noscript>
+</main>
+<script src="assets/js/world-map.js?v=world-portal-v3-1" defer></script>
+<script src="assets/js/site-navigation.js?v=world-portal-v3-1" defer></script>
+</body>
+</html>

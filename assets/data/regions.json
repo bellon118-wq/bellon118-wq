@@ -1,0 +1,377 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentStatus": "proposed-unapproved",
+  "approvalNotice": "Regional descriptions, histories, population estimates, associations, difficulty ratings, travel links, and progress baselines are proposed worldbuilding pending owner approval.",
+  "regions": [
+    {
+      "id": "saint-aurelia",
+      "name": "Saint Aurelia",
+      "description": "A cathedral district of rose-stone terraces, sheltered courts, and quiet pilgrimage paths. Its proposed identity centers on caretaking, memory, and shared refuge.",
+      "history": "Draft history: the settlement grew around a bell tower whose keepers offered a night-light to travelers. This original account awaits approval.",
+      "population": {
+        "estimatedCount": 3100,
+        "unit": "residents",
+        "status": "proposed-unapproved"
+      },
+      "travelConnectionIds": [
+        "route-aurelia-valebloom-road",
+        "route-verdant-aurelia-sanctuary-path",
+        "route-aurelia-rosewood-orchard-way",
+        "route-rose-sanctuary-cloister-walk"
+      ],
+      "landmarkIds": [
+        "saint-aurelia-cathedral",
+        "rose",
+        "cloister-of-quiet-bells",
+        "pilgrims-star-steps",
+        "angel-gate-bridge"
+      ],
+      "characterIds": [
+        "seraphina-valebloom",
+        "maelin-voss"
+      ],
+      "questCount": 14,
+      "profileHref": "characters/world-profile.html?region=saint-aurelia",
+      "discoveryPercentage": 0,
+      "difficultyRating": 3,
+      "artwork": null,
+      "artworkStatus": "Awaiting owner-approved original regional artwork; no map image is implied.",
+      "atmosphere": "Bell tones, rose-stone warmth, candlelit cloisters, and measured quiet.",
+      "contentStatus": "proposed-unapproved",
+      "progressNote": "0% is a proposed fresh-save baseline, not a measured player record."
+    },
+    {
+      "id": "valebloom",
+      "name": "Valebloom",
+      "description": "A cultivated waterside region of flowering walks, gardens, and creative gathering places. Muse Harbor and its garden and waterway concepts are provisionally situated here.",
+      "history": "Draft history: gardeners and makers shaped the banks into a public commons. This account is a proposal, not confirmed canon.",
+      "population": {
+        "estimatedCount": 5200,
+        "unit": "residents",
+        "status": "proposed-unapproved"
+      },
+      "travelConnectionIds": [
+        "route-aurelia-valebloom-road",
+        "route-valebloom-rosewood-trail",
+        "route-valebloom-silvermere-canal",
+        "route-muse-harbor-waterway",
+        "route-rose-sanctuary-cloister-walk"
+      ],
+      "landmarkIds": [
+        "valebloom-gardens",
+        "cherry-gardens",
+        "waterways",
+        "moonpetal-shrine",
+        "muse-harbor-stage"
+      ],
+      "characterIds": [
+        "youthspark-muse",
+        "pella-rowan"
+      ],
+      "questCount": 12,
+      "profileHref": "characters/world-profile.html?region=valebloom",
+      "discoveryPercentage": 0,
+      "difficultyRating": 2,
+      "artwork": null,
+      "artworkStatus": "Awaiting owner-approved original regional artwork; no map image is implied.",
+      "atmosphere": "Petal drift, bright canals, soft lanterns, and an open-air festival mood.",
+      "contentStatus": "proposed-unapproved",
+      "progressNote": "0% is a proposed fresh-save baseline, not a measured player record."
+    },
+    {
+      "id": "rosewood-forest",
+      "name": "Rosewood Forest",
+      "description": "A deep green woodland of old groves, fern paths, and wind-marked clearings. Proposed trails favor patient exploration.",
+      "history": "Draft history: woodwardens kept trail marks so visitors could return without cutting new paths. Origin and date await approval.",
+      "population": {
+        "estimatedCount": 1800,
+        "unit": "residents",
+        "status": "proposed-unapproved"
+      },
+      "travelConnectionIds": [
+        "route-valebloom-rosewood-trail",
+        "route-rosewood-silvermere-road",
+        "route-aurelia-rosewood-orchard-way",
+        "route-rosewood-marsh-reedtrail"
+      ],
+      "landmarkIds": [
+        "rosewood-forest-clearing",
+        "verdant-grove",
+        "foxglove-crossing",
+        "dewthread-falls",
+        "thornwatch-glade"
+      ],
+      "characterIds": [
+        "elaria-thornwatch",
+        "oren-fenn"
+      ],
+      "questCount": 13,
+      "profileHref": "characters/world-profile.html?region=rosewood-forest",
+      "discoveryPercentage": 0,
+      "difficultyRating": 4,
+      "artwork": null,
+      "artworkStatus": "Awaiting owner-approved original regional artwork; no map image is implied.",
+      "atmosphere": "Moss, rosewood bark, rain hush, and filtered green light.",
+      "contentStatus": "proposed-unapproved",
+      "progressNote": "0% is a proposed fresh-save baseline, not a measured player record."
+    },
+    {
+      "id": "silvermere",
+      "name": "Silvermere",
+      "description": "A lake country of reed shores, small landings, and reflective uplands. The proposed region connects waterside travel with quiet observation.",
+      "history": "Draft history: lake communities used shore lamps to coordinate crossings. This is a proposed tradition, not a confirmed event.",
+      "population": {
+        "estimatedCount": 2400,
+        "unit": "residents",
+        "status": "proposed-unapproved"
+      },
+      "travelConnectionIds": [
+        "route-rosewood-silvermere-road",
+        "route-silvermere-emerald-waterway",
+        "route-valebloom-silvermere-canal",
+        "route-silvermere-moonpetal-highroad",
+        "route-hidden-moonwell-cut"
+      ],
+      "landmarkIds": [
+        "silvermere-lake",
+        "glassboat-pier",
+        "moonwell-inlet",
+        "mirrorstone-ledge",
+        "reedlight-island"
+      ],
+      "characterIds": [
+        "lyra-windmere",
+        "tavi-mere"
+      ],
+      "questCount": 12,
+      "profileHref": "characters/world-profile.html?region=silvermere",
+      "discoveryPercentage": 0,
+      "difficultyRating": 3,
+      "artwork": null,
+      "artworkStatus": "Awaiting owner-approved original regional artwork; no map image is implied.",
+      "atmosphere": "Silver water, cool breezes, reed song, and moonlit reflections.",
+      "contentStatus": "proposed-unapproved",
+      "progressNote": "0% is a proposed fresh-save baseline, not a measured player record."
+    },
+    {
+      "id": "emerald-bay",
+      "name": "Emerald Bay",
+      "description": "A sheltered coast of piers, tide steps, and market coves. Proposed routes link harbor work with the wider sanctuary.",
+      "history": "Draft history: the bay's first beacon was maintained by rotating crews. No official chronology has been supplied.",
+      "population": {
+        "estimatedCount": 6100,
+        "unit": "residents",
+        "status": "proposed-unapproved"
+      },
+      "travelConnectionIds": [
+        "route-silvermere-emerald-waterway",
+        "route-emerald-marsh-boardwalk",
+        "route-emerald-verdant-coastroad",
+        "route-muse-harbor-waterway",
+        "route-whispering-cove-ferry"
+      ],
+      "landmarkIds": [
+        "emerald-bay-coast",
+        "saltglass-lighthouse",
+        "gullsong-market",
+        "tidebell-arch",
+        "pearlcurrent-jetty"
+      ],
+      "characterIds": [
+        "youthspark-muse",
+        "nella-tide"
+      ],
+      "questCount": 13,
+      "profileHref": "characters/world-profile.html?region=emerald-bay",
+      "discoveryPercentage": 0,
+      "difficultyRating": 3,
+      "artwork": null,
+      "artworkStatus": "Awaiting owner-approved original regional artwork; no map image is implied.",
+      "atmosphere": "Salt air, green-blue water, gull calls, and busy morning markets.",
+      "contentStatus": "proposed-unapproved",
+      "progressNote": "0% is a proposed fresh-save baseline, not a measured player record."
+    },
+    {
+      "id": "whispering-marsh",
+      "name": "Whispering Marsh",
+      "description": "A wetland of boardwalks, still pools, and reed islands. Its proposed routes are narrow and weather-sensitive.",
+      "history": "Draft history: marsh guides kept spoken route notes as flood seasons changed safe crossings. This lore is unapproved.",
+      "population": {
+        "estimatedCount": 900,
+        "unit": "residents",
+        "status": "proposed-unapproved"
+      },
+      "travelConnectionIds": [
+        "route-emerald-marsh-boardwalk",
+        "route-marsh-bloom-roottrail",
+        "route-rosewood-marsh-reedtrail",
+        "route-whispering-cove-ferry"
+      ],
+      "landmarkIds": [
+        "whispering-marsh-wetlands",
+        "cormorant-boardwalk",
+        "hushwater-pool",
+        "pale-reed-cairn",
+        "firefly-copse"
+      ],
+      "characterIds": [
+        "elaria-thornwatch",
+        "sedge-vale"
+      ],
+      "questCount": 9,
+      "profileHref": "characters/world-profile.html?region=whispering-marsh",
+      "discoveryPercentage": 0,
+      "difficultyRating": 5,
+      "artwork": null,
+      "artworkStatus": "Awaiting owner-approved original regional artwork; no map image is implied.",
+      "atmosphere": "Mist, reed whispers, luminous insects, and careful footsteps.",
+      "contentStatus": "proposed-unapproved",
+      "progressNote": "0% is a proposed fresh-save baseline, not a measured player record."
+    },
+    {
+      "id": "ancient-bloom-basin",
+      "name": "Ancient Bloom Basin",
+      "description": "A bowl-shaped valley of weathered stone, seed chambers, and overgrown courts. This is a proposed archaeological landscape.",
+      "history": "Draft history: an earlier garden culture built meeting places around seed vaults. Culture, dates, and events require approval.",
+      "population": {
+        "estimatedCount": 1200,
+        "unit": "residents",
+        "status": "proposed-unapproved"
+      },
+      "travelConnectionIds": [
+        "route-marsh-bloom-roottrail",
+        "route-bloom-moonpetal-pass",
+        "route-hidden-rootcrown-passage"
+      ],
+      "landmarkIds": [
+        "ancient-bloom-ruins",
+        "rootcrown-vault",
+        "bloomkeepers-ring",
+        "petalstone-court",
+        "seedvault-steps"
+      ],
+      "characterIds": [
+        "seraphina-valebloom",
+        "corin-moss"
+      ],
+      "questCount": 11,
+      "profileHref": "characters/world-profile.html?region=ancient-bloom-basin",
+      "discoveryPercentage": 0,
+      "difficultyRating": 6,
+      "artwork": null,
+      "artworkStatus": "Awaiting owner-approved original regional artwork; no map image is implied.",
+      "atmosphere": "Dusty petals, root-shadowed stone, warm earth, and long echoes.",
+      "contentStatus": "proposed-unapproved",
+      "progressNote": "0% is a proposed fresh-save baseline, not a measured player record."
+    },
+    {
+      "id": "moonpetal-highlands",
+      "name": "Moonpetal Highlands",
+      "description": "A highland shelf of observatories, wind passes, and frost-bright flowers. Proposed paths reward preparation and clear weather.",
+      "history": "Draft history: sky-watchers marked seasonal changes for lowland travelers. This practice is a new proposal.",
+      "population": {
+        "estimatedCount": 730,
+        "unit": "residents",
+        "status": "proposed-unapproved"
+      },
+      "travelConnectionIds": [
+        "route-bloom-moonpetal-pass",
+        "route-moonpetal-starfall-ridge",
+        "route-silvermere-moonpetal-highroad"
+      ],
+      "landmarkIds": [
+        "moonpetal-highlands-shelf",
+        "cloudstep-pass",
+        "silverwind-observatory",
+        "frostpetal-tor",
+        "bellwether-perch"
+      ],
+      "characterIds": [
+        "lyra-windmere",
+        "aeli-orn"
+      ],
+      "questCount": 9,
+      "profileHref": "characters/world-profile.html?region=moonpetal-highlands",
+      "discoveryPercentage": 0,
+      "difficultyRating": 7,
+      "artwork": null,
+      "artworkStatus": "Awaiting owner-approved original regional artwork; no map image is implied.",
+      "atmosphere": "Thin air, silver grass, star clarity, and cold moonlight.",
+      "contentStatus": "proposed-unapproved",
+      "progressNote": "0% is a proposed fresh-save baseline, not a measured player record."
+    },
+    {
+      "id": "starfall-reach",
+      "name": "Starfall Reach",
+      "description": "An open upland of beacon points, dark-sky overlooks, and scattered impact-glass. All celestial history here is proposed fiction.",
+      "history": "Draft history: travelers shared sky observations from a common ridge; no starfall event or date is established.",
+      "population": {
+        "estimatedCount": 1500,
+        "unit": "residents",
+        "status": "proposed-unapproved"
+      },
+      "travelConnectionIds": [
+        "route-moonpetal-starfall-ridge",
+        "route-starfall-verdant-way",
+        "route-hidden-moonwell-cut"
+      ],
+      "landmarkIds": [
+        "starfall-observatory",
+        "cometglass-shore",
+        "fallen-star-grove",
+        "duskward-beacon",
+        "skyloom-causeway"
+      ],
+      "characterIds": [
+        "lyra-windmere",
+        "vessa-lark"
+      ],
+      "questCount": 10,
+      "profileHref": "characters/world-profile.html?region=starfall-reach",
+      "discoveryPercentage": 0,
+      "difficultyRating": 6,
+      "artwork": null,
+      "artworkStatus": "Awaiting owner-approved original regional artwork; no map image is implied.",
+      "atmosphere": "Wide night skies, blue dusk, wind-carved grass, and distant lights.",
+      "contentStatus": "proposed-unapproved",
+      "progressNote": "0% is a proposed fresh-save baseline, not a measured player record."
+    },
+    {
+      "id": "verdant-frontier",
+      "name": "Verdant Frontier",
+      "description": "A borderland of orchard clearings, caravan yards, and new-growth corridors. Its proposed identity is exchange between settled routes and open country.",
+      "history": "Draft history: rest stops were maintained by rotating hosts rather than a single authority. This is draft setting material.",
+      "population": {
+        "estimatedCount": 2800,
+        "unit": "residents",
+        "status": "proposed-unapproved"
+      },
+      "travelConnectionIds": [
+        "route-starfall-verdant-way",
+        "route-verdant-aurelia-sanctuary-path",
+        "route-emerald-verdant-coastroad",
+        "route-hidden-rootcrown-passage"
+      ],
+      "landmarkIds": [
+        "explorers-rest",
+        "sunward-orchard",
+        "rootbridge-crossing",
+        "dawnwell-spring",
+        "threewind-caravanserai"
+      ],
+      "characterIds": [
+        "elaria-thornwatch",
+        "rowan-kell"
+      ],
+      "questCount": 12,
+      "profileHref": "characters/world-profile.html?region=verdant-frontier",
+      "discoveryPercentage": 0,
+      "difficultyRating": 4,
+      "artwork": null,
+      "artworkStatus": "Awaiting owner-approved original regional artwork; no map image is implied.",
+      "atmosphere": "Fresh leaves, wayfinding bells, orchard shade, and road dust after rain.",
+      "contentStatus": "proposed-unapproved",
+      "progressNote": "0% is a proposed fresh-save baseline, not a measured player record."
+    }
+  ]
+}

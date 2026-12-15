@@ -2,9 +2,9 @@
    Theme: Daniel's design language + docs/WEBSITE_SPEC.md.
    Fonts use system stacks: Bahnschrift SemiLight / Bahnschrift fall back to system sans offline. */
 :root{
-  --neon-teal:#00F0FF; --hollow-blue:#8FB7FF; --graphite:#2A2A2A; --mist-grey:#E7E7EB;
-  --magenta:#FF2ED1; --peach:#FFB8A8; --gold:#D8C79A; --abyss-blue:#0A1C3A; --black:#050505;
-  --glass:rgba(18,26,46,.72); --glass2:rgba(10,28,58,.55);
+  --neon-teal:#2EA991; --hollow-blue:#83AFC2; --graphite:#26342F; --mist-grey:#BCCAC6;
+  --magenta:#D995B0; --peach:#BA806D; --gold:#C9A96E; --abyss-blue:#0A1B17; --black:#07120F;
+  --glass:rgba(18,41,35,.82); --glass2:rgba(10,27,23,.68);
 }
 h1,h2,h3,.display{font-family:"Bahnschrift SemiLight","Bahnschrift","Bahnschrift Condensed","Segoe UI",system-ui,sans-serif;font-weight:600}
 body{font-family:"Segoe UI Variable","Segoe UI",system-ui,sans-serif}
@@ -95,7 +95,7 @@ body.no-anim *,body.no-anim *::before,body.no-anim *::after{animation:none!impor
 .codex-controls{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
 .codex-controls input[type="search"]{flex:1 1 220px;padding:.6rem .8rem;border-radius:10px;border:1px solid rgba(143,183,255,.4);background:#0b1220;color:#fff;font:inherit}
 .codex-item{padding:.8rem 0;border-bottom:1px solid rgba(143,183,255,.2)}
-.codex-item h4{margin:0 0 .2rem}
+.codex-item h3{margin:0 0 .2rem}
 /* Relationship graph */
 #graphSvg{width:100%;height:auto;display:block;background:radial-gradient(ellipse at center,#0a1c3a,#050505);border-radius:18px}
 .graph-node{cursor:pointer}

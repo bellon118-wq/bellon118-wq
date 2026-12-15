@@ -11,7 +11,7 @@
 .quest-category-legend{display:flex;flex-wrap:wrap;gap:.65rem 1.1rem;color:var(--muted);font-size:.82rem}
 .quest-category-legend span{display:flex;align-items:center;gap:.4rem}
 .category-dot{width:9px;height:9px;border-radius:50%;background:var(--teal);display:inline-block}
-.category-dot.main{background:#d8c79a}.category-dot.side{background:#8fb7ff}.category-dot.character{background:#ff9fce}.category-dot.exploration{background:#00f0c8}.category-dot.collection{background:#b99aff}
+.category-dot.main{background:#d8c79a}.category-dot.side{background:#8fb7ff}.category-dot.character{background:#ff9fce}.category-dot.exploration{background:#00f0c8}.category-dot.collection{background:#b99aff}.category-dot.hidden{background:#d995b0}
 .quest-results{padding:2rem 0 1rem}
 .quest-results-heading{margin-bottom:1rem}
 .quest-card-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}

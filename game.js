@@ -288,7 +288,7 @@
     var cat = $("#codexFilter") ? $("#codexFilter").value : "All";
     var items = codex.filter(function (c) { return (cat === "All" || c.cat === cat) && (c.name.toLowerCase().indexOf(q) > -1 || c.text.toLowerCase().indexOf(q) > -1); });
     list.innerHTML = items.length ? items.map(function (c, i) {
-      return "<article class='codex-item' data-codex='" + i + "'><h4>" + c.name + " <span class='badge'>" + c.cat + "</span></h4><p>" + c.text + "</p><p><button class='chip' data-fav='" + c.name + "'>☆ Favorite</button> <button class='chip' data-open-codex='" + c.name + "'>Open entry</button></p></article>";
+      return "<article class='codex-item' data-codex='" + i + "'><h3>" + c.name + " <span class='badge'>" + c.cat + "</span></h3><p>" + c.text + "</p><p><button class='chip' data-fav='" + c.name + "'>☆ Favorite</button> <button class='chip' data-open-codex='" + c.name + "'>Open entry</button></p></article>";
     }).join("") : "<p class='muted'>No codex entries match. Try a different search or category.</p>";
     var fav = store.get("ms-favorites", []);
     $$("[data-fav]").forEach(function (b) { if (fav.indexOf(b.getAttribute("data-fav")) > -1) b.textContent = "★ Favorited"; });
@@ -422,11 +422,11 @@
     console.warn("Using the built-in world map fallback data:", error);
   });
   var mapOpened = new Set();
-  $(".map-node").forEach(function (n) {
+  $$(".map-node").forEach(function (n) {
     n.addEventListener("click", function () {
       var d = mapData[n.getAttribute("data-map")]; var p = $("#mapPanel"); if (!d || !p) return;
       p.innerHTML = "<h3>" + d.title + "</h3><p><b>Lore:</b> " + d.lore + "</p><p><b>Characters:</b> " + d.chars + "</p><p><b>History:</b> " + d.hist + "</p><p><b>Events:</b> " + d.events + "</p>";
-      mapOpened.add(d.title); if (mapOpened.size >= 3) unlock("map-discoverer", "Map Discoverer", "You opened 3 map locations.");
+      mapOpened.add(d.title); if (mapOpened.size >= 3) unlock("map-discoverer", "Portal Scout", "You opened 3 place records in the World Portal.");
       if (d.companionLocation) recordCompanionProgress("location-" + n.getAttribute("data-map"), 3);
       blip();
     });

@@ -13,6 +13,7 @@
   let quests = [];
   let characters = [];
   let locations = [];
+  let regions = [];
   let save = {schemaVersion:"1.0.0",playerId:"local-player",updatedAt:new Date().toISOString(),quests:{}};
   let storageAvailable = true;
 
@@ -50,14 +51,14 @@
     return (quest.prerequisiteQuestIds || []).every(id => save.quests[id] && save.quests[id].status === "completed");
   }
   function categoryLabel(value) {
-    return ({main:"Main Story",side:"Side Story",character:"Character Quest",exploration:"Exploration",collection:"Collection"})[value] || "Quest";
+    return ({main:"Main Story · Draft",side:"Side Story · Draft",character:"Character Quest · Draft",exploration:"Exploration · Draft",hidden:"Hidden Lead · Draft",collection:"Collection"})[value] || "Quest";
   }
   function statusLabel(value) {
-    return ({available:"Available",active:"In Progress",completed:"Completed",abandoned:"Abandoned",locked:"Locked · prerequisites", "not-started":"Available"})[value] || value;
+    return ({available:"Available to track locally",active:"In Progress · local",completed:"Completed · local",abandoned:"Abandoned · local",locked:"Locked · prerequisite/discovery pending", "not-started":"Available to track locally"})[value] || value;
   }
   function relatedNames(ids, records) {
     const index = Object.fromEntries(records.map(item => [item.id,item.name]));
-    return (ids || []).map(id => index[id] || id);
+    return [...new Set((ids || []).map(id => index[id] || id))];
   }
   function make(tag, className, text) {
     const el = document.createElement(tag);
@@ -74,11 +75,11 @@
   function updateOverview() {
     let available=0,active=0,completed=0,locked=0;
     quests.forEach(quest => {
-      if (quest.status !== "available") return;
+      if (quest.status !== "available" && quest.status !== "locked") return;
       const state = stateFor(quest);
       if (state.status === "completed") completed++;
       else if (state.status === "active") active++;
-      else if (prerequisitesMet(quest)) available++;
+      else if (prerequisitesMet(quest) && quest.visibility !== "secret") available++;
       else locked++;
     });
     $("availableCount").textContent = available;
@@ -92,7 +93,8 @@
     const card = make("article","quest-card");
     const top = make("div","quest-card-top");
     top.append(make("span","quest-category",categoryLabel(quest.category)));
-    const locked = state.status !== "active" && state.status !== "completed" && !prerequisitesMet(quest);
+    const secretLocked = quest.visibility === "secret" && state.status !== "active" && state.status !== "completed";
+    const locked = state.status !== "active" && state.status !== "completed" && (!prerequisitesMet(quest) || secretLocked);
     const visibleStatus = locked ? "locked" : (state.status === "not-started" ? "available" : state.status);
     top.append(make("span","quest-status",statusLabel(visibleStatus)));
     card.append(top,make("h3","",quest.title),make("p","",quest.summary || "Quest details will be added to the world journal."));
@@ -104,6 +106,11 @@
     const places = relatedNames(quest.locationIds,locations);
     if(chars.length) card.append(make("p","quest-related","Characters: "+chars.join(", ")));
     if(places.length) card.append(make("p","quest-related","Locations: "+places.join(", ")));
+    if(quest.mapHref) {
+      const mapLink=make("a","quest-related","Open linked World Portal record ↗");
+      mapLink.href=new URL(quest.mapHref,root).href;
+      card.append(mapLink);
+    }
     const bar = make("div","quest-progress-line");
     const fill = make("span"); fill.style.width=progress.percent+"%"; bar.append(fill); card.append(bar);
     if(state.status === "active" || state.status === "completed") {
@@ -136,8 +143,11 @@
     const actions=make("div","quest-card-actions");
     if(state.status==="not-started" || state.status==="abandoned") {
       if (locked) {
-        const needed=(quest.prerequisiteQuestIds || []).filter(id=>!save.quests[id] || save.quests[id].status!=="completed").map(id=>quests.find(item=>item.id===id)?.title || id);
-        card.append(make("p","quest-related","Complete first: "+needed.join(", ")));
+        if(secretLocked) card.append(make("p","quest-related","Hidden lead · discovery condition not authored; this draft cannot be started."));
+        else {
+          const needed=(quest.prerequisiteQuestIds || []).filter(id=>!save.quests[id] || save.quests[id].status!=="completed").map(id=>quests.find(item=>item.id===id)?.title || id);
+          card.append(make("p","quest-related","Complete first: "+needed.join(", ")));
+        }
       } else {
         const start=make("button","btn","Begin quest");
         start.type="button";start.addEventListener("click",()=>{
@@ -160,9 +170,9 @@
     const selectedCategory=category.value;
     const selectedStatus=progressFilter.value;
     const visible=quests.filter(quest=>{
-      if(quest.status!=="available") return false;
+      if(quest.status!=="available" && quest.status!=="locked") return false;
       const state=stateFor(quest);
-      const actual=(state.status==="not-started" || state.status==="abandoned") && !prerequisitesMet(quest) ? "locked" : (state.status==="not-started" || state.status==="abandoned" ? "available" : state.status);
+      const actual=(state.status==="not-started" || state.status==="abandoned") && (!prerequisitesMet(quest) || quest.visibility==="secret") ? "locked" : (state.status==="not-started" || state.status==="abandoned" ? "available" : state.status);
       if(selectedCategory!=="all" && quest.category!==selectedCategory) return false;
       if(selectedStatus!=="all" && actual!==selectedStatus) return false;
       const haystack=[quest.title,quest.summary,...relatedNames(quest.characterIds,characters),...relatedNames(quest.locationIds,locations)].join(" ").toLowerCase();
@@ -182,17 +192,20 @@
   async function load() {
     readSave();
     try {
-      const [q,c,l]=await Promise.all([
-        fetch(new URL("assets/data/quests.json",root)),
-        fetch(new URL("assets/data/characters.json",root)),
-        fetch(new URL("assets/data/locations.json",root))
+      const [q,c,l,r,m]=await Promise.all([
+        fetch(new URL("assets/data/quests.json?v=world-portal-v3-1",root)),
+        fetch(new URL("assets/data/characters.json?v=world-portal-v3-1",root)),
+        fetch(new URL("assets/data/locations.json?v=world-portal-v3-1",root)),
+        fetch(new URL("assets/data/regions.json?v=world-portal-v3-1",root)),
+        fetch(new URL("assets/data/landmarks.json?v=world-portal-v3-1",root))
       ]);
-      if(!q.ok||!c.ok||!l.ok) throw new Error("A game catalogue could not be loaded.");
-      const [qd,cd,ld]=await Promise.all([q.json(),c.json(),l.json()]);
+      if(!q.ok||!c.ok||!l.ok||!r.ok||!m.ok) throw new Error("A world catalogue could not be loaded.");
+      const [qd,cd,ld,rd,md]=await Promise.all([q.json(),c.json(),l.json(),r.json(),m.json()]);
       quests=Array.isArray(qd.quests)?qd.quests:[];
       characters=Array.isArray(cd.characters)?cd.characters:[];
-      locations=Array.isArray(ld.locations)?ld.locations:[];
-      statusLine.textContent="World catalogues connected · "+quests.length+" published quests";
+      regions=Array.isArray(rd.regions)?rd.regions:[];
+      locations=[...(Array.isArray(ld.locations)?ld.locations:[]),...regions,...(Array.isArray(md.landmarks)?md.landmarks:[])];
+      statusLine.textContent="Draft World Portal catalogue connected · "+quests.length+" proposed quest records";
       render();
     } catch(error) {
       statusLine.textContent="Quest catalogue unavailable";

@@ -8,15 +8,15 @@ web
 
 ## Users
 
-Visitors to Daniel Bellon's public GitHub profile and portfolio, including other players, people interested in creative AI, and potential collaborators.
+Visitors exploring Mayflower Sanctuary as an indie-fantasy game concept and web companion, including players, worldbuilding fans, and potential creative collaborators. Daniel's creator portfolio remains available as a secondary destination.
 
 ## Product Purpose
 
-Introduce Daniel's interests and creative work, help visitors distinguish live projects from concepts and forks, and guide them to verified project, community, and GitHub links. Success means a visitor can understand what Daniel enjoys making and find a relevant next link quickly.
+Introduce the Mayflower Sanctuary world, visual identity, character concepts, gameplay directions, populated World Portal catalogues, existing web prototypes, and development status. Help visitors distinguish confirmed source material from unapproved worldbuilding proposals and guide them to the relevant showcase or contact destination.
 
 ## Positioning
 
-A personal portfolio that connects AI experimentation, virtual entertainment, gaming, and imagined worlds. It is not a resume and is separate from the MyBlin9 company homepage.
+A polished fantasy-world showcase and modern RPG-inspired World Portal for a game-world project in development. The World Portal is the official identity for the combined region, landmark, quest, character, discovery, and travel catalogues; `world-map.html` remains only as a backwards-compatible filename. It is not a claim that a finished or shipping game exists. Daniel's creator profile and other portfolio projects remain secondary and distinct from the MyBlin9 company site.
 
 ## Operating Context
 
@@ -24,11 +24,11 @@ A public static site hosted by GitHub Pages in the `bellon118-wq/bellon118-wq` r
 
 ## Capabilities and Constraints
 
-The site is a static multi-page Mayflower Sanctuary experience with home, character dossier, searchable and faction-filtered concept roster, artwork gallery, searchable favorite games, projects, DragonAI7, and contact pages; shared content and styles are data-backed and GitHub Pages compatible. The dossier uses owner-provided profile details and playful self-ratings, not measured performance. The YOUTHSPARK_Muse entry remains a concept placeholder until its portrait, biography, abilities, and active/published status are confirmed. AI Workbench is a concept, not a released product. The MyBlin9 repository is a fork; do not imply Daniel authored upstream work. Project and game illustrations are original, unofficial mood artwork, not product screenshots or official game assets.
+The site is a static multi-page Mayflower Sanctuary experience with dedicated home, character, World Portal, gameplay, cards-and-arts, development-updates, gallery, about, and contact destinations, plus existing browser-local prototypes and supporting portfolio pages. The World Portal currently contains 10 proposed regions, 50 proposed landmarks, 20 proposed travel routes, and 115 proposed quest records. These counts describe draft catalogue entries, not approved geography or shipped game content. Population estimates, route metrics, histories, associations, NPCs, quest stories, and rewards remain visibly unapproved. Browser-local systems are not connected services. The Daniel dossier is an illustrative creator profile, not Mayflower character canon. AI Workbench is a concept, not a released product. The MyBlin9 repository is a fork; do not imply Daniel authored upstream work. Project and game illustrations are original, unofficial mood artwork, not product screenshots or official game assets.
 
 ## Brand Commitments
 
-Use Daniel Bellon's name and the tone of a curious AI creator and gamer. The user named Aion 2, Infinity Nikki, Frieren, Zenless Zone Zero, and modern fantasy MMO launch sites as visual inspiration. Preserve the distinction between personal work, concepts, and community forks.
+Use Mayflower Sanctuary's fantasy-world identity with Daniel Bellon's authorship secondary to the setting. Use the requested Emerald Teal, Sanctuary Blue, Rose Gold, Warm Ivory, Deep Forest Green, Moonlit Silver, Bloom Pink, and Cathedral Gold palette. Aion 2, Infinity Nikki, Frieren, and modern fantasy RPG sites are visual inspiration only; do not use their unlicensed assets. Preserve the distinction between confirmed canon, concepts, personal work, and community forks.
 
 ## Evidence on Hand
 
@@ -38,5 +38,7 @@ Public links: https://github.com/bellon118-wq, https://myblin9.com/, https://myb
 
 - Label concepts, live destinations, and forks accurately.
 - Use original imagery rather than representing fan art as official game material.
-- Keep the route from introduction to projects, interests, and contact direct.
+- Keep the route from introduction to characters, locations, gameplay, progress, and contact direct.
 - Prefer verified links; do not invent profiles or endorsements.
+- Do not invent character backstories, powers, shipping status, maps, or project facts; mark missing owner-approved material visibly.
+- Treat newly populated World Portal records as proposals until the owner approves their lore, geography, associations, metrics, and media.

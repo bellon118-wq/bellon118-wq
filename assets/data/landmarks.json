@@ -1,0 +1,1822 @@
+{
+  "schemaVersion": "1.0.0",
+  "contentStatus": "proposed-unapproved",
+  "approvalNotice": "Landmark lore, associations, routes, rewards, and discovery states are proposals. Image fields await owner-approved original artwork.",
+  "landmarks": [
+    {
+      "id": "saint-aurelia-cathedral",
+      "name": "Saint Aurelia Cathedral",
+      "regionId": "saint-aurelia",
+      "parentLocationId": "saint-aurelia",
+      "description": "A rose-stone cathedral with a high nave and lantern court, proposed as the region's principal gathering place.",
+      "lore": "Draft lore: the western bell sounds clearest when the court is empty.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "seraphina-valebloom",
+        "maelin-voss"
+      ],
+      "associatedQuestIds": [
+        "quest-a-lantern-for-the-quiet-gate",
+        "quest-the-bell-note-returned",
+        "quest-the-cathedral-s-open-door",
+        "quest-saint-aurelia-bellcourt-survey"
+      ],
+      "travelConnectionIds": [
+        "route-aurelia-valebloom-road",
+        "route-verdant-aurelia-sanctuary-path",
+        "route-aurelia-rosewood-orchard-way",
+        "route-rose-sanctuary-cloister-walk"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-saint-aurelia-cathedral",
+          "name": "Field note: Saint Aurelia Cathedral",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 3,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "rose",
+      "name": "Rose Sanctuary",
+      "regionId": "saint-aurelia",
+      "parentLocationId": "saint-aurelia",
+      "description": "A partially collapsed Gothic cathedral ruin with a Rose Window, Angel Statues, Cloister Gardens, Bell Tower, and Crypt; the source profile also describes crystal gardens, waterfalls, moonlight, and a huge Earth in the sky.",
+      "lore": "Source-backed profile elements are retained. Any additional history is a proposed interpretation.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "seraphina-valebloom",
+        "maelin-voss"
+      ],
+      "associatedQuestIds": [
+        "quest-three-missing-rosettes",
+        "quest-a-ledger-for-the-cloister",
+        "quest-rose-sanctuary-s-outer-walk"
+      ],
+      "travelConnectionIds": [
+        "route-aurelia-valebloom-road",
+        "route-verdant-aurelia-sanctuary-path",
+        "route-aurelia-rosewood-orchard-way",
+        "route-rose-sanctuary-cloister-walk"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-rose",
+          "name": "Field note: Rose Sanctuary",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 3,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "cloister-of-quiet-bells",
+      "name": "Cloister of Quiet Bells",
+      "regionId": "saint-aurelia",
+      "parentLocationId": "saint-aurelia",
+      "description": "A sheltered walk of small bells and enclosed planting beds beside the cathedral precinct.",
+      "lore": "Draft lore: each bell marks a different kind of welcome.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "seraphina-valebloom",
+        "maelin-voss"
+      ],
+      "associatedQuestIds": [
+        "quest-a-bell-between-shores",
+        "quest-lantern-oil-for-the-steps",
+        "quest-the-bell-s-second-answer",
+        "quest-the-third-chime"
+      ],
+      "travelConnectionIds": [
+        "route-aurelia-valebloom-road",
+        "route-verdant-aurelia-sanctuary-path",
+        "route-aurelia-rosewood-orchard-way",
+        "route-rose-sanctuary-cloister-walk"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-cloister-of-quiet-bells",
+          "name": "Field note: Cloister of Quiet Bells",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 3,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "pilgrims-star-steps",
+      "name": "Pilgrim's Star Steps",
+      "regionId": "saint-aurelia",
+      "parentLocationId": "saint-aurelia",
+      "description": "A stepped path climbing from the lower square to a star-shaped overlook.",
+      "lore": "Draft lore: travelers leave an intention at the final landing.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "seraphina-valebloom",
+        "maelin-voss"
+      ],
+      "associatedQuestIds": [
+        "quest-threads-of-the-sanctuary",
+        "quest-a-pilgrim-s-unsent-letter"
+      ],
+      "travelConnectionIds": [
+        "route-aurelia-valebloom-road",
+        "route-verdant-aurelia-sanctuary-path",
+        "route-aurelia-rosewood-orchard-way",
+        "route-rose-sanctuary-cloister-walk"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-pilgrims-star-steps",
+          "name": "Field note: Pilgrim's Star Steps",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 3,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "angel-gate-bridge",
+      "name": "Angel Gate Bridge",
+      "regionId": "saint-aurelia",
+      "parentLocationId": "saint-aurelia",
+      "description": "A narrow stone bridge framed by carved wings and weathered lamps.",
+      "lore": "Draft lore: the lamps signal that the sanctuary is open to visitors.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "seraphina-valebloom",
+        "maelin-voss"
+      ],
+      "associatedQuestIds": [
+        "quest-dust-from-the-rose-window"
+      ],
+      "travelConnectionIds": [
+        "route-aurelia-valebloom-road",
+        "route-verdant-aurelia-sanctuary-path",
+        "route-aurelia-rosewood-orchard-way",
+        "route-rose-sanctuary-cloister-walk"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-angel-gate-bridge",
+          "name": "Field note: Angel Gate Bridge",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 3,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "valebloom-gardens",
+      "name": "Valebloom Gardens",
+      "regionId": "valebloom",
+      "parentLocationId": "valebloom",
+      "description": "Cultivated beds, shaded paths, and shared seed tables along a canal.",
+      "lore": "Draft lore: gardeners trade planting notes at the first bloom of each season.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "youthspark-muse",
+        "pella-rowan"
+      ],
+      "associatedQuestIds": [
+        "quest-petals-along-the-waterline",
+        "quest-a-basket-for-the-canal",
+        "quest-petal-prompts"
+      ],
+      "travelConnectionIds": [
+        "route-aurelia-valebloom-road",
+        "route-valebloom-rosewood-trail",
+        "route-valebloom-silvermere-canal",
+        "route-muse-harbor-waterway",
+        "route-rose-sanctuary-cloister-walk"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-valebloom-gardens",
+          "name": "Field note: Valebloom Gardens",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 2,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "cherry-gardens",
+      "name": "Cherry Blossom Gardens",
+      "regionId": "valebloom",
+      "parentLocationId": "muse-harbor",
+      "description": "Gardens within Muse Harbor, preserving the existing location description.",
+      "lore": "Draft extension: a quiet side path follows petals toward the water.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "youthspark-muse",
+        "pella-rowan"
+      ],
+      "associatedQuestIds": [
+        "quest-the-stage-s-spare-ribbon",
+        "quest-an-idea-for-the-harbor-walk",
+        "quest-valebloom-canal-loop-survey"
+      ],
+      "travelConnectionIds": [
+        "route-aurelia-valebloom-road",
+        "route-valebloom-rosewood-trail",
+        "route-valebloom-silvermere-canal",
+        "route-muse-harbor-waterway",
+        "route-rose-sanctuary-cloister-walk"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-cherry-gardens",
+          "name": "Field note: Cherry Blossom Gardens",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 2,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "waterways",
+      "name": "Digital Waterways",
+      "regionId": "valebloom",
+      "parentLocationId": "muse-harbor",
+      "description": "Waterways within Muse Harbor, preserving the existing location description.",
+      "lore": "Draft extension: small light markers guide visitors along the canal after dusk.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "youthspark-muse",
+        "pella-rowan"
+      ],
+      "associatedQuestIds": [
+        "quest-a-name-for-the-new-bed"
+      ],
+      "travelConnectionIds": [
+        "route-aurelia-valebloom-road",
+        "route-valebloom-rosewood-trail",
+        "route-valebloom-silvermere-canal",
+        "route-muse-harbor-waterway",
+        "route-rose-sanctuary-cloister-walk"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-waterways",
+          "name": "Field note: Digital Waterways",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 2,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "moonpetal-shrine",
+      "name": "Moonpetal Shrine",
+      "regionId": "valebloom",
+      "parentLocationId": "valebloom",
+      "description": "A small open-sided shrine set among pale flowers at the edge of the garden walk.",
+      "lore": "Draft lore: visitors leave a single unmarked petal rather than a written wish.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "youthspark-muse",
+        "pella-rowan"
+      ],
+      "associatedQuestIds": [
+        "quest-petals-in-the-notice-box",
+        "quest-the-garden-s-unmarked-gate"
+      ],
+      "travelConnectionIds": [
+        "route-aurelia-valebloom-road",
+        "route-valebloom-rosewood-trail",
+        "route-valebloom-silvermere-canal",
+        "route-muse-harbor-waterway",
+        "route-rose-sanctuary-cloister-walk"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-moonpetal-shrine",
+          "name": "Field note: Moonpetal Shrine",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 2,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "muse-harbor-stage",
+      "name": "Muse Harbor Stage",
+      "regionId": "valebloom",
+      "parentLocationId": "muse-harbor",
+      "description": "An outdoor performance platform facing the canal and its public steps.",
+      "lore": "Draft lore: performers share the stage by neighborhood invitation.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "youthspark-muse",
+        "pella-rowan"
+      ],
+      "associatedQuestIds": [
+        "quest-the-missing-route-board",
+        "quest-the-lanterns-along-muse-harbor",
+        "quest-the-stage-s-open-invitation"
+      ],
+      "travelConnectionIds": [
+        "route-aurelia-valebloom-road",
+        "route-valebloom-rosewood-trail",
+        "route-valebloom-silvermere-canal",
+        "route-muse-harbor-waterway",
+        "route-rose-sanctuary-cloister-walk"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-muse-harbor-stage",
+          "name": "Field note: Muse Harbor Stage",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 2,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "rosewood-forest-clearing",
+      "name": "Rosewood Forest",
+      "regionId": "rosewood-forest",
+      "parentLocationId": "rosewood-forest",
+      "description": "A broad forest of rose-barked trees and soft, leaf-covered tracks.",
+      "lore": "Draft lore: old trail cuts are remembered by their wind sound.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "elaria-thornwatch",
+        "oren-fenn"
+      ],
+      "associatedQuestIds": [
+        "quest-foxglove-footpath"
+      ],
+      "travelConnectionIds": [
+        "route-valebloom-rosewood-trail",
+        "route-rosewood-silvermere-road",
+        "route-aurelia-rosewood-orchard-way",
+        "route-rosewood-marsh-reedtrail"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-rosewood-forest-clearing",
+          "name": "Field note: Rosewood Forest",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 4,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "verdant-grove",
+      "name": "Verdant Grove",
+      "regionId": "rosewood-forest",
+      "parentLocationId": "rosewood-forest",
+      "description": "A bright clearing where old trees shelter a ring of new growth.",
+      "lore": "Draft lore: the grove is tended collectively; no named founder is established.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "elaria-thornwatch",
+        "oren-fenn"
+      ],
+      "associatedQuestIds": [
+        "quest-four-wards-of-the-bloom",
+        "quest-a-warden-s-missing-mapcase",
+        "quest-two-groves-one-note"
+      ],
+      "travelConnectionIds": [
+        "route-valebloom-rosewood-trail",
+        "route-rosewood-silvermere-road",
+        "route-aurelia-rosewood-orchard-way",
+        "route-rosewood-marsh-reedtrail"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-verdant-grove",
+          "name": "Field note: Verdant Grove",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 4,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "foxglove-crossing",
+      "name": "Foxglove Crossing",
+      "regionId": "rosewood-forest",
+      "parentLocationId": "rosewood-forest",
+      "description": "A footbridge over a shallow woodland stream, bordered by wild foxglove.",
+      "lore": "Draft lore: a trail marker points toward the safest return path.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "elaria-thornwatch",
+        "oren-fenn"
+      ],
+      "associatedQuestIds": [
+        "quest-dewthread-at-dawn",
+        "quest-a-fernbound-detour",
+        "quest-a-foxglove-facing-north"
+      ],
+      "travelConnectionIds": [
+        "route-valebloom-rosewood-trail",
+        "route-rosewood-silvermere-road",
+        "route-aurelia-rosewood-orchard-way",
+        "route-rosewood-marsh-reedtrail"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-foxglove-crossing",
+          "name": "Field note: Foxglove Crossing",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 4,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "dewthread-falls",
+      "name": "Dewthread Falls",
+      "regionId": "rosewood-forest",
+      "parentLocationId": "rosewood-forest",
+      "description": "A narrow fall that runs through a cleft in the forest rock.",
+      "lore": "Draft lore: the mist forms a short-lived silver thread at sunrise.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "elaria-thornwatch",
+        "oren-fenn"
+      ],
+      "associatedQuestIds": [
+        "quest-a-grove-for-new-growth"
+      ],
+      "travelConnectionIds": [
+        "route-valebloom-rosewood-trail",
+        "route-rosewood-silvermere-road",
+        "route-aurelia-rosewood-orchard-way",
+        "route-rosewood-marsh-reedtrail"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-dewthread-falls",
+          "name": "Field note: Dewthread Falls",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 4,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "thornwatch-glade",
+      "name": "Thornwatch Glade",
+      "regionId": "rosewood-forest",
+      "parentLocationId": "rosewood-forest",
+      "description": "A sheltered glade at the forest edge, proposed as a trail-watch post.",
+      "lore": "Draft lore: watchers leave route notes for the next traveler.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "elaria-thornwatch",
+        "oren-fenn"
+      ],
+      "associatedQuestIds": [
+        "quest-the-name-beneath-the-moss",
+        "quest-the-thorn-boundary",
+        "quest-thornwatch-s-trail-notes",
+        "quest-thornwatch-s-trail-mark",
+        "quest-rosewood-maintained-trail-survey"
+      ],
+      "travelConnectionIds": [
+        "route-valebloom-rosewood-trail",
+        "route-rosewood-silvermere-road",
+        "route-aurelia-rosewood-orchard-way",
+        "route-rosewood-marsh-reedtrail"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-thornwatch-glade",
+          "name": "Field note: Thornwatch Glade",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 4,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "silvermere-lake",
+      "name": "Silvermere Lake",
+      "regionId": "silvermere",
+      "parentLocationId": "silvermere",
+      "description": "A clear, broad lake with reed-fringed shallows and distant landing lights.",
+      "lore": "Draft lore: lake pilots use the mountain reflection to judge weather.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "lyra-windmere",
+        "tavi-mere"
+      ],
+      "associatedQuestIds": [
+        "quest-silvermere-s-second-reflection",
+        "quest-a-boat-s-quiet-mooring",
+        "quest-a-chart-for-silvermere",
+        "quest-silvermere-shoreline-survey"
+      ],
+      "travelConnectionIds": [
+        "route-rosewood-silvermere-road",
+        "route-silvermere-emerald-waterway",
+        "route-valebloom-silvermere-canal",
+        "route-silvermere-moonpetal-highroad",
+        "route-hidden-moonwell-cut"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-silvermere-lake",
+          "name": "Field note: Silvermere Lake",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 3,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "glassboat-pier",
+      "name": "Glassboat Pier",
+      "regionId": "silvermere",
+      "parentLocationId": "silvermere",
+      "description": "A timber landing for small passenger boats and fishing craft.",
+      "lore": "Draft lore: its name refers to still water beneath the pier, not a known vessel.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "lyra-windmere",
+        "tavi-mere"
+      ],
+      "associatedQuestIds": [
+        "quest-reeds-for-the-landing",
+        "quest-a-quiet-crossing"
+      ],
+      "travelConnectionIds": [
+        "route-rosewood-silvermere-road",
+        "route-silvermere-emerald-waterway",
+        "route-valebloom-silvermere-canal",
+        "route-silvermere-moonpetal-highroad",
+        "route-hidden-moonwell-cut"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-glassboat-pier",
+          "name": "Field note: Glassboat Pier",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 3,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "moonwell-inlet",
+      "name": "Moonwell Inlet",
+      "regionId": "silvermere",
+      "parentLocationId": "silvermere",
+      "description": "A sheltered inlet where pale stones show through the water at night.",
+      "lore": "Draft lore: a quiet current circles the inlet before turning toward open water.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "lyra-windmere",
+        "tavi-mere"
+      ],
+      "associatedQuestIds": [
+        "quest-a-current-without-water",
+        "quest-the-inlet-s-pale-stones",
+        "quest-the-lake-s-still-hour"
+      ],
+      "travelConnectionIds": [
+        "route-rosewood-silvermere-road",
+        "route-silvermere-emerald-waterway",
+        "route-valebloom-silvermere-canal",
+        "route-silvermere-moonpetal-highroad",
+        "route-hidden-moonwell-cut"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-moonwell-inlet",
+          "name": "Field note: Moonwell Inlet",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 3,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "mirrorstone-ledge",
+      "name": "Mirrorstone Ledge",
+      "regionId": "silvermere",
+      "parentLocationId": "silvermere",
+      "description": "A flat overlook above the lake, used as a rest point on the upland path.",
+      "lore": "Draft lore: travelers compare reflections here to mark a season.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "lyra-windmere",
+        "tavi-mere"
+      ],
+      "associatedQuestIds": [
+        "quest-a-lantern-on-reedlight"
+      ],
+      "travelConnectionIds": [
+        "route-rosewood-silvermere-road",
+        "route-silvermere-emerald-waterway",
+        "route-valebloom-silvermere-canal",
+        "route-silvermere-moonpetal-highroad",
+        "route-hidden-moonwell-cut"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-mirrorstone-ledge",
+          "name": "Field note: Mirrorstone Ledge",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 3,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "reedlight-island",
+      "name": "Reedlight Island",
+      "regionId": "silvermere",
+      "parentLocationId": "silvermere",
+      "description": "A low island reached by boat, ringed with reeds and a wayfinding lantern.",
+      "lore": "Draft lore: visiting crews relight the lantern; no keeper is canonically named.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "lyra-windmere",
+        "tavi-mere"
+      ],
+      "associatedQuestIds": [
+        "quest-a-view-from-mirrorstone",
+        "quest-windward-message"
+      ],
+      "travelConnectionIds": [
+        "route-rosewood-silvermere-road",
+        "route-silvermere-emerald-waterway",
+        "route-valebloom-silvermere-canal",
+        "route-silvermere-moonpetal-highroad",
+        "route-hidden-moonwell-cut"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-reedlight-island",
+          "name": "Field note: Reedlight Island",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 3,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "emerald-bay-coast",
+      "name": "Emerald Bay",
+      "regionId": "emerald-bay",
+      "parentLocationId": "emerald-bay",
+      "description": "A sheltered green-blue bay with a public quay and working coves.",
+      "lore": "Draft lore: its color comes from shallow seagrass shelves; no magical cause is established.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "youthspark-muse",
+        "nella-tide"
+      ],
+      "associatedQuestIds": [
+        "quest-gullsong-s-empty-stall",
+        "quest-emerald-bay-quay-survey"
+      ],
+      "travelConnectionIds": [
+        "route-silvermere-emerald-waterway",
+        "route-emerald-marsh-boardwalk",
+        "route-emerald-verdant-coastroad",
+        "route-muse-harbor-waterway",
+        "route-whispering-cove-ferry"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-emerald-bay-coast",
+          "name": "Field note: Emerald Bay",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 3,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "saltglass-lighthouse",
+      "name": "Saltglass Lighthouse",
+      "regionId": "emerald-bay",
+      "parentLocationId": "emerald-bay",
+      "description": "A coastal beacon built from pale stone and sea-worn glass.",
+      "lore": "Draft lore: its lens is maintained by a shared harbor rota.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "youthspark-muse",
+        "nella-tide"
+      ],
+      "associatedQuestIds": [
+        "quest-harbor-lights-shared",
+        "quest-the-borrowed-beacon",
+        "quest-saltglass-lens-cloth"
+      ],
+      "travelConnectionIds": [
+        "route-silvermere-emerald-waterway",
+        "route-emerald-marsh-boardwalk",
+        "route-emerald-verdant-coastroad",
+        "route-muse-harbor-waterway",
+        "route-whispering-cove-ferry"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-saltglass-lighthouse",
+          "name": "Field note: Saltglass Lighthouse",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 3,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "gullsong-market",
+      "name": "Gullsong Market",
+      "regionId": "emerald-bay",
+      "parentLocationId": "emerald-bay",
+      "description": "A morning market of net menders, boatwrights, and provision stalls.",
+      "lore": "Draft lore: vendors announce opening with a call-and-answer song.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "youthspark-muse",
+        "nella-tide"
+      ],
+      "associatedQuestIds": [
+        "quest-the-cartographer-s-promise",
+        "quest-a-bell-for-the-inner-quay",
+        "quest-a-story-shared-at-gullsong"
+      ],
+      "travelConnectionIds": [
+        "route-silvermere-emerald-waterway",
+        "route-emerald-marsh-boardwalk",
+        "route-emerald-verdant-coastroad",
+        "route-muse-harbor-waterway",
+        "route-whispering-cove-ferry"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-gullsong-market",
+          "name": "Field note: Gullsong Market",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 3,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "tidebell-arch",
+      "name": "Tidebell Arch",
+      "regionId": "emerald-bay",
+      "parentLocationId": "emerald-bay",
+      "description": "A stone arch at the quay, hung with small tide bells.",
+      "lore": "Draft lore: the bells sound when the channel current turns.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "youthspark-muse",
+        "nella-tide"
+      ],
+      "associatedQuestIds": [
+        "quest-when-the-tide-turns",
+        "quest-pearlcurrent-s-lost-oar",
+        "quest-signals-along-the-waterway",
+        "quest-the-tidebell-without-a-rope"
+      ],
+      "travelConnectionIds": [
+        "route-silvermere-emerald-waterway",
+        "route-emerald-marsh-boardwalk",
+        "route-emerald-verdant-coastroad",
+        "route-muse-harbor-waterway",
+        "route-whispering-cove-ferry"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-tidebell-arch",
+          "name": "Field note: Tidebell Arch",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 3,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "pearlcurrent-jetty",
+      "name": "Pearlcurrent Jetty",
+      "regionId": "emerald-bay",
+      "parentLocationId": "emerald-bay",
+      "description": "A low jetty extending toward the calmer inner water.",
+      "lore": "Draft lore: boats tie here while waiting for a safe crossing window.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "youthspark-muse",
+        "nella-tide"
+      ],
+      "associatedQuestIds": [
+        "quest-provisions-before-the-crossing"
+      ],
+      "travelConnectionIds": [
+        "route-silvermere-emerald-waterway",
+        "route-emerald-marsh-boardwalk",
+        "route-emerald-verdant-coastroad",
+        "route-muse-harbor-waterway",
+        "route-whispering-cove-ferry"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-pearlcurrent-jetty",
+          "name": "Field note: Pearlcurrent Jetty",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 3,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "whispering-marsh-wetlands",
+      "name": "Whispering Marsh",
+      "regionId": "whispering-marsh",
+      "parentLocationId": "whispering-marsh",
+      "description": "A wetland of shallow channels, reed beds, and pockets of firm ground.",
+      "lore": "Draft lore: overlapping reed sounds inspired its name; no speaking entity is confirmed.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "elaria-thornwatch",
+        "sedge-vale"
+      ],
+      "associatedQuestIds": [
+        "quest-the-quietwater-ledger",
+        "quest-a-boardwalk-in-need"
+      ],
+      "travelConnectionIds": [
+        "route-emerald-marsh-boardwalk",
+        "route-marsh-bloom-roottrail",
+        "route-rosewood-marsh-reedtrail",
+        "route-whispering-cove-ferry"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-whispering-marsh-wetlands",
+          "name": "Field note: Whispering Marsh",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 5,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "cormorant-boardwalk",
+      "name": "Cormorant Boardwalk",
+      "regionId": "whispering-marsh",
+      "parentLocationId": "whispering-marsh",
+      "description": "A raised timber path connecting two dry rises through the marsh.",
+      "lore": "Draft lore: a cormorant marker points toward the safer direction after rain.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "elaria-thornwatch",
+        "sedge-vale"
+      ],
+      "associatedQuestIds": [
+        "quest-the-hushwater-jar",
+        "quest-beyond-the-marked-path",
+        "quest-whispering-marsh-boardwalk-survey"
+      ],
+      "travelConnectionIds": [
+        "route-emerald-marsh-boardwalk",
+        "route-marsh-bloom-roottrail",
+        "route-rosewood-marsh-reedtrail",
+        "route-whispering-cove-ferry"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-cormorant-boardwalk",
+          "name": "Field note: Cormorant Boardwalk",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 5,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "hushwater-pool",
+      "name": "Hushwater Pool",
+      "regionId": "whispering-marsh",
+      "parentLocationId": "whispering-marsh",
+      "description": "A still pool screened by tall reeds and low willow branches.",
+      "lore": "Draft lore: visitors pause here to hear the wind settle.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "elaria-thornwatch",
+        "sedge-vale"
+      ],
+      "associatedQuestIds": [
+        "quest-pale-stones-properly-stacked"
+      ],
+      "travelConnectionIds": [
+        "route-emerald-marsh-boardwalk",
+        "route-marsh-bloom-roottrail",
+        "route-rosewood-marsh-reedtrail",
+        "route-whispering-cove-ferry"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-hushwater-pool",
+          "name": "Field note: Hushwater Pool",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 5,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "pale-reed-cairn",
+      "name": "Pale Reed Cairn",
+      "regionId": "whispering-marsh",
+      "parentLocationId": "whispering-marsh",
+      "description": "A low cairn set on an island of firm ground.",
+      "lore": "Draft lore: its stones are replaced after seasonal floods.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "elaria-thornwatch",
+        "sedge-vale"
+      ],
+      "associatedQuestIds": [
+        "quest-firefly-count-at-dusk",
+        "quest-a-reed-path-in-the-mist"
+      ],
+      "travelConnectionIds": [
+        "route-emerald-marsh-boardwalk",
+        "route-marsh-bloom-roottrail",
+        "route-rosewood-marsh-reedtrail",
+        "route-whispering-cove-ferry"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-pale-reed-cairn",
+          "name": "Field note: Pale Reed Cairn",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 5,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "firefly-copse",
+      "name": "Firefly Copse",
+      "regionId": "whispering-marsh",
+      "parentLocationId": "whispering-marsh",
+      "description": "A small group of trees where fireflies gather above the wet ground.",
+      "lore": "Draft lore: the light pattern may serve as a wayfinding cue.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "elaria-thornwatch",
+        "sedge-vale"
+      ],
+      "associatedQuestIds": [
+        "quest-sedge-s-herb-bundle"
+      ],
+      "travelConnectionIds": [
+        "route-emerald-marsh-boardwalk",
+        "route-marsh-bloom-roottrail",
+        "route-rosewood-marsh-reedtrail",
+        "route-whispering-cove-ferry"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-firefly-copse",
+          "name": "Field note: Firefly Copse",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 5,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "ancient-bloom-ruins",
+      "name": "Ancient Bloom Ruins",
+      "regionId": "ancient-bloom-basin",
+      "parentLocationId": "ancient-bloom-basin",
+      "description": "Weathered foundations and overgrown courts gathered around a sealed seed chamber.",
+      "lore": "Draft lore: builders designed the courts for communal seed keeping; all dates and civilization details are proposed.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "seraphina-valebloom",
+        "corin-moss"
+      ],
+      "associatedQuestIds": [
+        "quest-a-seed-vault-opens",
+        "quest-a-court-of-loose-petals",
+        "quest-a-guardian-s-guest-list",
+        "quest-ancient-bloom-outer-court-survey"
+      ],
+      "travelConnectionIds": [
+        "route-marsh-bloom-roottrail",
+        "route-bloom-moonpetal-pass",
+        "route-hidden-rootcrown-passage"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-ancient-bloom-ruins",
+          "name": "Field note: Ancient Bloom Ruins",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 6,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "rootcrown-vault",
+      "name": "Rootcrown Vault",
+      "regionId": "ancient-bloom-basin",
+      "parentLocationId": "ancient-bloom-basin",
+      "description": "A stone doorway partly surrounded by mature roots; the interior is undesigned.",
+      "lore": "Draft lore: the vault may have protected planting records; contents remain unspecified.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "seraphina-valebloom",
+        "corin-moss"
+      ],
+      "associatedQuestIds": [
+        "quest-the-unopened-gate",
+        "quest-the-rootcrown-rubbing"
+      ],
+      "travelConnectionIds": [
+        "route-marsh-bloom-roottrail",
+        "route-bloom-moonpetal-pass",
+        "route-hidden-rootcrown-passage"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-rootcrown-vault",
+          "name": "Field note: Rootcrown Vault",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 6,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "bloomkeepers-ring",
+      "name": "Bloomkeepers' Ring",
+      "regionId": "ancient-bloom-basin",
+      "parentLocationId": "ancient-bloom-basin",
+      "description": "A circular court with twelve empty stone sockets around a central bed.",
+      "lore": "Draft lore: each socket may have held a seasonal marker.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "seraphina-valebloom",
+        "corin-moss"
+      ],
+      "associatedQuestIds": [
+        "quest-twelve-empty-sockets",
+        "quest-the-empty-thirteenth-mark"
+      ],
+      "travelConnectionIds": [
+        "route-marsh-bloom-roottrail",
+        "route-bloom-moonpetal-pass",
+        "route-hidden-rootcrown-passage"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-bloomkeepers-ring",
+          "name": "Field note: Bloomkeepers' Ring",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 6,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "petalstone-court",
+      "name": "Petalstone Court",
+      "regionId": "ancient-bloom-basin",
+      "parentLocationId": "ancient-bloom-basin",
+      "description": "A paved court where carved petals guide rainwater toward the gardens.",
+      "lore": "Draft lore: the drainage pattern may encode a planting calendar.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "seraphina-valebloom",
+        "corin-moss"
+      ],
+      "associatedQuestIds": [
+        "quest-the-city-beneath-petals",
+        "quest-water-along-petalstone"
+      ],
+      "travelConnectionIds": [
+        "route-marsh-bloom-roottrail",
+        "route-bloom-moonpetal-pass",
+        "route-hidden-rootcrown-passage"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-petalstone-court",
+          "name": "Field note: Petalstone Court",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 6,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "seedvault-steps",
+      "name": "Seedvault Steps",
+      "regionId": "ancient-bloom-basin",
+      "parentLocationId": "ancient-bloom-basin",
+      "description": "A stepped descent ending at a sealed archive threshold.",
+      "lore": "Draft lore: the steps may have been designed to sit above a flood line.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "seraphina-valebloom",
+        "corin-moss"
+      ],
+      "associatedQuestIds": [
+        "quest-a-safe-stair-notice"
+      ],
+      "travelConnectionIds": [
+        "route-marsh-bloom-roottrail",
+        "route-bloom-moonpetal-pass",
+        "route-hidden-rootcrown-passage"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-seedvault-steps",
+          "name": "Field note: Seedvault Steps",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 6,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "moonpetal-highlands-shelf",
+      "name": "Moonpetal Highlands",
+      "regionId": "moonpetal-highlands",
+      "parentLocationId": "moonpetal-highlands",
+      "description": "An open upland shelf of silver grasses, wind passes, and frost-bright blooms.",
+      "lore": "Draft lore: highland flowers open under moonlight; this is poetic proposal, not fact.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "lyra-windmere",
+        "aeli-orn"
+      ],
+      "associatedQuestIds": [
+        "quest-cloudstep-s-wind-flag"
+      ],
+      "travelConnectionIds": [
+        "route-bloom-moonpetal-pass",
+        "route-moonpetal-starfall-ridge",
+        "route-silvermere-moonpetal-highroad"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-moonpetal-highlands-shelf",
+          "name": "Field note: Moonpetal Highlands",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 7,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "cloudstep-pass",
+      "name": "Cloudstep Pass",
+      "regionId": "moonpetal-highlands",
+      "parentLocationId": "moonpetal-highlands",
+      "description": "A mountain path between two sheltered ledges.",
+      "lore": "Draft lore: cairns at the pass are aligned with a safer descent.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "lyra-windmere",
+        "aeli-orn"
+      ],
+      "associatedQuestIds": [
+        "quest-a-note-for-silverwind",
+        "quest-moonpetal-pass-survey",
+        "quest-the-wind-that-turns-twice"
+      ],
+      "travelConnectionIds": [
+        "route-bloom-moonpetal-pass",
+        "route-moonpetal-starfall-ridge",
+        "route-silvermere-moonpetal-highroad"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-cloudstep-pass",
+          "name": "Field note: Cloudstep Pass",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 7,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "silverwind-observatory",
+      "name": "Silverwind Observatory",
+      "regionId": "moonpetal-highlands",
+      "parentLocationId": "moonpetal-highlands",
+      "description": "A roofless lookout with a low circular platform for sky watching.",
+      "lore": "Draft lore: observers leave changing sky notes in a weatherproof cabinet.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "lyra-windmere",
+        "aeli-orn"
+      ],
+      "associatedQuestIds": [
+        "quest-moonpetal-s-high-signal",
+        "quest-frostpetal-s-footpath",
+        "quest-the-moonpetal-observation"
+      ],
+      "travelConnectionIds": [
+        "route-bloom-moonpetal-pass",
+        "route-moonpetal-starfall-ridge",
+        "route-silvermere-moonpetal-highroad"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-silverwind-observatory",
+          "name": "Field note: Silverwind Observatory",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 7,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "frostpetal-tor",
+      "name": "Frostpetal Tor",
+      "regionId": "moonpetal-highlands",
+      "parentLocationId": "moonpetal-highlands",
+      "description": "A pale rock rise above a field of hardy highland flowers.",
+      "lore": "Draft lore: a small bronze chime signals a clear horizon.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "lyra-windmere",
+        "aeli-orn"
+      ],
+      "associatedQuestIds": [
+        "quest-bellwether-s-loose-hinge"
+      ],
+      "travelConnectionIds": [
+        "route-bloom-moonpetal-pass",
+        "route-moonpetal-starfall-ridge",
+        "route-silvermere-moonpetal-highroad"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-frostpetal-tor",
+          "name": "Field note: Frostpetal Tor",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 7,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "bellwether-perch",
+      "name": "Bellwether Perch",
+      "regionId": "moonpetal-highlands",
+      "parentLocationId": "moonpetal-highlands",
+      "description": "A wind shelter built into the lee of a ridge.",
+      "lore": "Draft lore: travelers listen for a hanging bell before crossing the exposed path.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "lyra-windmere",
+        "aeli-orn"
+      ],
+      "associatedQuestIds": [
+        "quest-a-warm-blanket-at-the-pass"
+      ],
+      "travelConnectionIds": [
+        "route-bloom-moonpetal-pass",
+        "route-moonpetal-starfall-ridge",
+        "route-silvermere-moonpetal-highroad"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-bellwether-perch",
+          "name": "Field note: Bellwether Perch",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 7,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "starfall-observatory",
+      "name": "Starfall Observatory",
+      "regionId": "starfall-reach",
+      "parentLocationId": "starfall-reach",
+      "description": "A dark-sky platform above the reach, with fixed sighting posts and a low shelter.",
+      "lore": "Draft lore: observers share seasonal sky records; no impact event is asserted.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "lyra-windmere",
+        "vessa-lark"
+      ],
+      "associatedQuestIds": [
+        "quest-the-starfall-register",
+        "quest-the-shore-s-glass-ledger",
+        "quest-the-starfall-margin",
+        "quest-starfall-dark-sky-survey"
+      ],
+      "travelConnectionIds": [
+        "route-moonpetal-starfall-ridge",
+        "route-starfall-verdant-way",
+        "route-hidden-moonwell-cut"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-starfall-observatory",
+          "name": "Field note: Starfall Observatory",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 6,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "cometglass-shore",
+      "name": "Cometglass Shore",
+      "regionId": "starfall-reach",
+      "parentLocationId": "starfall-reach",
+      "description": "A strand of dark and pale glass-like stones along an inland shore.",
+      "lore": "Draft lore: stones are proposed as weathered mineral glass, not confirmed star fragments.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "lyra-windmere",
+        "vessa-lark"
+      ],
+      "associatedQuestIds": [
+        "quest-a-grove-in-the-dusk",
+        "quest-a-glass-stone-at-dusk"
+      ],
+      "travelConnectionIds": [
+        "route-moonpetal-starfall-ridge",
+        "route-starfall-verdant-way",
+        "route-hidden-moonwell-cut"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-cometglass-shore",
+          "name": "Field note: Cometglass Shore",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 6,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "fallen-star-grove",
+      "name": "Fallen-Star Grove",
+      "regionId": "starfall-reach",
+      "parentLocationId": "starfall-reach",
+      "description": "A grove of short trees surrounding an open circle of ground.",
+      "lore": "Draft lore: a light-seeking plant grows at the grove's edge; species await approval.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "lyra-windmere",
+        "vessa-lark"
+      ],
+      "associatedQuestIds": [
+        "quest-duskward-s-wick"
+      ],
+      "travelConnectionIds": [
+        "route-moonpetal-starfall-ridge",
+        "route-starfall-verdant-way",
+        "route-hidden-moonwell-cut"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-fallen-star-grove",
+          "name": "Field note: Fallen-Star Grove",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 6,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "duskward-beacon",
+      "name": "Duskward Beacon",
+      "regionId": "starfall-reach",
+      "parentLocationId": "starfall-reach",
+      "description": "A low beacon tower facing the western path.",
+      "lore": "Draft lore: the beacon is lit at dusk when the high route is safe.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "lyra-windmere",
+        "vessa-lark"
+      ],
+      "associatedQuestIds": [
+        "quest-a-map-of-listening",
+        "quest-skyloom-s-missing-stone"
+      ],
+      "travelConnectionIds": [
+        "route-moonpetal-starfall-ridge",
+        "route-starfall-verdant-way",
+        "route-hidden-moonwell-cut"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-duskward-beacon",
+          "name": "Field note: Duskward Beacon",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 6,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "skyloom-causeway",
+      "name": "Skyloom Causeway",
+      "regionId": "starfall-reach",
+      "parentLocationId": "starfall-reach",
+      "description": "A raised stone walk across a shallow, windswept basin.",
+      "lore": "Draft lore: repeating arches frame familiar constellations from the path.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "lyra-windmere",
+        "vessa-lark"
+      ],
+      "associatedQuestIds": [
+        "quest-a-clear-night-notice"
+      ],
+      "travelConnectionIds": [
+        "route-moonpetal-starfall-ridge",
+        "route-starfall-verdant-way",
+        "route-hidden-moonwell-cut"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-skyloom-causeway",
+          "name": "Field note: Skyloom Causeway",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 6,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "explorers-rest",
+      "name": "Explorer's Rest",
+      "regionId": "verdant-frontier",
+      "parentLocationId": "verdant-frontier",
+      "description": "A roadside inn-yard with covered benches, water barrels, and a shared notice board.",
+      "lore": "Draft lore: every traveler may leave one useful route note for the next visitor.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "elaria-thornwatch",
+        "rowan-kell"
+      ],
+      "associatedQuestIds": [
+        "quest-the-green-road-promise",
+        "quest-explorer-s-rest-noticeboard",
+        "quest-the-notice-behind-the-notice"
+      ],
+      "travelConnectionIds": [
+        "route-starfall-verdant-way",
+        "route-verdant-aurelia-sanctuary-path",
+        "route-emerald-verdant-coastroad",
+        "route-hidden-rootcrown-passage"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-explorers-rest",
+          "name": "Field note: Explorer's Rest",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 4,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "sunward-orchard",
+      "name": "Sunward Orchard",
+      "regionId": "verdant-frontier",
+      "parentLocationId": "verdant-frontier",
+      "description": "An orchard on a warm slope, with a public path between the rows.",
+      "lore": "Draft lore: the orchard is tended by a rotating neighborhood crew.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "elaria-thornwatch",
+        "rowan-kell"
+      ],
+      "associatedQuestIds": [
+        "quest-sunward-s-empty-crate"
+      ],
+      "travelConnectionIds": [
+        "route-starfall-verdant-way",
+        "route-verdant-aurelia-sanctuary-path",
+        "route-emerald-verdant-coastroad",
+        "route-hidden-rootcrown-passage"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-sunward-orchard",
+          "name": "Field note: Sunward Orchard",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 4,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "rootbridge-crossing",
+      "name": "Rootbridge Crossing",
+      "regionId": "verdant-frontier",
+      "parentLocationId": "verdant-frontier",
+      "description": "A footpath over a stream, supported by living roots and timber rails.",
+      "lore": "Draft lore: the crossing is checked after storms by the nearest waystation.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "elaria-thornwatch",
+        "rowan-kell"
+      ],
+      "associatedQuestIds": [
+        "quest-the-final-compass",
+        "quest-rootbridge-after-rain",
+        "quest-the-warden-s-shared-ledger"
+      ],
+      "travelConnectionIds": [
+        "route-starfall-verdant-way",
+        "route-verdant-aurelia-sanctuary-path",
+        "route-emerald-verdant-coastroad",
+        "route-hidden-rootcrown-passage"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-rootbridge-crossing",
+          "name": "Field note: Rootbridge Crossing",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 4,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "dawnwell-spring",
+      "name": "Dawnwell Spring",
+      "regionId": "verdant-frontier",
+      "parentLocationId": "verdant-frontier",
+      "description": "A freshwater spring beside a small stone shelter.",
+      "lore": "Draft lore: the spring marks a first stop on the eastern caravan route.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "elaria-thornwatch",
+        "rowan-kell"
+      ],
+      "associatedQuestIds": [
+        "quest-dawnwell-s-clean-cup"
+      ],
+      "travelConnectionIds": [
+        "route-starfall-verdant-way",
+        "route-verdant-aurelia-sanctuary-path",
+        "route-emerald-verdant-coastroad",
+        "route-hidden-rootcrown-passage"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-dawnwell-spring",
+          "name": "Field note: Dawnwell Spring",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 4,
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "threewind-caravanserai",
+      "name": "Threewind Caravanserai",
+      "regionId": "verdant-frontier",
+      "parentLocationId": "verdant-frontier",
+      "description": "A broad yard where three approach roads meet beneath a sheltered roof.",
+      "lore": "Draft lore: hosts keep a common board of route conditions and open beds.",
+      "image": null,
+      "imageStatus": "Awaiting owner-approved original landmark artwork; no borrowed game art or fabricated screenshot is used.",
+      "associatedCharacterIds": [
+        "elaria-thornwatch",
+        "rowan-kell"
+      ],
+      "associatedQuestIds": [
+        "quest-assembly-of-waypoints",
+        "quest-a-world-opened",
+        "quest-threewind-s-guest-ledger",
+        "quest-verdant-waystation-survey"
+      ],
+      "travelConnectionIds": [
+        "route-starfall-verdant-way",
+        "route-verdant-aurelia-sanctuary-path",
+        "route-emerald-verdant-coastroad",
+        "route-hidden-rootcrown-passage"
+      ],
+      "discoveryRewards": [
+        {
+          "id": "draft-codex-threewind-caravanserai",
+          "name": "Field note: Threewind Caravanserai",
+          "description": "Proposed journal entry only; not an inventory item or granted reward.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "discoverableStatus": "undiscovered",
+      "importance": "Proposed location importance; owner approval pending.",
+      "difficultyRating": 4,
+      "contentStatus": "proposed-unapproved"
+    }
+  ]
+}

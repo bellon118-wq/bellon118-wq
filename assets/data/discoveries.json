@@ -36,13 +36,412 @@
       "locationId": "rose",
       "status": "active",
       "category": "landmark"
+    },
+    {
+      "id": "location-saint-aurelia",
+      "locationId": "saint-aurelia",
+      "status": "active",
+      "category": "region",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-valebloom",
+      "locationId": "valebloom",
+      "status": "active",
+      "category": "region",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-rosewood-forest",
+      "locationId": "rosewood-forest",
+      "status": "active",
+      "category": "region",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-silvermere",
+      "locationId": "silvermere",
+      "status": "active",
+      "category": "region",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-emerald-bay",
+      "locationId": "emerald-bay",
+      "status": "active",
+      "category": "region",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-whispering-marsh",
+      "locationId": "whispering-marsh",
+      "status": "active",
+      "category": "region",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-ancient-bloom-basin",
+      "locationId": "ancient-bloom-basin",
+      "status": "active",
+      "category": "region",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-moonpetal-highlands",
+      "locationId": "moonpetal-highlands",
+      "status": "active",
+      "category": "region",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-starfall-reach",
+      "locationId": "starfall-reach",
+      "status": "active",
+      "category": "region",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-verdant-frontier",
+      "locationId": "verdant-frontier",
+      "status": "active",
+      "category": "region",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-saint-aurelia-cathedral",
+      "locationId": "saint-aurelia-cathedral",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-cloister-of-quiet-bells",
+      "locationId": "cloister-of-quiet-bells",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-pilgrims-star-steps",
+      "locationId": "pilgrims-star-steps",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-angel-gate-bridge",
+      "locationId": "angel-gate-bridge",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-valebloom-gardens",
+      "locationId": "valebloom-gardens",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-moonpetal-shrine",
+      "locationId": "moonpetal-shrine",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-muse-harbor-stage",
+      "locationId": "muse-harbor-stage",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-rosewood-forest-clearing",
+      "locationId": "rosewood-forest-clearing",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-verdant-grove",
+      "locationId": "verdant-grove",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-foxglove-crossing",
+      "locationId": "foxglove-crossing",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-dewthread-falls",
+      "locationId": "dewthread-falls",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-thornwatch-glade",
+      "locationId": "thornwatch-glade",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-silvermere-lake",
+      "locationId": "silvermere-lake",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-glassboat-pier",
+      "locationId": "glassboat-pier",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-moonwell-inlet",
+      "locationId": "moonwell-inlet",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-mirrorstone-ledge",
+      "locationId": "mirrorstone-ledge",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-reedlight-island",
+      "locationId": "reedlight-island",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-emerald-bay-coast",
+      "locationId": "emerald-bay-coast",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-saltglass-lighthouse",
+      "locationId": "saltglass-lighthouse",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-gullsong-market",
+      "locationId": "gullsong-market",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-tidebell-arch",
+      "locationId": "tidebell-arch",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-pearlcurrent-jetty",
+      "locationId": "pearlcurrent-jetty",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-whispering-marsh-wetlands",
+      "locationId": "whispering-marsh-wetlands",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-cormorant-boardwalk",
+      "locationId": "cormorant-boardwalk",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-hushwater-pool",
+      "locationId": "hushwater-pool",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-pale-reed-cairn",
+      "locationId": "pale-reed-cairn",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-firefly-copse",
+      "locationId": "firefly-copse",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-ancient-bloom-ruins",
+      "locationId": "ancient-bloom-ruins",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-rootcrown-vault",
+      "locationId": "rootcrown-vault",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-bloomkeepers-ring",
+      "locationId": "bloomkeepers-ring",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-petalstone-court",
+      "locationId": "petalstone-court",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-seedvault-steps",
+      "locationId": "seedvault-steps",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-moonpetal-highlands-shelf",
+      "locationId": "moonpetal-highlands-shelf",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-cloudstep-pass",
+      "locationId": "cloudstep-pass",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-silverwind-observatory",
+      "locationId": "silverwind-observatory",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-frostpetal-tor",
+      "locationId": "frostpetal-tor",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-bellwether-perch",
+      "locationId": "bellwether-perch",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-starfall-observatory",
+      "locationId": "starfall-observatory",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-cometglass-shore",
+      "locationId": "cometglass-shore",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-fallen-star-grove",
+      "locationId": "fallen-star-grove",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-duskward-beacon",
+      "locationId": "duskward-beacon",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-skyloom-causeway",
+      "locationId": "skyloom-causeway",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-explorers-rest",
+      "locationId": "explorers-rest",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-sunward-orchard",
+      "locationId": "sunward-orchard",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-rootbridge-crossing",
+      "locationId": "rootbridge-crossing",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-dawnwell-spring",
+      "locationId": "dawnwell-spring",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
+    },
+    {
+      "id": "location-threewind-caravanserai",
+      "locationId": "threewind-caravanserai",
+      "status": "active",
+      "category": "landmark",
+      "contentStatus": "proposed-unapproved"
     }
   ],
   "collectibles": [],
   "notes": [
-    "Location discovery targets reference the canonical location catalogue and do not duplicate its lore or descriptions.",
-    "The player records discoveries manually in this prototype; automatic world-position sensing is not connected.",
-    "Collectible discoveries remain empty until owner-approved item records and reward mappings exist.",
-    "Discovery does not grant inventory items or gate Gallery artwork."
+    "Region and landmark discovery targets reference the dedicated world catalogues; descriptions remain there.",
+    "New targets are proposed worldbuilding pending owner approval; manual discovery is local browser progress only.",
+    "NPC, quest, card, and secret completion are not automatically sensed or synchronized by the existing journal.",
+    "Collectible rewards remain drafts and are not granted to inventory."
   ]
 }

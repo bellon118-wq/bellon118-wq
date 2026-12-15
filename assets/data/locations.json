@@ -1,5 +1,5 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "2.0.0",
   "worldId": "mayflower-sanctuary",
   "mapId": "sanctuary-world-map",
   "locations": [
@@ -13,6 +13,14 @@
       "mapMarkerId": "mayflower",
       "characterIds": [],
       "questIds": [],
+      "regionId": null,
+      "importance": null,
+      "travelConnectionIds": [],
+      "npcCount": null,
+      "questCount": 0,
+      "enemyPresence": null,
+      "discoverableStatus": null,
+      "futureExpansionStatus": null,
       "historyStatus": "unconfirmed",
       "eventsStatus": "unconfirmed",
       "historyNote": "Site foundation approved 2026-10-29/30.",
@@ -24,14 +32,23 @@
       "locationType": "district",
       "status": "active",
       "description": "A luminous creative and AI waterfront with gardens, digital waterways, creator studios, community plazas, performance stages, and an innovation district. It is the home setting of YOUTHSPARK_Muse.",
-      "parentLocationId": "mayflower-sanctuary",
+      "parentLocationId": "valebloom",
       "mapMarkerId": "muse-harbor",
       "characterIds": [
         "youthspark-muse"
       ],
       "questIds": [],
+      "regionId": "valebloom",
+      "importance": null,
+      "travelConnectionIds": [],
+      "npcCount": null,
+      "questCount": 0,
+      "enemyPresence": null,
+      "discoverableStatus": null,
+      "futureExpansionStatus": null,
       "historyStatus": "unconfirmed",
-      "eventsStatus": "unconfirmed"
+      "eventsStatus": "unconfirmed",
+      "parentRelationshipStatus": "proposed-unapproved"
     },
     {
       "id": "cherry-gardens",
@@ -42,11 +59,31 @@
       "parentLocationId": "muse-harbor",
       "mapMarkerId": "cherry-gardens",
       "characterIds": [
-        "youthspark-muse"
+        "youthspark-muse",
+        "pella-rowan"
       ],
-      "questIds": [],
+      "questIds": [
+        "quest-the-stage-s-spare-ribbon",
+        "quest-an-idea-for-the-harbor-walk",
+        "quest-valebloom-canal-loop-survey"
+      ],
+      "regionId": "valebloom",
+      "importance": null,
+      "travelConnectionIds": [
+        "route-aurelia-valebloom-road",
+        "route-valebloom-rosewood-trail",
+        "route-valebloom-silvermere-canal",
+        "route-muse-harbor-waterway",
+        "route-rose-sanctuary-cloister-walk"
+      ],
+      "npcCount": null,
+      "questCount": 0,
+      "enemyPresence": null,
+      "discoverableStatus": null,
+      "futureExpansionStatus": null,
       "historyStatus": "unconfirmed",
-      "eventsStatus": "unconfirmed"
+      "eventsStatus": "unconfirmed",
+      "parentRelationshipStatus": "proposed-unapproved"
     },
     {
       "id": "waterways",
@@ -57,11 +94,29 @@
       "parentLocationId": "muse-harbor",
       "mapMarkerId": "waterways",
       "characterIds": [
-        "youthspark-muse"
+        "youthspark-muse",
+        "pella-rowan"
       ],
-      "questIds": [],
+      "questIds": [
+        "quest-a-name-for-the-new-bed"
+      ],
+      "regionId": "valebloom",
+      "importance": null,
+      "travelConnectionIds": [
+        "route-aurelia-valebloom-road",
+        "route-valebloom-rosewood-trail",
+        "route-valebloom-silvermere-canal",
+        "route-muse-harbor-waterway",
+        "route-rose-sanctuary-cloister-walk"
+      ],
+      "npcCount": null,
+      "questCount": 0,
+      "enemyPresence": null,
+      "discoverableStatus": null,
+      "futureExpansionStatus": null,
       "historyStatus": "unconfirmed",
-      "eventsStatus": "unconfirmed"
+      "eventsStatus": "unconfirmed",
+      "parentRelationshipStatus": "proposed-unapproved"
     },
     {
       "id": "stages",
@@ -75,8 +130,17 @@
         "youthspark-muse"
       ],
       "questIds": [],
+      "regionId": "valebloom",
+      "importance": null,
+      "travelConnectionIds": [],
+      "npcCount": null,
+      "questCount": 0,
+      "enemyPresence": null,
+      "discoverableStatus": null,
+      "futureExpansionStatus": null,
       "historyStatus": "unconfirmed",
-      "eventsStatus": "unconfirmed"
+      "eventsStatus": "unconfirmed",
+      "parentRelationshipStatus": "proposed-unapproved"
     },
     {
       "id": "rose",
@@ -84,19 +148,40 @@
       "locationType": "landmark",
       "status": "active",
       "description": "A location inside Mayflower Sanctuary: a partially collapsed Gothic Cathedral Ruin with a Rose Window, Angel Statues, Cloister Gardens, Bell Tower, and Crypt. Its visual direction includes a luminous celestial palace, crystal gardens, waterfalls, moonlight, and a huge Earth in the sky.",
-      "parentLocationId": "mayflower-sanctuary",
+      "parentLocationId": "saint-aurelia",
       "mapMarkerId": "rose",
-      "characterIds": [],
-      "questIds": [],
+      "characterIds": [
+        "seraphina-valebloom",
+        "maelin-voss"
+      ],
+      "questIds": [
+        "quest-three-missing-rosettes",
+        "quest-a-ledger-for-the-cloister",
+        "quest-rose-sanctuary-s-outer-walk"
+      ],
+      "regionId": "saint-aurelia",
+      "importance": null,
+      "travelConnectionIds": [
+        "route-aurelia-valebloom-road",
+        "route-verdant-aurelia-sanctuary-path",
+        "route-aurelia-rosewood-orchard-way",
+        "route-rose-sanctuary-cloister-walk"
+      ],
+      "npcCount": null,
+      "questCount": 0,
+      "enemyPresence": null,
+      "discoverableStatus": null,
+      "futureExpansionStatus": null,
       "historyStatus": "documented",
       "eventsStatus": "unconfirmed",
       "historyNote": "Location profile given 2026-10-28.",
-      "characterNote": "No character connections are listed in its location profile."
+      "characterNote": "No character connections are listed in its location profile.",
+      "parentRelationshipStatus": "proposed-unapproved"
     }
   ],
   "notes": [
-    "Location IDs match the existing schematic map marker keys; the map is not to scale.",
-    "No numeric map coordinates are asserted by this catalogue.",
-    "Character and quest arrays contain only confirmed links; empty arrays do not imply that future content is excluded."
+    "The original six location records are retained; dedicated region and landmark catalogues are joined by the portal at runtime.",
+    "New geography, histories, population estimates, associations, routes, and rewards are proposed drafts pending owner approval.",
+    "No geographic coordinates, approved location artwork, or game-save synchronization are supplied."
   ]
 }

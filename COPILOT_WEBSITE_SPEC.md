@@ -4,39 +4,36 @@
 
 **Worlds Worth Exploring**
 
-This document records the requested direction for Daniel Bellon's personal GitHub Pages website. It is a product/design brief and roadmap; items labeled planned or requiring owner assets are not claims that those features or assets already exist.
+This document records the requested direction for the Mayflower Sanctuary GitHub Pages project. It is a product/design brief and roadmap; items labeled planned or requiring owner assets are not claims that those features or assets already exist.
 
 ## Project overview
 
-Build a responsive, static GitHub Pages website that feels like a modern game-style character screen, roster, and world archive. It should not read like a traditional resume portfolio. Visitors should be able to explore Daniel Bellon's creative work, AI character and NPC concepts, worldbuilding, gaming interests, and verified project destinations.
+Build a responsive, static GitHub Pages website that feels like a polished indie-fantasy game showcase: a fantasy atlas and modern RPG presentation that explains the world, characters, gameplay ideas, original visual identity, development state, and roadmap. Daniel's creator portfolio and other projects remain accessible as secondary content rather than being silently removed.
 
-The intended inspiration includes Infinity Nikki, Zenless Zone Zero, The Witcher, Aion 2, Neverness to Everness, Aniimo, Frieren, and waterfront/fantasy sanctuaries. These are references for atmosphere and interaction only; do not use unlicensed game logos, screenshots, or official art as Daniel's work.
+The intended inspiration includes Aion 2, Infinity Nikki, Frieren, and waterfront/fantasy sanctuaries. These are references for atmosphere and interaction only; do not use unlicensed game logos, screenshots, or official art as Daniel's work.
 
 The site represents:
 
-- Daniel Bellon
-- DragonAI7
-- MYBLIN9
-- SweeTeez
-- AI character projects and AI NPC concepts
-- AI worldbuilding and creative technology
+- Mayflower Sanctuary as a game-world concept and web prototype, not a released game
+- Its documented locations, character concepts, gameplay directions, card/art categories, and development progress
+- Existing browser-local prototypes, clearly distinguished from live online services
+- Daniel Bellon as creator, with his original profile retained as secondary portfolio material
+- Supporting projects and links such as DragonAI7, MYBLIN9, and SweeTeez without conflating them with Mayflower canon
 
 ## Visual direction
 
-Blend Infinity Nikki softness, Frieren warmth, Zenless Zone Zero energy, a waterfront sanctuary atmosphere, fantasy exploration, and modern game UI. Keep it dark-mode first, inviting, polished, responsive, and easy to navigate.
+Blend the fantasy atmosphere of Aion 2, Infinity Nikki, and Frieren with a waterfront sanctuary identity and modern RPG UI. These are visual references only; do not use unlicensed assets, logos, or official art. Keep it polished, responsive, and easy to navigate without generic corporate styling.
 
 ```css
 :root {
-  --neon-teal: #00F0FF;
-  --hollow-blue: #8FB7FF;
-  --soft-graphite: #2A2A2A;
-  --warm-mist: #E7E7EB;
-  --hot-magenta: #FF2ED1;
-  --sunset-peach: #FFB8A8;
-  --aether-gold: #D8C79A;
-  --deep-black: #050505;
-  --abyss-blue: #0A1C3A;
-  --sakura-pink: #F7B7D8;
+  --emerald-teal: #2EA991;
+  --sanctuary-blue: #83AFC2;
+  --rose-gold: #BA806D;
+  --warm-ivory: #F3EBDD;
+  --deep-forest: #0A1B17;
+  --moonlit-silver: #BCCAC6;
+  --bloom-pink: #D995B0;
+  --cathedral-gold: #C9A96E;
 }
 ```
 
@@ -46,40 +43,40 @@ Design language: rounded panels, selective glass effects, soft gradients, teal g
 
 ## Site structure
 
-Planned destinations/sections:
+Primary destinations:
 
 - Home
-- Character Screen
-- Character Roster
-- Lore Archive
-- Gallery
-- Favorite Games
-- Projects
-- DragonAI7
+- About
+- Characters
+- World Portal (official identity; `world-map.html` retained for URL compatibility)
+- Gameplay
+- Cards & Arts
+- Development Updates
+- Media Gallery
 - Contact
 
-These may begin as sections on the single-page site. Split into separate pages only when the content and assets exist and navigation remains clear.
+Existing projects, creator pages, and browser prototypes remain as secondary destinations. Keep old routes working while navigation is migrated.
 
 ## Home
 
 Hero content:
 
 - **Mayflower Sanctuary**
-- **Worlds Worth Exploring**
-- AI Characters · Creative Projects · Worldbuilding · Gaming · Technology
+- An indie-fantasy world and web prototype in development
+- Direct paths to characters, locations, gameplay, art, progress, and contact
 
-The opening should use a cinematic sanctuary image, atmospheric particles and parallax where practical, and quick navigation to useful sections. The current profile banner is original artwork and may be reused as atmosphere; it is not a personal portrait or literal photograph of a Mayflower location.
+The opening should use original sanctuary concept art and clear project context. The current profile banner is original artwork and may be reused as atmosphere; it is not a screenshot, map, or literal photograph of a Mayflower location.
 
 ## Character Screen
 
-A game-style profile for Daniel Bellon:
+A secondary, game-styled creator profile for Daniel Bellon:
 
 | Field | Requested content |
 |---|---|
 | Name | Daniel Bellon |
 | Title | AI Creator |
 | Faction | MYBLIN9 |
-| Status | Active |
+| Status | Creator profile; not a playable Mayflower character |
 | Location | Boston, MA |
 | Specialties | AI, Gaming, Marketing, Worldbuilding |
 
@@ -101,11 +98,11 @@ The roster should eventually include AI characters, NPCs, concepts, and personas
 - Faction: MYBLIN9
 - Requested status: Active
 
-Until Daniel provides a portrait, biography, skills, and confirmation that this character is an active published character, display it only as a clearly labeled **concept / sample entry** with artwork and profile details marked as pending. Do not fabricate a biography, abilities, or a completed character page.
+Keep the existing dossier as portfolio content, but identify game-style timelines, attributes, and story flavor as illustrative rather than Mayflower canon or verified biography. Do not present it as a shipped-game character.
 
 ## Character profile template
 
-When real character material is available, each profile should support:
+Prioritize Lyra Windmere, Seraphina Valebloom, and Elaria Thornwatch. When owner-approved material is available, each profile should support:
 
 - Hero portrait or banner
 - Name, role, faction, status, rarity, creator
@@ -114,7 +111,17 @@ When real character material is available, each profile should support:
 - Gallery
 - Related projects with verified links
 
-Do not publish empty template fields as if they were facts. A planned profile may instead show a concise “details coming” state.
+Portraits, overviews, backgrounds, roles, special arts, and story importance must be sourced or confirmed. Do not publish empty template fields as if they were facts; use a concise pending state instead.
+
+## World Portal and Gameplay
+
+The World Portal is the official combined destination for world regions, landmarks, routes, quests, character associations, discovery records, and future collections. Current catalogues contain 10 region proposals, 50 landmark proposals, 20 route proposals, and 115 quest proposals. These are draft records only: histories, population estimates, distances, travel times, danger ratings, residents, rewards, and character placements require owner approval. Do not imply geographic scale or real in-game state. No regional images, music, creatures, or resource data have been supplied; keep those fields explicitly pending. The existing browser-local discovery and quest prototypes are not connected to a game save.
+
+Gameplay sections should cover Exploration, Combat Arts, Quest Choices, Collection, and Progression. Existing local web prototypes may be described accurately, but authored quests, combat mechanics, collection rewards, connected accounts, and shipping status must not be invented.
+
+## Cards & Arts
+
+Reserve clear sections for Combat, Exploration, Bloom, Nature, Sacred, and Ultimate Arts. Category names alone do not establish powers or rules; leave their definitions and artwork pending until approved.
 
 ## Gallery
 
@@ -206,8 +213,8 @@ Implement only when there is real content and a clear interaction model. Downloa
 
 ## Final goal
 
-“An interactive game roster, character encyclopedia, and digital sanctuary where visitors can explore Daniel Bellon's AI characters, creative projects, favorite games, lore, and worldbuilding concepts.”
+“A polished fantasy atlas and modern RPG showcase where visitors can understand Mayflower Sanctuary, explore its confirmed character and location concepts, see what is being prototyped, and follow an honest roadmap.”
 
 ## Current implementation boundary
 
-This specification is the requested destination, not proof that every section is already built. The currently published site has a cinematic portfolio hero, About, project highlights, favorite-game mood-art cards, GitHub activity, and Connect sections. The next implementation slice is a factual Daniel character screen and a clearly marked example character-concept entry, integrated into the existing single-page navigation. Search, filters, lore, lightbox, maps, relationships, downloads, owner portraits, and game screenshots remain planned or asset-dependent until they are explicitly implemented.
+This specification is the intended destination, not proof that every game feature is already built. The local review checkout now identifies `world-map.html` as the World Portal entry for the 10-region, 50-landmark, 20-route, and 115-quest proposed catalogues. A reusable profile route presents region and character records; browser-local discovery and quest systems remain prototypes. Proposed lore, metrics, character associations, routes, and rewards are not approved canon. The live site has not been changed; device-matrix testing, current Lighthouse, and direct browser-console inspection remain outstanding.

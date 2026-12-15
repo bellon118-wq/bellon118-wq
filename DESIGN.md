@@ -6,22 +6,21 @@
 
 - **Mode:** Experience
 - **Routes:** GitHub Pages multi-page experience at `/bellon118-wq/`
-- **Source of truth:** eight static HTML routes share `assets/css/styles.css` and `assets/js/main.js`; roster/game content lives in JSON.
-- **Intent:** Put the personal portfolio and artwork first, with navigation receding into a dark, cinematic fantasy atmosphere.
+- **Source of truth:** static HTML pages with the shared route registry in `assets/data/routes.json`; styling and behavior are a mix of shared assets and page-specific files.
+- **Intent:** Present Mayflower Sanctuary as a polished indie-fantasy game showcase, with Daniel's creator profile and other portfolio material retained as secondary destinations.
 
 ## Visual tokens
 
 | Token | Value | Use |
 |---|---|---|
-| `--n` | `#050914` | Deep blue-black page background |
-| `--b` | `#0a1c3a` | Abyss-blue surfaces and atmosphere |
-| `--t` | `#00d9e8` | Neon-teal interactive accent and glow |
-| `--blue` | `#8fb7ff` | Hollow-blue supporting accent |
-| `--g` | `#d8c79a` | Aether-gold emphasis |
-| `--p` | `#ffb8a8` | Sunset-peach supporting accent |
-| `--mist` | `#e7e7eb` | Primary text |
-| `--mut` | `#b8c3d3` | Secondary text |
-| `--line` | `rgba(194,219,244,.17)` | Subtle cool borders |
+| `--emerald-teal` | `#2EA991` | Primary interactive accent |
+| `--sanctuary-blue` | `#83AFC2` | Supporting atmosphere and navigation accent |
+| `--rose-gold` | `#BA806D` | Warm ornamental accent |
+| `--warm-ivory` | `#F3EBDD` | Primary text |
+| `--deep-forest` | `#0A1B17` | Global page background |
+| `--moonlit-silver` | `#BCCAC6` | Supporting text |
+| `--bloom-pink` | `#D995B0` | Controlled floral accent |
+| `--cathedral-gold` | `#C9A96E` | Premium emphasis and details |
 
 ## Typography
 
@@ -29,24 +28,24 @@ Bahnschrift leads, with Segoe UI Variable and Segoe UI fallbacks. Use the displa
 
 ## Composition and materials
 
-The home hero uses the owner-provided moonlit castle and flower-lined river artwork, embedded as a self-contained panoramic SVG. Restrained blue-black overlays protect title contrast while preserving the lantern glow and castle; the top-aligned wide crop keeps the towers in the profile banner. Subsequent sections move through About, Projects, Worlds, GitHub activity, and Connect. A centered content column, generous section spacing, restrained glass-like panels, thin cool borders, soft teal/gold highlights, and sparse decorative starwork keep the page immersive without obscuring its content.
+The home hero uses the existing original moonlit castle and flower-lined river SVG as atmospheric concept art, not a literal map or gameplay screenshot. Restrained forest overlays protect title contrast. The first journey leads to the world atlas, character concepts, gameplay, art categories, and development status; creator/about and supporting portfolio routes remain available. A centered content column, generous spacing, restrained panels, thin borders, and selective teal/rose-gold highlights keep the page immersive without obscuring content.
 
-Project cards use original inline SVG artwork rather than external hotlinked screenshots. Game cards are unofficial atmospheric illustrations, not logos or official game artwork. Use image-led cards with clear titles, concise descriptions, and status labels where appropriate.
+Showcase cards use existing original repository artwork rather than external hotlinked screenshots. Any game mood art is unofficial and is not a logo or official game artwork. Use clear titles, concise descriptions, and status labels where appropriate.
 
 ## Components
 
-- **Header/navigation:** fixed, compact dark-glass bar with anchor links; reduce visible links at the narrowest viewport.
-- **Hero:** large name, role line, short introduction, and two primary actions: projects and GitHub.
+- **Header/navigation:** compact responsive global route set plus the accessible Explore menu from the shared registry; retain contextual links in legacy prototype pages while those shells are migrated.
+- **Hero:** project name, clear in-development context, short introduction, and direct paths to world, characters, and gameplay.
 - **Project card:** original art, title, short description, and factual status/link treatment.
-- **World card:** atmospheric art with game title, genre, and personal-interest copy.
+- **World card:** atmospheric art with documented place names and explicit schematic/pending labels where geography is unconfirmed.
 - **Gallery:** original repository SVGs plus labeled portrait, landscape, and NPC placeholders; search, category filtering, and native dialog lightbox.
-- **Character dossier:** a profile sheet with the existing original DB monogram (not a portrait), owner-provided profile details, accessible self-rating bars labeled as playful, and current-focus quests.
+- **Character dossier:** requested Mayflower characters are prioritized; missing portraits and source-backed details remain pending. Daniel's existing RPG-styled dossier is clearly identified as an illustrative creator profile and not game canon.
 - **Character roster entry:** an original YM emblem rather than fabricated portrait art; concept/status and missing biography/skills are explicit, with no fake profile link; roster search and faction filtering are functional.
 - **Connect/footer:** only verified destinations; unavailable profile destinations remain clearly unlinked.
 
 ## Interaction and accessibility
 
-Use smooth anchor scrolling, restrained fade/reveal and ambient particle motion, and subtle hover lift/glow. Disable or sharply reduce motion under `prefers-reduced-motion`. Preserve readable contrast, visible focus, semantic section headings, descriptive links, and a narrow-screen layout without horizontal overflow. Static page content and useful links remain available if GitHub statistics fail to load.
+Use restrained ambient motion and subtle hover treatments. Disable or sharply reduce motion under `prefers-reduced-motion`. Preserve readable contrast, visible focus, semantic headings, descriptive links, and narrow-screen layouts without horizontal overflow. Browser-local prototype state must be labeled as local and must not imply a connected account or service.
 
 ## Content guardrails
 

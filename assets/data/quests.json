@@ -1,9 +1,4200 @@
 {
-  "schemaVersion": "1.0.0",
-  "quests": [],
+  "schemaVersion": "2.0.0",
+  "contentStatus": "proposed-unapproved",
+  "approvalNotice": "All 115 quest records, objectives, links, requirements, and rewards are proposed content pending owner approval. Local journal progress is not canon or shared game state.",
+  "quests": [
+    {
+      "id": "quest-a-lantern-for-the-quiet-gate",
+      "title": "A Lantern for the Quiet Gate",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "saint-aurelia",
+      "locationIds": [
+        "saint-aurelia",
+        "saint-aurelia-cathedral"
+      ],
+      "characterIds": [
+        "seraphina-valebloom"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Set a first welcome light at the cathedral approach and record who answers its signal.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-a-lantern-for-the-quiet-gate-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Set a first welcome light at the cathedral approach and record who answers its signal.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-lantern-for-the-quiet-gate",
+          "name": "Field note: A Lantern for the Quiet Gate",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=saint-aurelia-cathedral"
+    },
+    {
+      "id": "quest-petals-along-the-waterline",
+      "title": "Petals Along the Waterline",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "valebloom",
+      "locationIds": [
+        "valebloom",
+        "valebloom-gardens"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-a-lantern-for-the-quiet-gate"
+      ],
+      "visibility": "public",
+      "summary": "Trace the garden canal and restore the missing wayfinding marks.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-petals-along-the-waterline-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Trace the garden canal and restore the missing wayfinding marks.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-petals-along-the-waterline",
+          "name": "Field note: Petals Along the Waterline",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=valebloom-gardens"
+    },
+    {
+      "id": "quest-the-name-beneath-the-moss",
+      "title": "The Name Beneath the Moss",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "rosewood-forest",
+      "locationIds": [
+        "rosewood-forest",
+        "thornwatch-glade"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-petals-along-the-waterline"
+      ],
+      "visibility": "public",
+      "summary": "Compare old trail marks and recover their proposed place-name.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-the-name-beneath-the-moss-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Compare old trail marks and recover their proposed place-name.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-name-beneath-the-moss",
+          "name": "Field note: The Name Beneath the Moss",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=thornwatch-glade"
+    },
+    {
+      "id": "quest-silvermere-s-second-reflection",
+      "title": "Silvermere's Second Reflection",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "silvermere",
+      "locationIds": [
+        "silvermere",
+        "silvermere-lake"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-the-name-beneath-the-moss"
+      ],
+      "visibility": "public",
+      "summary": "Follow a changing reflection from the pier to the lake's sheltered edge.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-silvermere-s-second-reflection-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Follow a changing reflection from the pier to the lake's sheltered edge.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-silvermere-s-second-reflection",
+          "name": "Field note: Silvermere's Second Reflection",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=silvermere-lake"
+    },
+    {
+      "id": "quest-harbor-lights-shared",
+      "title": "Harbor Lights, Shared",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "emerald-bay",
+      "locationIds": [
+        "emerald-bay",
+        "saltglass-lighthouse"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-silvermere-s-second-reflection"
+      ],
+      "visibility": "public",
+      "summary": "Coordinate a safe evening signal between the bay's public landings.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-harbor-lights-shared-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Coordinate a safe evening signal between the bay's public landings.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-harbor-lights-shared",
+          "name": "Field note: Harbor Lights, Shared",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=saltglass-lighthouse"
+    },
+    {
+      "id": "quest-the-quietwater-ledger",
+      "title": "The Quietwater Ledger",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "whispering-marsh",
+      "locationIds": [
+        "whispering-marsh",
+        "whispering-marsh-wetlands"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-harbor-lights-shared"
+      ],
+      "visibility": "public",
+      "summary": "Gather marsh route notes before a proposed high-water crossing.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-the-quietwater-ledger-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Gather marsh route notes before a proposed high-water crossing.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-quietwater-ledger",
+          "name": "Field note: The Quietwater Ledger",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=whispering-marsh-wetlands"
+    },
+    {
+      "id": "quest-a-seed-vault-opens",
+      "title": "A Seed Vault Opens",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "ancient-bloom-basin",
+      "locationIds": [
+        "ancient-bloom-basin",
+        "ancient-bloom-ruins"
+      ],
+      "characterIds": [
+        "seraphina-valebloom"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-the-quietwater-ledger"
+      ],
+      "visibility": "public",
+      "summary": "Compare the basin's stone marks and decide what the sealed chamber may hold.",
+      "recommendedLevel": 7,
+      "objectives": [
+        {
+          "id": "quest-a-seed-vault-opens-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Compare the basin's stone marks and decide what the sealed chamber may hold.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-seed-vault-opens",
+          "name": "Field note: A Seed Vault Opens",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=ancient-bloom-ruins"
+    },
+    {
+      "id": "quest-moonpetal-s-high-signal",
+      "title": "Moonpetal's High Signal",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "moonpetal-highlands",
+      "locationIds": [
+        "moonpetal-highlands",
+        "silverwind-observatory"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-a-seed-vault-opens"
+      ],
+      "visibility": "public",
+      "summary": "Carry a weather note from the observatory to the sheltered pass.",
+      "recommendedLevel": 8,
+      "objectives": [
+        {
+          "id": "quest-moonpetal-s-high-signal-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Carry a weather note from the observatory to the sheltered pass.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-moonpetal-s-high-signal",
+          "name": "Field note: Moonpetal's High Signal",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=silverwind-observatory"
+    },
+    {
+      "id": "quest-the-starfall-register",
+      "title": "The Starfall Register",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "starfall-reach",
+      "locationIds": [
+        "starfall-reach",
+        "starfall-observatory"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-moonpetal-s-high-signal"
+      ],
+      "visibility": "public",
+      "summary": "Bring sky observations together without declaring a cause for the glass stones.",
+      "recommendedLevel": 7,
+      "objectives": [
+        {
+          "id": "quest-the-starfall-register-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Bring sky observations together without declaring a cause for the glass stones.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-starfall-register",
+          "name": "Field note: The Starfall Register",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=starfall-observatory"
+    },
+    {
+      "id": "quest-the-green-road-promise",
+      "title": "The Green Road Promise",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "verdant-frontier",
+      "locationIds": [
+        "verdant-frontier",
+        "explorers-rest"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-the-starfall-register"
+      ],
+      "visibility": "public",
+      "summary": "Join the frontier waystations in writing a common travel notice.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-the-green-road-promise-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Join the frontier waystations in writing a common travel notice.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-green-road-promise",
+          "name": "Field note: The Green Road Promise",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=explorers-rest"
+    },
+    {
+      "id": "quest-a-bell-between-shores",
+      "title": "A Bell Between Shores",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "saint-aurelia",
+      "locationIds": [
+        "saint-aurelia",
+        "cloister-of-quiet-bells"
+      ],
+      "characterIds": [
+        "seraphina-valebloom"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-the-green-road-promise"
+      ],
+      "visibility": "public",
+      "summary": "Compare the cathedral and lake signals to plan a shared visitor route.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-a-bell-between-shores-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Compare the cathedral and lake signals to plan a shared visitor route.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-bell-between-shores",
+          "name": "Field note: A Bell Between Shores",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=cloister-of-quiet-bells"
+    },
+    {
+      "id": "quest-the-missing-route-board",
+      "title": "The Missing Route Board",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "valebloom",
+      "locationIds": [
+        "valebloom",
+        "muse-harbor-stage"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-a-bell-between-shores"
+      ],
+      "visibility": "public",
+      "summary": "Find the trail board removed from the Valebloom canal walk.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-the-missing-route-board-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Find the trail board removed from the Valebloom canal walk.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-missing-route-board",
+          "name": "Field note: The Missing Route Board",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=muse-harbor-stage"
+    },
+    {
+      "id": "quest-four-wards-of-the-bloom",
+      "title": "Four Wards of the Bloom",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "rosewood-forest",
+      "locationIds": [
+        "rosewood-forest",
+        "verdant-grove"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-the-missing-route-board"
+      ],
+      "visibility": "public",
+      "summary": "Visit four public gardens and record their different ways of welcoming visitors.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-four-wards-of-the-bloom-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Visit four public gardens and record their different ways of welcoming visitors.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-four-wards-of-the-bloom",
+          "name": "Field note: Four Wards of the Bloom",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=verdant-grove"
+    },
+    {
+      "id": "quest-a-current-without-water",
+      "title": "A Current Without Water",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "silvermere",
+      "locationIds": [
+        "silvermere",
+        "moonwell-inlet"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-four-wards-of-the-bloom"
+      ],
+      "visibility": "public",
+      "summary": "Investigate a route marker whose description conflicts with the shoreline.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-a-current-without-water-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Investigate a route marker whose description conflicts with the shoreline.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-current-without-water",
+          "name": "Field note: A Current Without Water",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=moonwell-inlet"
+    },
+    {
+      "id": "quest-the-cartographer-s-promise",
+      "title": "The Cartographer's Promise",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "emerald-bay",
+      "locationIds": [
+        "emerald-bay",
+        "gullsong-market"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-a-current-without-water"
+      ],
+      "visibility": "public",
+      "summary": "Reconcile two traveler ledgers before publishing a route guide.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-the-cartographer-s-promise-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Reconcile two traveler ledgers before publishing a route guide.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-cartographer-s-promise",
+          "name": "Field note: The Cartographer's Promise",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=gullsong-market"
+    },
+    {
+      "id": "quest-the-unopened-gate",
+      "title": "The Unopened Gate",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "ancient-bloom-basin",
+      "locationIds": [
+        "ancient-bloom-basin",
+        "rootcrown-vault"
+      ],
+      "characterIds": [
+        "seraphina-valebloom"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-the-cartographer-s-promise"
+      ],
+      "visibility": "public",
+      "summary": "Determine whether the root-framed doorway is safe; do not enter the sealed interior.",
+      "recommendedLevel": 7,
+      "objectives": [
+        {
+          "id": "quest-the-unopened-gate-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Determine whether the root-framed doorway is safe; do not enter the sealed interior.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-unopened-gate",
+          "name": "Field note: The Unopened Gate",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=rootcrown-vault"
+    },
+    {
+      "id": "quest-assembly-of-waypoints",
+      "title": "Assembly of Waypoints",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "verdant-frontier",
+      "locationIds": [
+        "verdant-frontier",
+        "threewind-caravanserai"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-the-unopened-gate"
+      ],
+      "visibility": "public",
+      "summary": "Collect regional route notices and prepare a draft portal index.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-assembly-of-waypoints-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Collect regional route notices and prepare a draft portal index.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-assembly-of-waypoints",
+          "name": "Field note: Assembly of Waypoints",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=threewind-caravanserai"
+    },
+    {
+      "id": "quest-the-borrowed-beacon",
+      "title": "The Borrowed Beacon",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "emerald-bay",
+      "locationIds": [
+        "emerald-bay",
+        "saltglass-lighthouse"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-assembly-of-waypoints"
+      ],
+      "visibility": "public",
+      "summary": "Return a misplaced beacon lens to its proposed harbor keeper.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-the-borrowed-beacon-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Return a misplaced beacon lens to its proposed harbor keeper.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-borrowed-beacon",
+          "name": "Field note: The Borrowed Beacon",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=saltglass-lighthouse"
+    },
+    {
+      "id": "quest-the-city-beneath-petals",
+      "title": "The City Beneath Petals",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "ancient-bloom-basin",
+      "locationIds": [
+        "ancient-bloom-basin",
+        "petalstone-court"
+      ],
+      "characterIds": [
+        "seraphina-valebloom"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-the-borrowed-beacon"
+      ],
+      "visibility": "public",
+      "summary": "Map visible foundations while separating observation from interpretation.",
+      "recommendedLevel": 7,
+      "objectives": [
+        {
+          "id": "quest-the-city-beneath-petals-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Map visible foundations while separating observation from interpretation.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-city-beneath-petals",
+          "name": "Field note: The City Beneath Petals",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=petalstone-court"
+    },
+    {
+      "id": "quest-a-map-of-listening",
+      "title": "A Map of Listening",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "starfall-reach",
+      "locationIds": [
+        "starfall-reach",
+        "duskward-beacon"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-the-city-beneath-petals"
+      ],
+      "visibility": "public",
+      "summary": "Compare wind, water, and bell notes at three regions.",
+      "recommendedLevel": 7,
+      "objectives": [
+        {
+          "id": "quest-a-map-of-listening-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Compare wind, water, and bell notes at three regions.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-map-of-listening",
+          "name": "Field note: A Map of Listening",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=duskward-beacon"
+    },
+    {
+      "id": "quest-the-final-compass",
+      "title": "The Final Compass",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "verdant-frontier",
+      "locationIds": [
+        "verdant-frontier",
+        "rootbridge-crossing"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-a-map-of-listening"
+      ],
+      "visibility": "public",
+      "summary": "Bring verified direction notes to the frontier crossing and leave unknown bearings blank.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-the-final-compass-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Bring verified direction notes to the frontier crossing and leave unknown bearings blank.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-final-compass",
+          "name": "Field note: The Final Compass",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=rootbridge-crossing"
+    },
+    {
+      "id": "quest-when-the-tide-turns",
+      "title": "When the Tide Turns",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "emerald-bay",
+      "locationIds": [
+        "emerald-bay",
+        "tidebell-arch"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-the-final-compass"
+      ],
+      "visibility": "public",
+      "summary": "Use the harbor's proposed tide signals to plan an evening passage.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-when-the-tide-turns-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Use the harbor's proposed tide signals to plan an evening passage.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-when-the-tide-turns",
+          "name": "Field note: When the Tide Turns",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=tidebell-arch"
+    },
+    {
+      "id": "quest-the-thorn-boundary",
+      "title": "The Thorn Boundary",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "rosewood-forest",
+      "locationIds": [
+        "rosewood-forest",
+        "thornwatch-glade"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-when-the-tide-turns"
+      ],
+      "visibility": "public",
+      "summary": "Walk the forest edge and agree where the maintained path ends.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-the-thorn-boundary-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Walk the forest edge and agree where the maintained path ends.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-thorn-boundary",
+          "name": "Field note: The Thorn Boundary",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=thornwatch-glade"
+    },
+    {
+      "id": "quest-threads-of-the-sanctuary",
+      "title": "Threads of the Sanctuary",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "saint-aurelia",
+      "locationIds": [
+        "saint-aurelia",
+        "pilgrims-star-steps"
+      ],
+      "characterIds": [
+        "seraphina-valebloom"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-the-thorn-boundary"
+      ],
+      "visibility": "public",
+      "summary": "Connect public route notes without treating a parent record as a road.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-threads-of-the-sanctuary-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Connect public route notes without treating a parent record as a road.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-threads-of-the-sanctuary",
+          "name": "Field note: Threads of the Sanctuary",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=pilgrims-star-steps"
+    },
+    {
+      "id": "quest-a-world-opened",
+      "title": "A World Opened",
+      "category": "main",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "verdant-frontier",
+      "locationIds": [
+        "verdant-frontier",
+        "threewind-caravanserai"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [
+        "quest-threads-of-the-sanctuary"
+      ],
+      "visibility": "public",
+      "summary": "Publish a draft travel folio with unapproved details clearly marked.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-a-world-opened-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Publish a draft travel folio with unapproved details clearly marked.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-world-opened",
+          "name": "Field note: A World Opened",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=threewind-caravanserai"
+    },
+    {
+      "id": "quest-the-bell-note-returned",
+      "title": "The Bell Note Returned",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "saint-aurelia",
+      "locationIds": [
+        "saint-aurelia",
+        "saint-aurelia-cathedral"
+      ],
+      "characterIds": [
+        "maelin-voss"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Return a loose music note to the cloister ledger.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-the-bell-note-returned-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Return a loose music note to the cloister ledger.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-bell-note-returned",
+          "name": "Field note: The Bell Note Returned",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=saint-aurelia-cathedral"
+    },
+    {
+      "id": "quest-three-missing-rosettes",
+      "title": "Three Missing Rosettes",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "saint-aurelia",
+      "locationIds": [
+        "saint-aurelia",
+        "rose"
+      ],
+      "characterIds": [
+        "maelin-voss"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Find the garden markers removed from the cathedral walk.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-three-missing-rosettes-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Find the garden markers removed from the cathedral walk.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-three-missing-rosettes",
+          "name": "Field note: Three Missing Rosettes",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=rose"
+    },
+    {
+      "id": "quest-lantern-oil-for-the-steps",
+      "title": "Lantern Oil for the Steps",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "saint-aurelia",
+      "locationIds": [
+        "saint-aurelia",
+        "cloister-of-quiet-bells"
+      ],
+      "characterIds": [
+        "maelin-voss"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Deliver a proposed supply list to the star steps.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-lantern-oil-for-the-steps-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Deliver a proposed supply list to the star steps.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-lantern-oil-for-the-steps",
+          "name": "Field note: Lantern Oil for the Steps",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=cloister-of-quiet-bells"
+    },
+    {
+      "id": "quest-a-pilgrim-s-unsent-letter",
+      "title": "A Pilgrim's Unsent Letter",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "saint-aurelia",
+      "locationIds": [
+        "saint-aurelia",
+        "pilgrims-star-steps"
+      ],
+      "characterIds": [
+        "maelin-voss"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Carry an unsealed letter to the public notice board.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-a-pilgrim-s-unsent-letter-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Carry an unsealed letter to the public notice board.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-pilgrim-s-unsent-letter",
+          "name": "Field note: A Pilgrim's Unsent Letter",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=pilgrims-star-steps"
+    },
+    {
+      "id": "quest-dust-from-the-rose-window",
+      "title": "Dust from the Rose Window",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "saint-aurelia",
+      "locationIds": [
+        "saint-aurelia",
+        "angel-gate-bridge"
+      ],
+      "characterIds": [
+        "maelin-voss"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Record the window's visible condition for the caretaker.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-dust-from-the-rose-window-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Record the window's visible condition for the caretaker.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-dust-from-the-rose-window",
+          "name": "Field note: Dust from the Rose Window",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=angel-gate-bridge"
+    },
+    {
+      "id": "quest-a-basket-for-the-canal",
+      "title": "A Basket for the Canal",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "valebloom",
+      "locationIds": [
+        "valebloom",
+        "valebloom-gardens"
+      ],
+      "characterIds": [
+        "pella-rowan"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Bring seed baskets from the garden to the water steps.",
+      "recommendedLevel": 2,
+      "objectives": [
+        {
+          "id": "quest-a-basket-for-the-canal-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Bring seed baskets from the garden to the water steps.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-basket-for-the-canal",
+          "name": "Field note: A Basket for the Canal",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=valebloom-gardens"
+    },
+    {
+      "id": "quest-the-stage-s-spare-ribbon",
+      "title": "The Stage's Spare Ribbon",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "valebloom",
+      "locationIds": [
+        "valebloom",
+        "cherry-gardens"
+      ],
+      "characterIds": [
+        "pella-rowan"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Find the ribbon used to mark an open performance space.",
+      "recommendedLevel": 2,
+      "objectives": [
+        {
+          "id": "quest-the-stage-s-spare-ribbon-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Find the ribbon used to mark an open performance space.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-stage-s-spare-ribbon",
+          "name": "Field note: The Stage's Spare Ribbon",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=cherry-gardens"
+    },
+    {
+      "id": "quest-a-name-for-the-new-bed",
+      "title": "A Name for the New Bed",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "valebloom",
+      "locationIds": [
+        "valebloom",
+        "waterways"
+      ],
+      "characterIds": [
+        "pella-rowan"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Collect suggestions for a garden plot.",
+      "recommendedLevel": 2,
+      "objectives": [
+        {
+          "id": "quest-a-name-for-the-new-bed-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Collect suggestions for a garden plot.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-name-for-the-new-bed",
+          "name": "Field note: A Name for the New Bed",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=waterways"
+    },
+    {
+      "id": "quest-petals-in-the-notice-box",
+      "title": "Petals in the Notice Box",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "valebloom",
+      "locationIds": [
+        "valebloom",
+        "moonpetal-shrine"
+      ],
+      "characterIds": [
+        "pella-rowan"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Sort garden notes before the next gathering.",
+      "recommendedLevel": 2,
+      "objectives": [
+        {
+          "id": "quest-petals-in-the-notice-box-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Sort garden notes before the next gathering.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-petals-in-the-notice-box",
+          "name": "Field note: Petals in the Notice Box",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=moonpetal-shrine"
+    },
+    {
+      "id": "quest-the-lanterns-along-muse-harbor",
+      "title": "The Lanterns Along Muse Harbor",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "valebloom",
+      "locationIds": [
+        "valebloom",
+        "muse-harbor-stage"
+      ],
+      "characterIds": [
+        "pella-rowan"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Check the public lantern list before dusk.",
+      "recommendedLevel": 2,
+      "objectives": [
+        {
+          "id": "quest-the-lanterns-along-muse-harbor-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Check the public lantern list before dusk.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-lanterns-along-muse-harbor",
+          "name": "Field note: The Lanterns Along Muse Harbor",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=muse-harbor-stage"
+    },
+    {
+      "id": "quest-foxglove-footpath",
+      "title": "Foxglove Footpath",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "rosewood-forest",
+      "locationIds": [
+        "rosewood-forest",
+        "rosewood-forest-clearing"
+      ],
+      "characterIds": [
+        "oren-fenn"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Clear fallen branches from the marked crossing.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-foxglove-footpath-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Clear fallen branches from the marked crossing.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-foxglove-footpath",
+          "name": "Field note: Foxglove Footpath",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=rosewood-forest-clearing"
+    },
+    {
+      "id": "quest-a-warden-s-missing-mapcase",
+      "title": "A Warden's Missing Mapcase",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "rosewood-forest",
+      "locationIds": [
+        "rosewood-forest",
+        "verdant-grove"
+      ],
+      "characterIds": [
+        "oren-fenn"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Find the empty case beside the forest trail.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-a-warden-s-missing-mapcase-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Find the empty case beside the forest trail.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-warden-s-missing-mapcase",
+          "name": "Field note: A Warden's Missing Mapcase",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=verdant-grove"
+    },
+    {
+      "id": "quest-dewthread-at-dawn",
+      "title": "Dewthread at Dawn",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "rosewood-forest",
+      "locationIds": [
+        "rosewood-forest",
+        "foxglove-crossing"
+      ],
+      "characterIds": [
+        "oren-fenn"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Record the falls' flow at first light.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-dewthread-at-dawn-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Record the falls' flow at first light.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-dewthread-at-dawn",
+          "name": "Field note: Dewthread at Dawn",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=foxglove-crossing"
+    },
+    {
+      "id": "quest-a-grove-for-new-growth",
+      "title": "A Grove for New Growth",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "rosewood-forest",
+      "locationIds": [
+        "rosewood-forest",
+        "dewthread-falls"
+      ],
+      "characterIds": [
+        "oren-fenn"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Carry seedlings to the shared grove.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-a-grove-for-new-growth-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Carry seedlings to the shared grove.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-grove-for-new-growth",
+          "name": "Field note: A Grove for New Growth",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=dewthread-falls"
+    },
+    {
+      "id": "quest-thornwatch-s-trail-notes",
+      "title": "Thornwatch's Trail Notes",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "rosewood-forest",
+      "locationIds": [
+        "rosewood-forest",
+        "thornwatch-glade"
+      ],
+      "characterIds": [
+        "oren-fenn"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Copy maintained-path notices to the glade board.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-thornwatch-s-trail-notes-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Copy maintained-path notices to the glade board.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-thornwatch-s-trail-notes",
+          "name": "Field note: Thornwatch's Trail Notes",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=thornwatch-glade"
+    },
+    {
+      "id": "quest-a-boat-s-quiet-mooring",
+      "title": "A Boat's Quiet Mooring",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "silvermere",
+      "locationIds": [
+        "silvermere",
+        "silvermere-lake"
+      ],
+      "characterIds": [
+        "tavi-mere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Help the pier crew make room for a visiting skiff.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-a-boat-s-quiet-mooring-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Help the pier crew make room for a visiting skiff.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-boat-s-quiet-mooring",
+          "name": "Field note: A Boat's Quiet Mooring",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=silvermere-lake"
+    },
+    {
+      "id": "quest-reeds-for-the-landing",
+      "title": "Reeds for the Landing",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "silvermere",
+      "locationIds": [
+        "silvermere",
+        "glassboat-pier"
+      ],
+      "characterIds": [
+        "tavi-mere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Gather fallen reeds for the lake-side shelter.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-reeds-for-the-landing-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Gather fallen reeds for the lake-side shelter.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-reeds-for-the-landing",
+          "name": "Field note: Reeds for the Landing",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=glassboat-pier"
+    },
+    {
+      "id": "quest-the-inlet-s-pale-stones",
+      "title": "The Inlet's Pale Stones",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "silvermere",
+      "locationIds": [
+        "silvermere",
+        "moonwell-inlet"
+      ],
+      "characterIds": [
+        "tavi-mere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Count visible stones at low water.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-the-inlet-s-pale-stones-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Count visible stones at low water.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-inlet-s-pale-stones",
+          "name": "Field note: The Inlet's Pale Stones",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=moonwell-inlet"
+    },
+    {
+      "id": "quest-a-lantern-on-reedlight",
+      "title": "A Lantern on Reedlight",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "silvermere",
+      "locationIds": [
+        "silvermere",
+        "mirrorstone-ledge"
+      ],
+      "characterIds": [
+        "tavi-mere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Bring a replacement lantern to the island landing.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-a-lantern-on-reedlight-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Bring a replacement lantern to the island landing.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-lantern-on-reedlight",
+          "name": "Field note: A Lantern on Reedlight",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=mirrorstone-ledge"
+    },
+    {
+      "id": "quest-a-view-from-mirrorstone",
+      "title": "A View from Mirrorstone",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "silvermere",
+      "locationIds": [
+        "silvermere",
+        "reedlight-island"
+      ],
+      "characterIds": [
+        "tavi-mere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Deliver a traveler's note from the overlook.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-a-view-from-mirrorstone-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Deliver a traveler's note from the overlook.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-view-from-mirrorstone",
+          "name": "Field note: A View from Mirrorstone",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=reedlight-island"
+    },
+    {
+      "id": "quest-gullsong-s-empty-stall",
+      "title": "Gullsong's Empty Stall",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "emerald-bay",
+      "locationIds": [
+        "emerald-bay",
+        "emerald-bay-coast"
+      ],
+      "characterIds": [
+        "nella-tide"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Find a temporary market holder for the vacant stall.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-gullsong-s-empty-stall-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Find a temporary market holder for the vacant stall.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-gullsong-s-empty-stall",
+          "name": "Field note: Gullsong's Empty Stall",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=emerald-bay-coast"
+    },
+    {
+      "id": "quest-saltglass-lens-cloth",
+      "title": "Saltglass Lens Cloth",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "emerald-bay",
+      "locationIds": [
+        "emerald-bay",
+        "saltglass-lighthouse"
+      ],
+      "characterIds": [
+        "nella-tide"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Deliver clean cloth to the lighthouse keeper.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-saltglass-lens-cloth-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Deliver clean cloth to the lighthouse keeper.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-saltglass-lens-cloth",
+          "name": "Field note: Saltglass Lens Cloth",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=saltglass-lighthouse"
+    },
+    {
+      "id": "quest-a-bell-for-the-inner-quay",
+      "title": "A Bell for the Inner Quay",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "emerald-bay",
+      "locationIds": [
+        "emerald-bay",
+        "gullsong-market"
+      ],
+      "characterIds": [
+        "nella-tide"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Check which tidebell needs repair.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-a-bell-for-the-inner-quay-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Check which tidebell needs repair.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-bell-for-the-inner-quay",
+          "name": "Field note: A Bell for the Inner Quay",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=gullsong-market"
+    },
+    {
+      "id": "quest-pearlcurrent-s-lost-oar",
+      "title": "Pearlcurrent's Lost Oar",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "emerald-bay",
+      "locationIds": [
+        "emerald-bay",
+        "tidebell-arch"
+      ],
+      "characterIds": [
+        "nella-tide"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Return a marked oar to its boat crew.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-pearlcurrent-s-lost-oar-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Return a marked oar to its boat crew.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-pearlcurrent-s-lost-oar",
+          "name": "Field note: Pearlcurrent's Lost Oar",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=tidebell-arch"
+    },
+    {
+      "id": "quest-provisions-before-the-crossing",
+      "title": "Provisions Before the Crossing",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "emerald-bay",
+      "locationIds": [
+        "emerald-bay",
+        "pearlcurrent-jetty"
+      ],
+      "characterIds": [
+        "nella-tide"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Prepare a draft harbor provisions list.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-provisions-before-the-crossing-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Prepare a draft harbor provisions list.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-provisions-before-the-crossing",
+          "name": "Field note: Provisions Before the Crossing",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=pearlcurrent-jetty"
+    },
+    {
+      "id": "quest-a-boardwalk-in-need",
+      "title": "A Boardwalk in Need",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "whispering-marsh",
+      "locationIds": [
+        "whispering-marsh",
+        "whispering-marsh-wetlands"
+      ],
+      "characterIds": [
+        "sedge-vale"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "List planks to replace after a wet-season walk.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-a-boardwalk-in-need-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: List planks to replace after a wet-season walk.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-boardwalk-in-need",
+          "name": "Field note: A Boardwalk in Need",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=whispering-marsh-wetlands"
+    },
+    {
+      "id": "quest-the-hushwater-jar",
+      "title": "The Hushwater Jar",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "whispering-marsh",
+      "locationIds": [
+        "whispering-marsh",
+        "cormorant-boardwalk"
+      ],
+      "characterIds": [
+        "sedge-vale"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Return a water jar left beside the pool.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-the-hushwater-jar-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Return a water jar left beside the pool.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-hushwater-jar",
+          "name": "Field note: The Hushwater Jar",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=cormorant-boardwalk"
+    },
+    {
+      "id": "quest-pale-stones-properly-stacked",
+      "title": "Pale Stones, Properly Stacked",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "whispering-marsh",
+      "locationIds": [
+        "whispering-marsh",
+        "hushwater-pool"
+      ],
+      "characterIds": [
+        "sedge-vale"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Reset the cairn after a heavy rain.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-pale-stones-properly-stacked-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Reset the cairn after a heavy rain.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-pale-stones-properly-stacked",
+          "name": "Field note: Pale Stones, Properly Stacked",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=hushwater-pool"
+    },
+    {
+      "id": "quest-firefly-count-at-dusk",
+      "title": "Firefly Count at Dusk",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "whispering-marsh",
+      "locationIds": [
+        "whispering-marsh",
+        "pale-reed-cairn"
+      ],
+      "characterIds": [
+        "sedge-vale"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Record an observation without disturbing the copse.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-firefly-count-at-dusk-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Record an observation without disturbing the copse.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-firefly-count-at-dusk",
+          "name": "Field note: Firefly Count at Dusk",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=pale-reed-cairn"
+    },
+    {
+      "id": "quest-sedge-s-herb-bundle",
+      "title": "Sedge's Herb Bundle",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "whispering-marsh",
+      "locationIds": [
+        "whispering-marsh",
+        "firefly-copse"
+      ],
+      "characterIds": [
+        "sedge-vale"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Deliver a labeled bundle to the marsh shelter.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-sedge-s-herb-bundle-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Deliver a labeled bundle to the marsh shelter.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-sedge-s-herb-bundle",
+          "name": "Field note: Sedge's Herb Bundle",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=firefly-copse"
+    },
+    {
+      "id": "quest-a-court-of-loose-petals",
+      "title": "A Court of Loose Petals",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "ancient-bloom-basin",
+      "locationIds": [
+        "ancient-bloom-basin",
+        "ancient-bloom-ruins"
+      ],
+      "characterIds": [
+        "corin-moss"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Clear the visitor path without entering the vault.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-a-court-of-loose-petals-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Clear the visitor path without entering the vault.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-court-of-loose-petals",
+          "name": "Field note: A Court of Loose Petals",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=ancient-bloom-ruins"
+    },
+    {
+      "id": "quest-the-rootcrown-rubbing",
+      "title": "The Rootcrown Rubbing",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "ancient-bloom-basin",
+      "locationIds": [
+        "ancient-bloom-basin",
+        "rootcrown-vault"
+      ],
+      "characterIds": [
+        "corin-moss"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Make a paper rubbing of the outer doorway marks.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-the-rootcrown-rubbing-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Make a paper rubbing of the outer doorway marks.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-rootcrown-rubbing",
+          "name": "Field note: The Rootcrown Rubbing",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=rootcrown-vault"
+    },
+    {
+      "id": "quest-twelve-empty-sockets",
+      "title": "Twelve Empty Sockets",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "ancient-bloom-basin",
+      "locationIds": [
+        "ancient-bloom-basin",
+        "bloomkeepers-ring"
+      ],
+      "characterIds": [
+        "corin-moss"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Record the ring's visible stone sockets.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-twelve-empty-sockets-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Record the ring's visible stone sockets.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-twelve-empty-sockets",
+          "name": "Field note: Twelve Empty Sockets",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=bloomkeepers-ring"
+    },
+    {
+      "id": "quest-water-along-petalstone",
+      "title": "Water Along Petalstone",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "ancient-bloom-basin",
+      "locationIds": [
+        "ancient-bloom-basin",
+        "petalstone-court"
+      ],
+      "characterIds": [
+        "corin-moss"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Check the court's rain channel after a shower.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-water-along-petalstone-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Check the court's rain channel after a shower.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-water-along-petalstone",
+          "name": "Field note: Water Along Petalstone",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=petalstone-court"
+    },
+    {
+      "id": "quest-a-safe-stair-notice",
+      "title": "A Safe Stair Notice",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "ancient-bloom-basin",
+      "locationIds": [
+        "ancient-bloom-basin",
+        "seedvault-steps"
+      ],
+      "characterIds": [
+        "corin-moss"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Add a caution note beside the steps.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-a-safe-stair-notice-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Add a caution note beside the steps.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-safe-stair-notice",
+          "name": "Field note: A Safe Stair Notice",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=seedvault-steps"
+    },
+    {
+      "id": "quest-cloudstep-s-wind-flag",
+      "title": "Cloudstep's Wind Flag",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "moonpetal-highlands",
+      "locationIds": [
+        "moonpetal-highlands",
+        "moonpetal-highlands-shelf"
+      ],
+      "characterIds": [
+        "aeli-orn"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Replace a torn weather flag at the pass.",
+      "recommendedLevel": 7,
+      "objectives": [
+        {
+          "id": "quest-cloudstep-s-wind-flag-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Replace a torn weather flag at the pass.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-cloudstep-s-wind-flag",
+          "name": "Field note: Cloudstep's Wind Flag",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=moonpetal-highlands-shelf"
+    },
+    {
+      "id": "quest-a-note-for-silverwind",
+      "title": "A Note for Silverwind",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "moonpetal-highlands",
+      "locationIds": [
+        "moonpetal-highlands",
+        "cloudstep-pass"
+      ],
+      "characterIds": [
+        "aeli-orn"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Carry a sky log to the observatory.",
+      "recommendedLevel": 7,
+      "objectives": [
+        {
+          "id": "quest-a-note-for-silverwind-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Carry a sky log to the observatory.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-note-for-silverwind",
+          "name": "Field note: A Note for Silverwind",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=cloudstep-pass"
+    },
+    {
+      "id": "quest-frostpetal-s-footpath",
+      "title": "Frostpetal's Footpath",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "moonpetal-highlands",
+      "locationIds": [
+        "moonpetal-highlands",
+        "silverwind-observatory"
+      ],
+      "characterIds": [
+        "aeli-orn"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Mark icy patches on the tor approach.",
+      "recommendedLevel": 7,
+      "objectives": [
+        {
+          "id": "quest-frostpetal-s-footpath-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Mark icy patches on the tor approach.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-frostpetal-s-footpath",
+          "name": "Field note: Frostpetal's Footpath",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=silverwind-observatory"
+    },
+    {
+      "id": "quest-bellwether-s-loose-hinge",
+      "title": "Bellwether's Loose Hinge",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "moonpetal-highlands",
+      "locationIds": [
+        "moonpetal-highlands",
+        "frostpetal-tor"
+      ],
+      "characterIds": [
+        "aeli-orn"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Bring a hinge pin to the ridge shelter.",
+      "recommendedLevel": 7,
+      "objectives": [
+        {
+          "id": "quest-bellwether-s-loose-hinge-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Bring a hinge pin to the ridge shelter.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-bellwether-s-loose-hinge",
+          "name": "Field note: Bellwether's Loose Hinge",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=frostpetal-tor"
+    },
+    {
+      "id": "quest-a-warm-blanket-at-the-pass",
+      "title": "A Warm Blanket at the Pass",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "moonpetal-highlands",
+      "locationIds": [
+        "moonpetal-highlands",
+        "bellwether-perch"
+      ],
+      "characterIds": [
+        "aeli-orn"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Deliver a folded blanket to the highland rest point.",
+      "recommendedLevel": 7,
+      "objectives": [
+        {
+          "id": "quest-a-warm-blanket-at-the-pass-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Deliver a folded blanket to the highland rest point.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-warm-blanket-at-the-pass",
+          "name": "Field note: A Warm Blanket at the Pass",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=bellwether-perch"
+    },
+    {
+      "id": "quest-the-shore-s-glass-ledger",
+      "title": "The Shore's Glass Ledger",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "starfall-reach",
+      "locationIds": [
+        "starfall-reach",
+        "starfall-observatory"
+      ],
+      "characterIds": [
+        "vessa-lark"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Record shapes and colors on the cometglass strand.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-the-shore-s-glass-ledger-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Record shapes and colors on the cometglass strand.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-shore-s-glass-ledger",
+          "name": "Field note: The Shore's Glass Ledger",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=starfall-observatory"
+    },
+    {
+      "id": "quest-a-grove-in-the-dusk",
+      "title": "A Grove in the Dusk",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "starfall-reach",
+      "locationIds": [
+        "starfall-reach",
+        "cometglass-shore"
+      ],
+      "characterIds": [
+        "vessa-lark"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Replace a fallen marker at the grove edge.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-a-grove-in-the-dusk-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Replace a fallen marker at the grove edge.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-grove-in-the-dusk",
+          "name": "Field note: A Grove in the Dusk",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=cometglass-shore"
+    },
+    {
+      "id": "quest-duskward-s-wick",
+      "title": "Duskward's Wick",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "starfall-reach",
+      "locationIds": [
+        "starfall-reach",
+        "fallen-star-grove"
+      ],
+      "characterIds": [
+        "vessa-lark"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Carry a weather-safe wick to the beacon.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-duskward-s-wick-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Carry a weather-safe wick to the beacon.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-duskward-s-wick",
+          "name": "Field note: Duskward's Wick",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=fallen-star-grove"
+    },
+    {
+      "id": "quest-skyloom-s-missing-stone",
+      "title": "Skyloom's Missing Stone",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "starfall-reach",
+      "locationIds": [
+        "starfall-reach",
+        "duskward-beacon"
+      ],
+      "characterIds": [
+        "vessa-lark"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Find a loose causeway stone near the path.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-skyloom-s-missing-stone-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Find a loose causeway stone near the path.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-skyloom-s-missing-stone",
+          "name": "Field note: Skyloom's Missing Stone",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=duskward-beacon"
+    },
+    {
+      "id": "quest-a-clear-night-notice",
+      "title": "A Clear Night Notice",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "starfall-reach",
+      "locationIds": [
+        "starfall-reach",
+        "skyloom-causeway"
+      ],
+      "characterIds": [
+        "vessa-lark"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Post a sky-viewing notice at the overlook.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-a-clear-night-notice-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Post a sky-viewing notice at the overlook.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-clear-night-notice",
+          "name": "Field note: A Clear Night Notice",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=skyloom-causeway"
+    },
+    {
+      "id": "quest-explorer-s-rest-noticeboard",
+      "title": "Explorer's Rest Noticeboard",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "verdant-frontier",
+      "locationIds": [
+        "verdant-frontier",
+        "explorers-rest"
+      ],
+      "characterIds": [
+        "rowan-kell"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Replace the worn route board at the inn-yard.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-explorer-s-rest-noticeboard-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Replace the worn route board at the inn-yard.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-explorer-s-rest-noticeboard",
+          "name": "Field note: Explorer's Rest Noticeboard",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=explorers-rest"
+    },
+    {
+      "id": "quest-sunward-s-empty-crate",
+      "title": "Sunward's Empty Crate",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "verdant-frontier",
+      "locationIds": [
+        "verdant-frontier",
+        "sunward-orchard"
+      ],
+      "characterIds": [
+        "rowan-kell"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Return an orchard crate to the grower.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-sunward-s-empty-crate-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Return an orchard crate to the grower.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-sunward-s-empty-crate",
+          "name": "Field note: Sunward's Empty Crate",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=sunward-orchard"
+    },
+    {
+      "id": "quest-rootbridge-after-rain",
+      "title": "Rootbridge After Rain",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "verdant-frontier",
+      "locationIds": [
+        "verdant-frontier",
+        "rootbridge-crossing"
+      ],
+      "characterIds": [
+        "rowan-kell"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Inspect the crossing rails after a storm.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-rootbridge-after-rain-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Inspect the crossing rails after a storm.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-rootbridge-after-rain",
+          "name": "Field note: Rootbridge After Rain",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=rootbridge-crossing"
+    },
+    {
+      "id": "quest-dawnwell-s-clean-cup",
+      "title": "Dawnwell's Clean Cup",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "verdant-frontier",
+      "locationIds": [
+        "verdant-frontier",
+        "dawnwell-spring"
+      ],
+      "characterIds": [
+        "rowan-kell"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Bring clean cups to the spring shelter.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-dawnwell-s-clean-cup-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Bring clean cups to the spring shelter.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-dawnwell-s-clean-cup",
+          "name": "Field note: Dawnwell's Clean Cup",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=dawnwell-spring"
+    },
+    {
+      "id": "quest-threewind-s-guest-ledger",
+      "title": "Threewind's Guest Ledger",
+      "category": "side",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "verdant-frontier",
+      "locationIds": [
+        "verdant-frontier",
+        "threewind-caravanserai"
+      ],
+      "characterIds": [
+        "rowan-kell"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Copy the caravan-yard arrival notes.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-threewind-s-guest-ledger-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Copy the caravan-yard arrival notes.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-threewind-s-guest-ledger",
+          "name": "Field note: Threewind's Guest Ledger",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=threewind-caravanserai"
+    },
+    {
+      "id": "quest-a-chart-for-silvermere",
+      "title": "A Chart for Silvermere",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "silvermere",
+      "locationIds": [
+        "silvermere",
+        "silvermere-lake"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Compare pier and overlook bearings, leaving unknown distances blank.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-a-chart-for-silvermere-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Compare pier and overlook bearings, leaving unknown distances blank.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-chart-for-silvermere",
+          "name": "Field note: A Chart for Silvermere",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=silvermere-lake"
+    },
+    {
+      "id": "quest-windward-message",
+      "title": "Windward Message",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "silvermere",
+      "locationIds": [
+        "silvermere",
+        "reedlight-island"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Carry a sealed route note between two lake landings.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-windward-message-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Carry a sealed route note between two lake landings.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-windward-message",
+          "name": "Field note: Windward Message",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=reedlight-island"
+    },
+    {
+      "id": "quest-the-moonpetal-observation",
+      "title": "The Moonpetal Observation",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "moonpetal-highlands",
+      "locationIds": [
+        "moonpetal-highlands",
+        "silverwind-observatory"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Copy a sky observation to the highland journal.",
+      "recommendedLevel": 7,
+      "objectives": [
+        {
+          "id": "quest-the-moonpetal-observation-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Copy a sky observation to the highland journal.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-moonpetal-observation",
+          "name": "Field note: The Moonpetal Observation",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=silverwind-observatory"
+    },
+    {
+      "id": "quest-a-quiet-crossing",
+      "title": "A Quiet Crossing",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "silvermere",
+      "locationIds": [
+        "silvermere",
+        "glassboat-pier"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Help a traveler choose a sheltered Silvermere crossing.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-a-quiet-crossing-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Help a traveler choose a sheltered Silvermere crossing.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-quiet-crossing",
+          "name": "Field note: A Quiet Crossing",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=glassboat-pier"
+    },
+    {
+      "id": "quest-the-starfall-margin",
+      "title": "The Starfall Margin",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "starfall-reach",
+      "locationIds": [
+        "starfall-reach",
+        "starfall-observatory"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Add an unanswered question to the observatory register.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-the-starfall-margin-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Add an unanswered question to the observatory register.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-starfall-margin",
+          "name": "Field note: The Starfall Margin",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=starfall-observatory"
+    },
+    {
+      "id": "quest-the-cathedral-s-open-door",
+      "title": "The Cathedral's Open Door",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "saint-aurelia",
+      "locationIds": [
+        "saint-aurelia",
+        "saint-aurelia-cathedral"
+      ],
+      "characterIds": [
+        "seraphina-valebloom"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Prepare a proposed visitor notice for the cathedral approach.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-the-cathedral-s-open-door-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Prepare a proposed visitor notice for the cathedral approach.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-cathedral-s-open-door",
+          "name": "Field note: The Cathedral's Open Door",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=saint-aurelia-cathedral"
+    },
+    {
+      "id": "quest-a-ledger-for-the-cloister",
+      "title": "A Ledger for the Cloister",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "saint-aurelia",
+      "locationIds": [
+        "saint-aurelia",
+        "rose"
+      ],
+      "characterIds": [
+        "seraphina-valebloom"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Sort caretaker notes without assigning unconfirmed history.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-a-ledger-for-the-cloister-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Sort caretaker notes without assigning unconfirmed history.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-ledger-for-the-cloister",
+          "name": "Field note: A Ledger for the Cloister",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=rose"
+    },
+    {
+      "id": "quest-the-bell-s-second-answer",
+      "title": "The Bell's Second Answer",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "saint-aurelia",
+      "locationIds": [
+        "saint-aurelia",
+        "cloister-of-quiet-bells"
+      ],
+      "characterIds": [
+        "seraphina-valebloom"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Compare cathedral bell notes with the public square.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-the-bell-s-second-answer-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Compare cathedral bell notes with the public square.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-bell-s-second-answer",
+          "name": "Field note: The Bell's Second Answer",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=cloister-of-quiet-bells"
+    },
+    {
+      "id": "quest-rose-sanctuary-s-outer-walk",
+      "title": "Rose Sanctuary's Outer Walk",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "saint-aurelia",
+      "locationIds": [
+        "saint-aurelia",
+        "rose"
+      ],
+      "characterIds": [
+        "seraphina-valebloom"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Document the visible garden path around the ruin.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-rose-sanctuary-s-outer-walk-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Document the visible garden path around the ruin.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-rose-sanctuary-s-outer-walk",
+          "name": "Field note: Rose Sanctuary's Outer Walk",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=rose"
+    },
+    {
+      "id": "quest-a-guardian-s-guest-list",
+      "title": "A Guardian's Guest List",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "ancient-bloom-basin",
+      "locationIds": [
+        "ancient-bloom-basin",
+        "ancient-bloom-ruins"
+      ],
+      "characterIds": [
+        "seraphina-valebloom"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Collect names for a draft sanctuary welcome roster.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-a-guardian-s-guest-list-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Collect names for a draft sanctuary welcome roster.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-guardian-s-guest-list",
+          "name": "Field note: A Guardian's Guest List",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=ancient-bloom-ruins"
+    },
+    {
+      "id": "quest-thornwatch-s-trail-mark",
+      "title": "Thornwatch's Trail Mark",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "rosewood-forest",
+      "locationIds": [
+        "rosewood-forest",
+        "thornwatch-glade"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Check the maintained path from the glade to Foxglove Crossing.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-thornwatch-s-trail-mark-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Check the maintained path from the glade to Foxglove Crossing.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-thornwatch-s-trail-mark",
+          "name": "Field note: Thornwatch's Trail Mark",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=thornwatch-glade"
+    },
+    {
+      "id": "quest-a-fernbound-detour",
+      "title": "A Fernbound Detour",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "rosewood-forest",
+      "locationIds": [
+        "rosewood-forest",
+        "foxglove-crossing"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Record a safe detour around a fallen tree.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-a-fernbound-detour-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Record a safe detour around a fallen tree.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-fernbound-detour",
+          "name": "Field note: A Fernbound Detour",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=foxglove-crossing"
+    },
+    {
+      "id": "quest-two-groves-one-note",
+      "title": "Two Groves, One Note",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "rosewood-forest",
+      "locationIds": [
+        "rosewood-forest",
+        "verdant-grove"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Compare planting notes at Rosewood and Verdant Grove.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-two-groves-one-note-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Compare planting notes at Rosewood and Verdant Grove.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-two-groves-one-note",
+          "name": "Field note: Two Groves, One Note",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=verdant-grove"
+    },
+    {
+      "id": "quest-the-warden-s-shared-ledger",
+      "title": "The Warden's Shared Ledger",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "verdant-frontier",
+      "locationIds": [
+        "verdant-frontier",
+        "rootbridge-crossing"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Copy trail observations for the next watch.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-the-warden-s-shared-ledger-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Copy trail observations for the next watch.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-warden-s-shared-ledger",
+          "name": "Field note: The Warden's Shared Ledger",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=rootbridge-crossing"
+    },
+    {
+      "id": "quest-beyond-the-marked-path",
+      "title": "Beyond the Marked Path",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "whispering-marsh",
+      "locationIds": [
+        "whispering-marsh",
+        "cormorant-boardwalk"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Mark where a proposed route should stop until surveyed.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-beyond-the-marked-path-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Mark where a proposed route should stop until surveyed.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-beyond-the-marked-path",
+          "name": "Field note: Beyond the Marked Path",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=cormorant-boardwalk"
+    },
+    {
+      "id": "quest-an-idea-for-the-harbor-walk",
+      "title": "An Idea for the Harbor Walk",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "valebloom",
+      "locationIds": [
+        "valebloom",
+        "cherry-gardens"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Gather visitors' suggestions for a welcoming canal loop.",
+      "recommendedLevel": 2,
+      "objectives": [
+        {
+          "id": "quest-an-idea-for-the-harbor-walk-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Gather visitors' suggestions for a welcoming canal loop.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-an-idea-for-the-harbor-walk",
+          "name": "Field note: An Idea for the Harbor Walk",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=cherry-gardens"
+    },
+    {
+      "id": "quest-petal-prompts",
+      "title": "Petal Prompts",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "valebloom",
+      "locationIds": [
+        "valebloom",
+        "valebloom-gardens"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Turn garden suggestions into a shared notice-board activity.",
+      "recommendedLevel": 2,
+      "objectives": [
+        {
+          "id": "quest-petal-prompts-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Turn garden suggestions into a shared notice-board activity.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-petal-prompts",
+          "name": "Field note: Petal Prompts",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=valebloom-gardens"
+    },
+    {
+      "id": "quest-the-stage-s-open-invitation",
+      "title": "The Stage's Open Invitation",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "valebloom",
+      "locationIds": [
+        "valebloom",
+        "muse-harbor-stage"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Prepare a draft invitation for the public stage.",
+      "recommendedLevel": 2,
+      "objectives": [
+        {
+          "id": "quest-the-stage-s-open-invitation-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Prepare a draft invitation for the public stage.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-stage-s-open-invitation",
+          "name": "Field note: The Stage's Open Invitation",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=muse-harbor-stage"
+    },
+    {
+      "id": "quest-signals-along-the-waterway",
+      "title": "Signals Along the Waterway",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "emerald-bay",
+      "locationIds": [
+        "emerald-bay",
+        "tidebell-arch"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Check that proposed light markers are legible.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-signals-along-the-waterway-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Check that proposed light markers are legible.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-signals-along-the-waterway",
+          "name": "Field note: Signals Along the Waterway",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=tidebell-arch"
+    },
+    {
+      "id": "quest-a-story-shared-at-gullsong",
+      "title": "A Story Shared at Gullsong",
+      "category": "character",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "emerald-bay",
+      "locationIds": [
+        "emerald-bay",
+        "gullsong-market"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Collect voluntary story prompts at the market.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-a-story-shared-at-gullsong-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Collect voluntary story prompts at the market.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-story-shared-at-gullsong",
+          "name": "Field note: A Story Shared at Gullsong",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=gullsong-market"
+    },
+    {
+      "id": "quest-saint-aurelia-bellcourt-survey",
+      "title": "Saint Aurelia: Bellcourt Survey",
+      "category": "exploration",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "saint-aurelia",
+      "locationIds": [
+        "saint-aurelia",
+        "saint-aurelia-cathedral"
+      ],
+      "characterIds": [
+        "seraphina-valebloom"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Record public paths and visible bell points around the cathedral.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-saint-aurelia-bellcourt-survey-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Record public paths and visible bell points around the cathedral.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-saint-aurelia-bellcourt-survey",
+          "name": "Field note: Saint Aurelia: Bellcourt Survey",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=saint-aurelia-cathedral"
+    },
+    {
+      "id": "quest-valebloom-canal-loop-survey",
+      "title": "Valebloom: Canal Loop Survey",
+      "category": "exploration",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "valebloom",
+      "locationIds": [
+        "valebloom",
+        "cherry-gardens"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Walk and record the proposed garden-to-canal loop.",
+      "recommendedLevel": 2,
+      "objectives": [
+        {
+          "id": "quest-valebloom-canal-loop-survey-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Walk and record the proposed garden-to-canal loop.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-valebloom-canal-loop-survey",
+          "name": "Field note: Valebloom: Canal Loop Survey",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=cherry-gardens"
+    },
+    {
+      "id": "quest-rosewood-maintained-trail-survey",
+      "title": "Rosewood: Maintained Trail Survey",
+      "category": "exploration",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "rosewood-forest",
+      "locationIds": [
+        "rosewood-forest",
+        "thornwatch-glade"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Mark the maintained path and safe return points.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-rosewood-maintained-trail-survey-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Mark the maintained path and safe return points.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-rosewood-maintained-trail-survey",
+          "name": "Field note: Rosewood: Maintained Trail Survey",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=thornwatch-glade"
+    },
+    {
+      "id": "quest-silvermere-shoreline-survey",
+      "title": "Silvermere: Shoreline Survey",
+      "category": "exploration",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "silvermere",
+      "locationIds": [
+        "silvermere",
+        "silvermere-lake"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Record public landings without estimating the full lake extent.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-silvermere-shoreline-survey-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Record public landings without estimating the full lake extent.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-silvermere-shoreline-survey",
+          "name": "Field note: Silvermere: Shoreline Survey",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=silvermere-lake"
+    },
+    {
+      "id": "quest-emerald-bay-quay-survey",
+      "title": "Emerald Bay: Quay Survey",
+      "category": "exploration",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "emerald-bay",
+      "locationIds": [
+        "emerald-bay",
+        "emerald-bay-coast"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "List public piers, market approaches, and beacon points.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-emerald-bay-quay-survey-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: List public piers, market approaches, and beacon points.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-emerald-bay-quay-survey",
+          "name": "Field note: Emerald Bay: Quay Survey",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=emerald-bay-coast"
+    },
+    {
+      "id": "quest-whispering-marsh-boardwalk-survey",
+      "title": "Whispering Marsh: Boardwalk Survey",
+      "category": "exploration",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "whispering-marsh",
+      "locationIds": [
+        "whispering-marsh",
+        "cormorant-boardwalk"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Record boardwalk junctions and firm-ground rests.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-whispering-marsh-boardwalk-survey-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Record boardwalk junctions and firm-ground rests.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-whispering-marsh-boardwalk-survey",
+          "name": "Field note: Whispering Marsh: Boardwalk Survey",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=cormorant-boardwalk"
+    },
+    {
+      "id": "quest-ancient-bloom-outer-court-survey",
+      "title": "Ancient Bloom: Outer Court Survey",
+      "category": "exploration",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "ancient-bloom-basin",
+      "locationIds": [
+        "ancient-bloom-basin",
+        "ancient-bloom-ruins"
+      ],
+      "characterIds": [
+        "seraphina-valebloom"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Map the visible approach and sealed thresholds only.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-ancient-bloom-outer-court-survey-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Map the visible approach and sealed thresholds only.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-ancient-bloom-outer-court-survey",
+          "name": "Field note: Ancient Bloom: Outer Court Survey",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=ancient-bloom-ruins"
+    },
+    {
+      "id": "quest-moonpetal-pass-survey",
+      "title": "Moonpetal: Pass Survey",
+      "category": "exploration",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "moonpetal-highlands",
+      "locationIds": [
+        "moonpetal-highlands",
+        "cloudstep-pass"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Record sheltered ledges and exposed sections of the high route.",
+      "recommendedLevel": 7,
+      "objectives": [
+        {
+          "id": "quest-moonpetal-pass-survey-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Record sheltered ledges and exposed sections of the high route.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-moonpetal-pass-survey",
+          "name": "Field note: Moonpetal: Pass Survey",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=cloudstep-pass"
+    },
+    {
+      "id": "quest-starfall-dark-sky-survey",
+      "title": "Starfall: Dark-Sky Survey",
+      "category": "exploration",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "starfall-reach",
+      "locationIds": [
+        "starfall-reach",
+        "starfall-observatory"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Note safe viewing points and keep origin theories separate.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-starfall-dark-sky-survey-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Note safe viewing points and keep origin theories separate.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-starfall-dark-sky-survey",
+          "name": "Field note: Starfall: Dark-Sky Survey",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=starfall-observatory"
+    },
+    {
+      "id": "quest-verdant-waystation-survey",
+      "title": "Verdant: Waystation Survey",
+      "category": "exploration",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "verdant-frontier",
+      "locationIds": [
+        "verdant-frontier",
+        "threewind-caravanserai"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "public",
+      "summary": "Check the three caravan approaches and their notice boards.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-verdant-waystation-survey-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Check the three caravan approaches and their notice boards.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-verdant-waystation-survey",
+          "name": "Field note: Verdant: Waystation Survey",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=threewind-caravanserai"
+    },
+    {
+      "id": "quest-the-third-chime",
+      "title": "The Third Chime",
+      "category": "hidden",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "saint-aurelia",
+      "locationIds": [
+        "saint-aurelia",
+        "cloister-of-quiet-bells"
+      ],
+      "characterIds": [
+        "seraphina-valebloom"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "secret",
+      "summary": "Listen for a third bell note at the cathedral court; no mechanism is assumed.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-the-third-chime-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Listen for a third bell note at the cathedral court; no mechanism is assumed.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-third-chime",
+          "name": "Field note: The Third Chime",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=cloister-of-quiet-bells"
+    },
+    {
+      "id": "quest-the-garden-s-unmarked-gate",
+      "title": "The Garden's Unmarked Gate",
+      "category": "hidden",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "valebloom",
+      "locationIds": [
+        "valebloom",
+        "moonpetal-shrine"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "secret",
+      "summary": "Find the garden path missing from the draft canal guide.",
+      "recommendedLevel": 3,
+      "objectives": [
+        {
+          "id": "quest-the-garden-s-unmarked-gate-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Find the garden path missing from the draft canal guide.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-garden-s-unmarked-gate",
+          "name": "Field note: The Garden's Unmarked Gate",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=moonpetal-shrine"
+    },
+    {
+      "id": "quest-a-foxglove-facing-north",
+      "title": "A Foxglove Facing North",
+      "category": "hidden",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "rosewood-forest",
+      "locationIds": [
+        "rosewood-forest",
+        "foxglove-crossing"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "secret",
+      "summary": "Locate the flower marker mentioned in an unsigned trail note.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-a-foxglove-facing-north-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Locate the flower marker mentioned in an unsigned trail note.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-foxglove-facing-north",
+          "name": "Field note: A Foxglove Facing North",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=foxglove-crossing"
+    },
+    {
+      "id": "quest-the-lake-s-still-hour",
+      "title": "The Lake's Still Hour",
+      "category": "hidden",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "silvermere",
+      "locationIds": [
+        "silvermere",
+        "moonwell-inlet"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "secret",
+      "summary": "Visit Moonwell Inlet when still and compare shore lights.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-the-lake-s-still-hour-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Visit Moonwell Inlet when still and compare shore lights.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-lake-s-still-hour",
+          "name": "Field note: The Lake's Still Hour",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=moonwell-inlet"
+    },
+    {
+      "id": "quest-the-tidebell-without-a-rope",
+      "title": "The Tidebell Without a Rope",
+      "category": "hidden",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "emerald-bay",
+      "locationIds": [
+        "emerald-bay",
+        "tidebell-arch"
+      ],
+      "characterIds": [
+        "youthspark-muse"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "secret",
+      "summary": "Inspect the arch bell with no visible pull cord.",
+      "recommendedLevel": 4,
+      "objectives": [
+        {
+          "id": "quest-the-tidebell-without-a-rope-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Inspect the arch bell with no visible pull cord.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-tidebell-without-a-rope",
+          "name": "Field note: The Tidebell Without a Rope",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=tidebell-arch"
+    },
+    {
+      "id": "quest-a-reed-path-in-the-mist",
+      "title": "A Reed Path in the Mist",
+      "category": "hidden",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "whispering-marsh",
+      "locationIds": [
+        "whispering-marsh",
+        "pale-reed-cairn"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "secret",
+      "summary": "Follow pale reeds to a dry rise without leaving the boardwalk.",
+      "recommendedLevel": 6,
+      "objectives": [
+        {
+          "id": "quest-a-reed-path-in-the-mist-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Follow pale reeds to a dry rise without leaving the boardwalk.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-reed-path-in-the-mist",
+          "name": "Field note: A Reed Path in the Mist",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=pale-reed-cairn"
+    },
+    {
+      "id": "quest-the-empty-thirteenth-mark",
+      "title": "The Empty Thirteenth Mark",
+      "category": "hidden",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "ancient-bloom-basin",
+      "locationIds": [
+        "ancient-bloom-basin",
+        "bloomkeepers-ring"
+      ],
+      "characterIds": [
+        "seraphina-valebloom"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "secret",
+      "summary": "Look for a missing marker at the ring; do not enter the vault.",
+      "recommendedLevel": 7,
+      "objectives": [
+        {
+          "id": "quest-the-empty-thirteenth-mark-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Look for a missing marker at the ring; do not enter the vault.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-empty-thirteenth-mark",
+          "name": "Field note: The Empty Thirteenth Mark",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=bloomkeepers-ring"
+    },
+    {
+      "id": "quest-the-wind-that-turns-twice",
+      "title": "The Wind That Turns Twice",
+      "category": "hidden",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "moonpetal-highlands",
+      "locationIds": [
+        "moonpetal-highlands",
+        "cloudstep-pass"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "secret",
+      "summary": "Compare two weather flags at Cloudstep Pass before crossing.",
+      "recommendedLevel": 8,
+      "objectives": [
+        {
+          "id": "quest-the-wind-that-turns-twice-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Compare two weather flags at Cloudstep Pass before crossing.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-wind-that-turns-twice",
+          "name": "Field note: The Wind That Turns Twice",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=cloudstep-pass"
+    },
+    {
+      "id": "quest-a-glass-stone-at-dusk",
+      "title": "A Glass Stone at Dusk",
+      "category": "hidden",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "starfall-reach",
+      "locationIds": [
+        "starfall-reach",
+        "cometglass-shore"
+      ],
+      "characterIds": [
+        "lyra-windmere"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "secret",
+      "summary": "Find a shore stone that changes color; no celestial origin is asserted.",
+      "recommendedLevel": 7,
+      "objectives": [
+        {
+          "id": "quest-a-glass-stone-at-dusk-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Find a shore stone that changes color; no celestial origin is asserted.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-a-glass-stone-at-dusk",
+          "name": "Field note: A Glass Stone at Dusk",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=cometglass-shore"
+    },
+    {
+      "id": "quest-the-notice-behind-the-notice",
+      "title": "The Notice Behind the Notice",
+      "category": "hidden",
+      "status": "available",
+      "contentStatus": "proposed-unapproved",
+      "regionId": "verdant-frontier",
+      "locationIds": [
+        "verdant-frontier",
+        "explorers-rest"
+      ],
+      "characterIds": [
+        "elaria-thornwatch"
+      ],
+      "prerequisiteQuestIds": [],
+      "visibility": "secret",
+      "summary": "Check the back of the oldest route board at Explorer's Rest.",
+      "recommendedLevel": 5,
+      "objectives": [
+        {
+          "id": "quest-the-notice-behind-the-notice-objective",
+          "type": "complete",
+          "description": "Complete this proposed story lead: Check the back of the oldest route board at Explorer's Rest.",
+          "requiredCount": 1
+        }
+      ],
+      "rewards": [
+        {
+          "id": "draft-reward-the-notice-behind-the-notice",
+          "name": "Field note: The Notice Behind the Notice",
+          "description": "Proposed narrative keepsake only; no inventory item is granted.",
+          "contentStatus": "proposed-unapproved"
+        }
+      ],
+      "mapHref": "world-map.html?location=explorers-rest"
+    }
+  ],
   "notes": [
-    "No canonical in-game quest records have been authored in this catalogue yet.",
-    "The Command Deck development checklist and interface achievements are not automatically treated as in-world quests.",
-    "Add quest records only after their titles, objectives, prerequisites, character links, location links, and rewards are confirmed."
+    "Counts: 25 main story, 50 side, 20 character, 10 exploration, and 10 hidden quest proposals.",
+    "Every quest links to a region and landmark; mapHref opens the linked landmark record.",
+    "Rewards are narrative draft notes only and do not resolve to inventory items or grant anything."
   ]
 }

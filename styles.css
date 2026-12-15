@@ -2,9 +2,12 @@
    Theme (from docs/WEBSITE_SPEC.md): Neon Teal #00F0FF, Hollow Blue #8FB7FF,
    Sakura Pink #F7B7D8, Aether Gold #D8C79A. Fonts: Segoe UI Variable, Bahnschrift. */
 :root{
-  --teal:#00F0FF; --blue:#8FB7FF; --pink:#F7B7D8; --gold:#D8C79A;
-  --bg:#0b0f1a; --bg2:#121a2e; --card:#16203a; --card2:#1b2745;
-  --text:#eef2ff; --muted:#aeb8d6; --line:rgba(143,183,255,.25);
+  --emerald-teal:#2EA991; --sanctuary-blue:#83AFC2; --rose-gold:#BA806D;
+  --warm-ivory:#F3EBDD; --deep-forest:#0A1B17; --moonlit-silver:#BCCAC6;
+  --bloom-pink:#D995B0; --cathedral-gold:#C9A96E;
+  --teal:var(--emerald-teal); --blue:var(--sanctuary-blue); --pink:var(--bloom-pink); --gold:var(--cathedral-gold);
+  --bg:var(--deep-forest); --bg2:#122923; --card:#17332D; --card2:#1D3D35;
+  --text:var(--warm-ivory); --muted:var(--moonlit-silver); --line:rgba(188,202,198,.22);
   --radius:16px;
 }
 *{box-sizing:border-box}
@@ -51,7 +54,7 @@ section{padding:2.5rem 0 1rem}
 .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:1.1rem; overflow-wrap:anywhere}
 .card:hover{border-color:rgba(0,240,255,.5)}
 .badge{display:inline-block; font-size:.8rem; font-weight:700; padding:.2rem .6rem; border-radius:999px; margin:0 .3rem .4rem 0; border:1px solid var(--line)}
-.badge.role{background:rgba(0,240,255,.15); color:var(--teal)}
+.badge.role{background:rgba(0,240,255,.15); color:#f3ebdd}
 .badge.rarity{background:rgba(216,199,154,.15); color:var(--gold)}
 .badge.faction{background:rgba(247,183,216,.15); color:var(--pink)}
 .badge.status{background:rgba(143,183,255,.15); color:var(--blue)}
@@ -107,8 +110,8 @@ footer{border-top:1px solid var(--line); padding:1.5rem 0 2.5rem; color:var(--mu
    no excessive neon, no clutter. Fonts: Bahnschrift SemiLight headers (Bahnschrift
    Condensed fallback), Segoe UI Variable body. */
 :root{
-  --midnight:#0A1C3A; --emerald:#0A9C91; --cyan-glow:#68E8F5; --silver:#E7E7EB;
+  --midnight:#0A1B17; --emerald:var(--emerald-teal); --cyan-glow:#77CBBB; --silver:var(--moonlit-silver);
 }
 .gateway-grid{grid-template-columns:1fr}
 @media (min-width:768px){ .gateway-grid{grid-template-columns:repeat(2,1fr)} }
-@media (min-width:1200px){ .gateway-grid{grid-template-columns:repeat(4,1fr)} }
+@media (min-width:1200px){ .gateway-grid{grid-template-columns:repeat(3,1fr)} }

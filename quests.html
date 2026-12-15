@@ -16,7 +16,7 @@
 <nav><div class="nav-inner">
 <a class="brand" href="index.html">Mayflower <span>Sanctuary</span></a>
 <a class="navlink" href="game-dashboard.html">Command Deck</a>
-<a class="navlink" href="index.html#map">World Map</a>
+<a class="navlink" href="world-map.html">World Portal</a>
 <a class="navlink" href="characters.html">Characters</a>
 <a class="navlink" href="muse-harbor.html">Muse Harbor</a>
 </div></nav>
@@ -24,14 +24,14 @@
 <div class="command-hero-inner">
 <p class="eyebrow">Mayflower Sanctuary · Player Journal</p>
 <h1>Quest Journal</h1>
-<p class="lede">Your stories, discoveries and character journeys belong here. Quest definitions come from the shared world catalogue; your progress is saved separately on this device.</p>
-<div class="command-actions"><a class="btn" href="game-dashboard.html">Return to Command Deck</a><a class="btn ghost" href="index.html#map">Explore the world</a></div>
+<p class="lede">Browse proposed story leads linked to regions, landmarks, and characters. These are draft records—not published game quests—and your local checklist is only a browser prototype.</p>
+<div class="command-actions"><a class="btn" href="game-dashboard.html">Return to Command Deck</a><a class="btn ghost" href="world-map.html">Explore the World Portal</a></div>
 <div class="command-status"><span class="status-orb"></span><span id="questLoadStatus" role="status">Loading quest catalogue…</span><span id="questSaveStatus">Local save · this browser only</span></div>
 </div>
 </header>
 <main id="main" class="wrap quest-main">
 <section class="quest-overview" aria-label="Quest progress overview">
-<article class="overview-card"><span class="overline">Available</span><strong id="availableCount">0</strong><small>Published quests</small></article>
+<article class="overview-card"><span class="overline">Draft records</span><strong id="availableCount">0</strong><small>Owner approval pending</small></article>
 <article class="overview-card"><span class="overline">In progress</span><strong id="activeCount">0</strong><small>Active adventures</small></article>
 <article class="overview-card"><span class="overline">Completed</span><strong id="completedCount">0</strong><small>Recorded victories</small></article>
 <article class="overview-card"><span class="overline">Locked</span><strong id="lockedCount">0</strong><small>Prerequisites remaining</small></article>
@@ -41,14 +41,14 @@
 <div class="quest-filters">
 <input id="questSearch" type="search" placeholder="Search quests, characters or places…" autocomplete="off">
 <select id="questCategory" aria-label="Filter by quest category">
-<option value="all">All categories</option><option value="main">Main story</option><option value="side">Side stories</option><option value="character">Character quests</option><option value="exploration">Exploration</option><option value="collection">Collection</option>
+<option value="all">All categories</option><option value="main">Main story proposals</option><option value="side">Side story proposals</option><option value="character">Character proposals</option><option value="exploration">Exploration proposals</option><option value="hidden">Hidden quest proposals</option><option value="collection">Collection</option>
 </select>
 <select id="questStatus" aria-label="Filter by progress">
-<option value="all">All progress</option><option value="available">Available</option><option value="active">In progress</option><option value="completed">Completed</option><option value="locked">Locked</option>
+<option value="all">All progress</option><option value="available">Available to track locally</option><option value="active">In progress</option><option value="completed">Completed locally</option><option value="locked">Locked / hidden</option>
 </select>
 </div>
 <div class="quest-category-legend" aria-label="Quest category guide">
-<span><i class="category-dot main"></i>Main story</span><span><i class="category-dot side"></i>Side story</span><span><i class="category-dot character"></i>Character</span><span><i class="category-dot exploration"></i>Exploration</span><span><i class="category-dot collection"></i>Collection</span>
+<span><i class="category-dot main"></i>Main story</span><span><i class="category-dot side"></i>Side story</span><span><i class="category-dot character"></i>Character</span><span><i class="category-dot exploration"></i>Exploration</span><span><i class="category-dot collection"></i>Collection</span><span><i class="category-dot hidden"></i>Hidden</span>
 </div>
 </section>
 <section class="quest-results" aria-live="polite">
@@ -59,13 +59,13 @@
 </section>
 <section class="panel-card quest-save-note">
 <h2>About your save data</h2>
-<p>Your quest definitions are shared game content. Your active objectives and completion records are currently stored in this browser only. They are not uploaded, synchronized between devices, or linked to an online account.</p>
+<p>Quest definitions here are proposed content, not published game data. Your objective checklists and completion records are stored in this browser only. They are not uploaded, synchronized between devices, or linked to an online account.</p>
 <button type="button" class="chip" id="exportProgress">Export progress backup</button>
 <button type="button" class="chip" id="resetProgress">Reset quest progress</button>
 </section>
 </main>
-<footer><div class="wrap"><p>Mayflower Sanctuary · Quest Journal prototype</p><p><a href="game-dashboard.html">Return to Command Deck</a></p></div></footer>
-<script src="assets/js/quest-journal.js?v=phase2-1" defer></script>
-<script src="assets/js/site-navigation.js?v=phase1" defer></script>
+<footer><div class="wrap"><p>Mayflower Sanctuary World Portal · proposed quest catalogue</p><p><a href="game-dashboard.html">Return to Command Deck</a></p></div></footer>
+<script src="assets/js/quest-journal.js?v=world-portal-v3-1" defer></script>
+<script src="assets/js/site-navigation.js?v=world-portal-v3-1" defer></script>
 </body>
 </html>
