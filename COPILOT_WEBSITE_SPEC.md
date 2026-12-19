@@ -90,6 +90,8 @@ Active quests: MYBLIN9, DragonAI7, Website Development, AI Character Creation. P
 
 The roster should eventually include AI characters, NPCs, concepts, and personas in a responsive grid. A mature entry contains a portrait, name, role, faction, rarity, status, tags, and a link to its profile. Search and rarity/faction filters are future enhancements; do not show nonfunctional controls.
 
+The 2026-12-19 source pack names six ONE_GAME core characters: Lyra Windmere, YOUTHSPARK_Muse, Seraphina Valebloom, Elaria Thornwatch, Astra, and Neko. Lyra's visual lock is a dark braid, emerald ribbon, green eyes, lantern, and sabre. YOUTHSPARK_Muse's benchmark lock is teal/pink pigtails, crystal-cyan eyes, and the Astral Armillary Scepter; height (165 cm) and a cheek mole are unconfirmed. Keep the Elara / Elaria canon split unresolved. Character models, rigs, and animations were reported missing in the source snapshot.
+
 ### Example roster entry supplied for the concept
 
 - Name: YOUTHSPARK_Muse
@@ -115,19 +117,21 @@ Portraits, overviews, backgrounds, roles, special arts, and story importance mus
 
 ## World Portal and Gameplay
 
-The World Portal is the official combined destination for world regions, landmarks, routes, quests, character associations, discovery records, and future collections. Current catalogues contain 10 region proposals, 50 landmark proposals, 20 route proposals, and 115 quest proposals. These are draft records only: histories, population estimates, distances, travel times, danger ratings, residents, rewards, and character placements require owner approval. Do not imply geographic scale or real in-game state. No regional images, music, creatures, or resource data have been supplied; keep those fields explicitly pending. The existing browser-local discovery and quest prototypes are not connected to a game save.
+The World Portal is the official combined destination for world regions, landmarks, routes, quests, character associations, discovery records, and future collections. Current catalogues contain 10 region proposals, 50 landmark proposals, 20 route proposals, and 115 quest proposals. These are draft records only: histories, population estimates, distances, travel times, danger ratings, residents, rewards, and character placements require owner approval. Do not imply geographic scale or real in-game state. The 2026-12-19 pack supplies location staging references for Grand Harbor, a conservatory, a library, a flooded crypt, and a harbor shrine; their names are not canon until approved. No owner-approved regional art, music, creatures, or resource mechanics are established. The existing browser-local discovery and quest prototypes are not connected to a game save.
 
-Gameplay sections should cover Exploration, Combat Arts, Quest Choices, Collection, and Progression. Existing local web prototypes may be described accurately, but authored quests, combat mechanics, collection rewards, connected accounts, and shipping status must not be invented.
+Gameplay sections should cover Exploration, Combat Arts, Quest Choices, Collection, and Progression. The supplied ONE_GAME checklist also names a menu, Central Plaza, six walking NPCs and shops, a story quest, combat with companions, a cathedral map, Tarocchi, a gallery, Books I–II, Training Grounds, and Character Test Lab; these remain staging scope, not independently verified game functionality. The source pack reports staging, a 3/10 rating, pending playtest, zero 3D models, and a Dec 31, 2026 Playable Foundation target. Existing local web prototypes may be described accurately, but authored quests, combat mechanics, collection rewards, connected accounts, and shipping status must not be invented.
 
 ## Cards & Arts
 
 Reserve clear sections for Combat, Exploration, Bloom, Nature, Sacred, and Ultimate Arts. Category names alone do not establish powers or rules; leave their definitions and artwork pending until approved.
 
+The source pack adds a purple Signal / glitch VFX staging sheet with the listed Signal Drop, Dead Air, White Noise Walk, Frequency Drain, and Faded concepts. Its character owner is unconfirmed. Neko paw / Dream Pulse is also staging-only; no move rules are supplied. Tarocchi is listed, but its card rules and artwork are not supplied.
+
 ## Gallery
 
 Planned categories: Characters, NPCs, Concept Art, Landscapes, Waterfront Sanctuaries, AI Projects.
 
-Planned features: accessible lightbox viewer, tags, search, and filtering. Add these only when an image collection exists. The lightbox must be keyboard operable, closable with Escape, return focus to its trigger, and have a useful caption/alt description.
+The gallery now includes staging references for Lyra, the Mayflower crest, and the named world locations, alongside existing project artwork. Location labels remain non-canon until approved. The viewer must remain keyboard operable, closable with Escape, return focus to its trigger, and have a useful caption/alt description.
 
 ## Favorite Games
 
@@ -187,7 +191,9 @@ Ask Daniel to provide or approve these before representing them as real project/
 - **Locations:** Waterfront Sanctuary; Mayflower Sanctuary; DragonAI7 environment; fantasy landscapes
 - **Games:** favorite-game covers, screenshots, and logos, with permission/licensing confirmation where needed
 
-Until assets arrive, use existing original profile/project SVGs and explicit empty states. Do not hotlink external images.
+For assets not supplied yet, use existing original profile/project SVGs and explicit empty states. Do not hotlink external images.
+
+The 2026-12-19 pack now supplies staging-only Lyra portrait and world-location references, plus a crest and VFX sheet. Keep them labeled as staging; do not present them as production art or approved geography.
 
 ## Technology and deployment
 
@@ -217,4 +223,4 @@ Implement only when there is real content and a clear interaction model. Downloa
 
 ## Current implementation boundary
 
-This specification is the intended destination, not proof that every game feature is already built. The local review checkout now identifies `world-map.html` as the World Portal entry for the 10-region, 50-landmark, 20-route, and 115-quest proposed catalogues. A reusable profile route presents region and character records; browser-local discovery and quest systems remain prototypes. Proposed lore, metrics, character associations, routes, and rewards are not approved canon. The live site has not been changed; device-matrix testing, current Lighthouse, and direct browser-console inspection remain outstanding.
+This specification is the intended destination, not proof that every game feature is already built. `world-map.html` is the World Portal entry for the 10-region, 50-landmark, 20-route, and 115-quest proposed catalogues. A reusable profile route presents region and character records; browser-local discovery and quest systems remain prototypes. The 2026-12-19 source pack is integrated across gameplay, character, card/art, inventory, gallery, and development-update pages, while staging status and unresolved canon remain explicit. Proposed lore, metrics, character associations, routes, and rewards are not approved canon; the ONE_GAME build has not been independently playtested.

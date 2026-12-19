@@ -169,7 +169,7 @@
       "currentRegionStatus": "proposed-unapproved",
       "homeLocationStatus": "proposed-unapproved",
       "image": null,
-      "imageStatus": "No owner-approved portrait supplied.",
+      "imageStatus": "Staging portrait references supplied 2026-12-19; not approved as production art.",
       "worldPortalLinksStatus": "proposed-unapproved"
     },
     {
@@ -255,6 +255,44 @@
       "image": null,
       "imageStatus": "No owner-approved portrait supplied.",
       "worldPortalLinksStatus": "proposed-unapproved"
+    },
+    {
+      "id": "astra",
+      "name": "Astra",
+      "role": "Not confirmed",
+      "faction": "Not confirmed",
+      "status": "Core roster · details pending",
+      "contentStatus": "source-pack-listed",
+      "description": "Listed among the six core ONE_GAME characters in the 2026-12-19 source pack; further profile details are not supplied.",
+      "currentRegionId": null,
+      "homeLocationId": null,
+      "associatedLandmarkIds": [],
+      "associatedQuestIds": [],
+      "relationshipIds": [],
+      "relationshipsStatus": "No canonical relationships supplied.",
+      "image": null,
+      "imageStatus": "No portrait supplied.",
+      "profileHref": null,
+      "worldPortalLinksStatus": "none-supplied"
+    },
+    {
+      "id": "neko",
+      "name": "Neko",
+      "role": "Not confirmed",
+      "faction": "Not confirmed",
+      "status": "Core roster · details pending",
+      "contentStatus": "source-pack-listed",
+      "description": "Listed among the six core ONE_GAME characters in the 2026-12-19 source pack. Neko paw / Dream Pulse is a staging VFX reference; further profile details are not supplied.",
+      "currentRegionId": null,
+      "homeLocationId": null,
+      "associatedLandmarkIds": [],
+      "associatedQuestIds": [],
+      "relationshipIds": [],
+      "relationshipsStatus": "No canonical relationships supplied.",
+      "image": null,
+      "imageStatus": "No portrait supplied.",
+      "profileHref": null,
+      "worldPortalLinksStatus": "none-supplied"
     },
     {
       "id": "maelin-voss",

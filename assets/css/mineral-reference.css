@@ -1,0 +1,2 @@
+.mineral-reference-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:.75rem;list-style:none;padding:0}
+.mineral-reference-list li{padding:.8rem 1rem;border:1px solid rgba(143,183,255,.2);border-radius:12px;background:rgba(16,33,58,.65);color:#f0f3f8}

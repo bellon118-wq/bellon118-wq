@@ -263,10 +263,15 @@
   });
   // ---------- Codex (verified entries only; unfilled categories are labelled placeholders) ----------
   var codex = [
-    { name: "YOUTHSPARK_Muse", cat: "Characters", text: "Legendary AI Idol; creative inspiration AI, community leader, virtual idol, and digital ambassador. Faction spelling differs by source: MYBLING in the character bible, MYBLIN9 on the supplied portrait. Home: Muse Harbor. Publication status: unconfirmed." },
-    { name: "Cassia Dracos Malfoy", cat: "Characters", text: "“The Silver Serpent” — Daniel's original character. Third-year Slytherin, pure-blood witch, hawthorn wand. Kept separate from every other Slytherin character." },
+    { name: "YOUTHSPARK_Muse", cat: "Characters", text: "Legendary AI Idol; benchmark visual lock: teal/pink pigtails, crystal-cyan eyes, Astral Armillary Scepter. Height (165 cm) and cheek mole are unconfirmed. Faction spelling differs by source: MYBLING in the character bible, MYBLIN9 on the supplied portrait. Publication status: unconfirmed." },
+    { name: "Lyra Windmere", cat: "Characters", text: "Core ONE_GAME cast. Visual lock: dark braid, emerald ribbon, green eyes, lantern, and sabre. Portraits are staging references; biography and abilities remain open." },
+    { name: "Seraphina Valebloom", cat: "Characters", text: "Core ONE_GAME cast. “Cathedral Guardian” appears in an existing roster note; further biography, visual, and ability details are not supplied." },
+    { name: "Elaria Thornwatch", cat: "Characters", text: "Core ONE_GAME cast. The separate Elara structure is an unresolved canon split; the names are not merged." },
+    { name: "Astra", cat: "Characters", text: "Core ONE_GAME cast. Further profile and visual details are not supplied." },
+    { name: "Neko", cat: "Characters", text: "Core ONE_GAME cast. Neko paw / Dream Pulse is a staging VFX reference; move details are not supplied." },
+    { name: "Cassia Dracovane Argent", cat: "Characters", text: "“The Silver Serpent” — Daniel's original character. Third-year Slytherin, pure-blood witch, hawthorn wand. Kept separate from every other Slytherin character." },
     { name: "Hoshizora Airi", cat: "Characters", text: "Game NPC / student. Long wavy platinum-blonde hair with braids and pearl pins; light blue floral beret, floral choker and lace top, school robe with gold dragon embroidery." },
-    { name: "Elysia, Mage of Blooming Gardens", cat: "Characters", text: "Mage. Long dark twin-tails with silver butterfly clips, blue-grey eyes, in a blooming garden setting." },
+    { name: "Elysia Eternal Bloom", cat: "Characters", text: "Mage, age 20. Long dark twin-tails with silver butterfly clips, blue-grey eyes, in a blooming garden setting." },
     { name: "Miss Malfoid", cat: "Characters", text: "Fan-made fem-Draco character. Very long straight platinum-ash blonde hair with wispy curtain bangs, pale blue-grey eyes usually glancing sideways. Separate from Cassia." },
     { name: "Aurelia", cat: "Characters", text: "Slytherin witch (name provisional). Long blonde hair, poised, calm, and quietly confident." },
     { name: "2B", cat: "Characters", text: "Warrior. Silver-white bob, grey eyes, black headband; first shown in a ruined city, later in a magical fantasy forest." },

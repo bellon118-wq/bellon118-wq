@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "siteId": "mayflower-sanctuary",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-19",
   "navigation": [
     {
       "id": "sanctuary-home",
@@ -29,7 +29,7 @@
       "label": "Inventory",
       "href": "inventory.html",
       "group": "game",
-      "description": "Manage player items, currencies and collections."
+      "description": "Manage browser-local holdings and review staging-only mineral labels."
     },
     {
       "id": "discovery-journal",
@@ -78,21 +78,21 @@
       "label": "Gameplay",
       "href": "gameplay.html",
       "group": "game",
-      "description": "Review planned gameplay areas and current browser prototypes."
+      "description": "Review ONE_GAME staging scope, source-pack status, and current browser prototypes."
     },
     {
       "id": "cards-arts",
       "label": "Cards & Arts",
       "href": "cards-arts.html",
       "group": "game",
-      "description": "Browse card and ability categories awaiting confirmed art and definitions."
+      "description": "Browse card categories and staging combat VFX references."
     },
     {
       "id": "development-updates",
       "label": "Development Updates",
       "href": "updates.html",
       "group": "game",
-      "description": "Read the current project snapshot and proposed development roadmap."
+      "description": "Read the 2026-12-19 staging snapshot, target milestone, and development roadmap."
     },
     {
       "id": "muse-harbor",
@@ -106,7 +106,7 @@
       "label": "Media Gallery",
       "href": "gallery.html",
       "group": "game",
-      "description": "Browse the current artwork archive."
+      "description": "Browse existing art and clearly labeled world-location staging references."
     },
     {
       "id": "world-library",
